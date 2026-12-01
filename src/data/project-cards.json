@@ -1,5 +1,124 @@
 [
   {
+    "slug": "fleetscope",
+    "title": "Fleetscope",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual vehicle registration statistics",
+    "tagline": "What the roads really drive: official registration data from Poland's CEPiK register and Eurostat",
+    "shows": [
+      "Registrations since 2014 for 17 vehicle types and 16 voivodeships",
+      "Speedometer dial for the share of plug-in cars",
+      "Voivodeship map and Europe by NUTS 2 region"
+    ],
+    "repo": "Fleetscope-Platform-SvelteKit",
+    "live": "https://fleetscope.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "revline",
+    "title": "Revline",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual motoring news and recalls feed",
+    "tagline": "Motoring news and safety recalls for the cars you care about",
+    "shows": [
+      "Motoring news from many publishers in one feed",
+      "EU Safety Gate and NHTSA recalls",
+      "Browser-only garage with service reminders"
+    ],
+    "repo": "Revline-Platform-Nuxt",
+    "live": "https://revline.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "voltfare",
+    "title": "Voltfare",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual EV charging cost calculator",
+    "tagline": "What charging an electric car really costs",
+    "shows": [
+      "Electric or petrol cost per 100 km",
+      "Trip cost split into charging stops",
+      "Fuel prices for every EU country"
+    ],
+    "repo": "Voltfare-Platform-Astro",
+    "live": "",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "rigready",
+    "title": "RigReady",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual game deals and requirements checker",
+    "tagline": "Game deals that your PC can actually run",
+    "shows": [
+      "Verdict per deal for your build",
+      "All-time lows with a buy now or wait hint",
+      "Part-by-part requirement check from Steam"
+    ],
+    "repo": "RigReady-Platform-NextJS",
+    "live": "https://rigready.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "ratepulse",
+    "title": "Ratepulse",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual exchange rate and gold tracker",
+    "tagline": "Currencies and gold, with the story behind the numbers",
+    "shows": [
+      "NBP tables A, B and C and ECB cross rates",
+      "History from 2002 with shareable charts",
+      "Gold per gram and per troy ounce"
+    ],
+    "repo": "Ratepulse-Platform-Solid",
+    "live": "https://ratepulse.dawidolko.pl/en/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "airwise",
+    "title": "Airwise",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual air quality forecast",
+    "tagline": "When is the air good enough to open the window",
+    "shows": [
+      "Plain answers from the hourly forecast",
+      "Nearest GIOŚ station against WHO guidelines",
+      "Map of every station with a table alternative"
+    ],
+    "repo": "Airwise-Platform-Vue",
+    "live": "https://airwise.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "citymatch",
+    "title": "Citymatch",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual city ranking tool",
+    "tagline": "Find the city that fits your life",
+    "shows": [
+      "Sliders for eight weights with a live ranking",
+      "About 885 European cities from the Urban Audit",
+      "Head to head for two or three cities"
+    ],
+    "repo": "Citymatch-Platform-React",
+    "live": "https://citymatch.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
     "slug": "rollcall",
     "title": "Rollcall",
     "start": "Nov 2026",
