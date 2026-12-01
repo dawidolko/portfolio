@@ -1,5 +1,56 @@
 [
   {
+    "slug": "rollcall",
+    "title": "Rollcall",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual parliamentary voting record",
+    "tagline": "Official voting records of the Polish Sejm and Polish MEPs",
+    "shows": [
+      "499 Sejm MPs and 53 Polish MEPs",
+      "Attendance and party-line dissent",
+      "Neutral SVG hemicycle with table fallback"
+    ],
+    "repo": "Rollcall-Platform-Astro",
+    "live": "https://rollcall.dawidolko.pl/pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "verifirm",
+    "title": "Verifirm",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual company verification tool",
+    "tagline": "Check a company before you pay it: KRS, VAT white list, VIES and GLEIF",
+    "shows": [
+      "Strict NIP, KRS, REGON, VAT, LEI and IBAN checksums",
+      "KRS, MF VAT white list, VIES and GLEIF registers",
+      "Zero-logging Hono Cloudflare Worker"
+    ],
+    "repo": "Verifirm-Platform-Preact",
+    "live": "https://verifirm.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "skyboard",
+    "title": "Skyboard",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Bilingual airport departures and weather board",
+    "tagline": "Split-flap departures board, live airport METAR weather and runways",
+    "shows": [
+      "360 European airports and 15 Polish airports",
+      "Live METAR weather and VFR/MVFR/IFR badges",
+      "Split-flap dark board and blueprint light theme"
+    ],
+    "repo": "Skyboard-Platform-React",
+    "live": "https://skyboard.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
     "slug": "frontend-skills",
     "title": "Frontend Skills",
     "start": "Nov 2026",
