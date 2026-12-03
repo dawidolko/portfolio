@@ -41,9 +41,9 @@
     "kind": "Bilingual EV charging cost calculator",
     "tagline": "What charging an electric car really costs",
     "shows": [
-      "Electric or petrol cost per 100 km",
-      "Trip cost split into charging stops",
-      "Fuel prices for every EU country"
+      "Median DC and AC charging price per kWh from EIPA",
+      "Charger finder on a map with plug types and power",
+      "Electric or petrol cost per 100 km"
     ],
     "repo": "Voltfare-Platform-Astro",
     "live": "https://voltfare.dawidolko.pl/",
