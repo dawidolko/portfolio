@@ -12,6 +12,7 @@ import {
 import { CgFileDocument } from "react-icons/cg";
 import { ImBlog } from "react-icons/im";
 import { MdWorkspaces } from "react-icons/md";
+import NavSupport, { NavSupportMenu } from "./NavSupport";
 
 function NavBar() {
   const [expand, updateExpanded] = useState(false);
@@ -132,6 +133,10 @@ function NavBar() {
                   ↗
                 </span>
               </Nav.Link>
+            </Nav.Item>
+            <Nav.Item className="nav-support">
+              <NavSupport />
+              <NavSupportMenu />
             </Nav.Item>
           </Nav>
         </Navbar.Collapse>
