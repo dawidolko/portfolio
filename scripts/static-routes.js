@@ -209,9 +209,10 @@ async function main() {
   const scripts = [...new Set([manifest.files["main.js"], ...pages.flatMap((page) => page.chunks)])]
     .map((file) => fs.readFileSync(path.join(buildDir, file), "utf8"));
   const panel = fs.readFileSync(path.join(buildDir, "a11y/a11y-panel.js"), "utf8");
+  const pwa = fs.readFileSync(path.join(buildDir, "pwa.js"), "utf8");
   const sheet = fs.readFileSync(path.join(buildDir, manifest.files["main.css"]), "utf8");
   const fonts = fs.readFileSync(path.join(buildDir, "fonts/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//, "").trim();
-  const css = fonts + trimCss(sheet, [...pages.map((page) => page.body), ...scripts, panel]);
+  const css = fonts + trimCss(sheet, [...pages.map((page) => page.body), ...scripts, panel, pwa]);
   console.log(`Inlined stylesheet: ${sheet.length} bytes trimmed to ${css.length}.`);
 
   for (const page of pages) {

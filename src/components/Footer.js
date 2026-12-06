@@ -14,6 +14,7 @@ import {
   FaHeart,
   FaMapMarkerAlt,
 } from "react-icons/fa";
+import SupportLinks from "./SupportLinks";
 
 function Footer() {
   const year = new Date().getFullYear();
@@ -149,6 +150,7 @@ function Footer() {
               />
               <a href="mailto:contact@dawidolko.pl">contact@dawidolko.pl</a>
             </p>
+            <SupportLinks />
           </Col>
         </Row>
 

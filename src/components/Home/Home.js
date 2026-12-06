@@ -16,6 +16,7 @@ import bitrecruit from "../../assets/Projects/bitrecruit.svg";
 import workstation from "../../assets/Projects/workstation.svg";
 
 import homeBg from "../../assets/Backgrounds/backgroundHome.webp";
+import SupportLinks from "../SupportLinks";
 
 function Home() {
   return (
@@ -197,6 +198,7 @@ function Home() {
                 </a>
               </li>
             </ul>
+            <SupportLinks id="sk-support-home" install={false} />
           </Col>
         </Row>
       </Container>
