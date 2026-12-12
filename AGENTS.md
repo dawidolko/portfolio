@@ -60,6 +60,13 @@ the build and in the browser:
 - A class that only appears at run time must exist as a literal in the scripts,
   or `scripts/static-routes.js` trims its rules from the stylesheet.
 
+## Project data
+
+`src/data/projects.json` and `project-cards.json` are copies of `data/projects.json` in the dawidolko.pl
+repository; change the data there and run `npm run projects:sync`, never edit the copies. The date rule
+lives there too: `end` is `present` only for projects still worked on (Skribly, the personal sites, the CV,
+MP Industries); every other project ends in the month of its last feature commit.
+
 ## Before finishing
 
 - [ ] `npm run build` succeeds.

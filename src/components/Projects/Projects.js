@@ -41,7 +41,7 @@ const featured = [
     slug: "skribly",
     imgPath: skribly,
     description:
-      "A private, non-commercial project of five developers: a desktop app for AI coding agents, a task tracker and 38 shared skills. Node.js, TypeScript, Electron.",
+      "A private, non-commercial project of five developers: open-source Skribly Agent 1.2.0 for AI coding agents, agent-skills 0.4.0 with 58 skills, and a task tracker in development. Node.js, TypeScript, Electron.",
   },
   {
     slug: "smartrecommender",

@@ -3,7 +3,7 @@
     "slug": "fleetscope",
     "title": "Fleetscope",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual vehicle registration statistics",
     "tagline": "What the roads really drive: official registration data from Poland's CEPiK register and Eurostat",
     "shows": [
@@ -20,7 +20,7 @@
     "slug": "revline",
     "title": "Revline",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual motoring news and recalls feed",
     "tagline": "Motoring news and safety recalls for the cars you care about",
     "shows": [
@@ -37,7 +37,7 @@
     "slug": "voltfare",
     "title": "Voltfare",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual EV charging cost calculator",
     "tagline": "What charging an electric car really costs",
     "shows": [
@@ -54,7 +54,7 @@
     "slug": "rigready",
     "title": "RigReady",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual game deals and requirements checker",
     "tagline": "Game deals that your PC can actually run",
     "shows": [
@@ -71,7 +71,7 @@
     "slug": "ratepulse",
     "title": "Ratepulse",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual exchange rate and gold tracker",
     "tagline": "Currencies and gold, with the story behind the numbers",
     "shows": [
@@ -88,7 +88,7 @@
     "slug": "airwise",
     "title": "Airwise",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual air quality forecast",
     "tagline": "When is the air good enough to open the window",
     "shows": [
@@ -105,7 +105,7 @@
     "slug": "citymatch",
     "title": "Citymatch",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual city ranking tool",
     "tagline": "Find the city that fits your life",
     "shows": [
@@ -122,7 +122,7 @@
     "slug": "rollcall",
     "title": "Rollcall",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual parliamentary voting record",
     "tagline": "Official voting records of the Polish Sejm and Polish MEPs",
     "shows": [
@@ -139,7 +139,7 @@
     "slug": "verifirm",
     "title": "Verifirm",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual company verification tool",
     "tagline": "Check a company before you pay it: KRS, VAT white list, VIES and GLEIF",
     "shows": [
@@ -156,7 +156,7 @@
     "slug": "skyboard",
     "title": "Skyboard",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual airport departures and weather board",
     "tagline": "Split-flap departures board, live airport METAR weather and runways",
     "shows": [
@@ -173,7 +173,7 @@
     "slug": "frontend-skills",
     "title": "Frontend Skills",
     "start": "Nov 2026",
-    "end": "present",
+    "end": "Nov 2026",
     "kind": "Open-source skills for AI coding agents",
     "tagline": "Front-end skills for every AI coding agent",
     "shows": [
@@ -245,9 +245,9 @@
     "kind": "Developer tools for AI coding agents",
     "tagline": "From a task to an approved commit",
     "shows": [
-      "Task tracking people and agents can share",
-      "Agents you can watch while they work",
-      "Skills that adapt to each project"
+      "Coding agents side by side in one desktop app",
+      "58 skills for 15 coding agents",
+      "Open source under the MIT licence"
     ],
     "repo": "",
     "live": "https://skribly.pl",
@@ -275,7 +275,7 @@
     "slug": "zbudujkompa",
     "title": "ZbudujKompa",
     "start": "Jul 2026",
-    "end": "present",
+    "end": "Dec 2026",
     "kind": "Bilingual reference website for PC builders",
     "tagline": "Build your PC without guessing",
     "shows": [
@@ -802,7 +802,7 @@
     "slug": "dawidolko-pl",
     "title": "dawidolko.pl",
     "start": "Jan 2023",
-    "end": "Dec 2024",
+    "end": "present",
     "kind": "Personal website without a framework",
     "tagline": "Multi-page personal website built from scratch",
     "shows": [
@@ -955,7 +955,7 @@
     "slug": "windows-desktop-portfolio",
     "title": "Windows Desktop Portfolio",
     "start": "Apr 2024",
-    "end": "",
+    "end": "Apr 2024",
     "kind": "Portfolio shaped like a Windows desktop",
     "tagline": "A portfolio that boots",
     "shows": [
@@ -974,7 +974,7 @@
     "slug": "ubuntu-desktop-portfolio",
     "title": "Ubuntu Desktop Portfolio",
     "start": "Jul 2023",
-    "end": "",
+    "end": "Apr 2024",
     "kind": "Portfolio shaped like an Ubuntu desktop",
     "tagline": "GNOME, rebuilt as a static site",
     "shows": [
@@ -993,7 +993,7 @@
     "slug": "deepin-desktop-portfolio",
     "title": "Deepin Desktop Portfolio",
     "start": "Jun 2023",
-    "end": "",
+    "end": "Apr 2024",
     "kind": "Portfolio shaped like a Deepin desktop",
     "tagline": "A desktop with a blog inside it",
     "shows": [
@@ -1012,7 +1012,7 @@
     "slug": "macos-desktop-portfolio",
     "title": "macOS Desktop Portfolio",
     "start": "Jun 2023",
-    "end": "",
+    "end": "Apr 2024",
     "kind": "Portfolio shaped like a macOS desktop",
     "tagline": "The dock, the launchpad and the animations",
     "shows": [
@@ -1031,7 +1031,7 @@
     "slug": "website-templates",
     "title": "Website Templates",
     "start": "Jul 2023",
-    "end": "",
+    "end": "Apr 2024",
     "kind": "Collection of HTML templates",
     "tagline": "170 templates, all of them openable",
     "shows": [
@@ -1048,7 +1048,7 @@
     "slug": "github-achievements",
     "title": "GitHub Achievements",
     "start": "Jul 2023",
-    "end": "",
+    "end": "Apr 2024",
     "kind": "Reference site for GitHub badges",
     "tagline": "Every badge, with the numbers behind it",
     "shows": [
@@ -1065,7 +1065,7 @@
     "slug": "portfolio",
     "title": "Portfolio",
     "start": "Feb 2026",
-    "end": "",
+    "end": "present",
     "kind": "React personal portfolio",
     "tagline": "Personal portfolio website of Dawid Olko",
     "shows": [
@@ -1082,7 +1082,7 @@
     "slug": "wordpress-cinema",
     "title": "WordPress Cinema",
     "start": "Feb 2025",
-    "end": "",
+    "end": "Feb 2025",
     "kind": "WordPress site run in Docker",
     "tagline": "A cinema in two containers",
     "shows": [
