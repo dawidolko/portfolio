@@ -1678,17 +1678,18 @@
     "title": "Portfolio",
     "start": "Feb 2026",
     "end": "present",
-    "kind": "React personal portfolio",
-    "tagline": "Personal portfolio website of Dawid Olko",
+    "kind": "Personal site in the style of Polish trail signs",
+    "tagline": "64 projects behind a mountain signpost",
     "shows": [
-      "Modern UI",
-      "Responsive Design",
-      "Project Showcase"
+      "Prerendered React, hydrated in the browser",
+      "Two designed themes, day and night",
+      "Project filter by technology"
     ],
     "stack": [
       "React",
       "React Router",
-      "Bootstrap"
+      "CSS",
+      "PWA"
     ],
     "shot": {
       "large": "portfolio/desktop-1.webp",

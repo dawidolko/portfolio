@@ -15,10 +15,12 @@ import { dateRange, repoUrl, WORK } from "./projectUtils";
 function Shot({ project, sizes, eager }) {
   if (!project.shot) return <span className="shot" aria-hidden="true" />;
   const { large, small } = project.shot;
-  const set = small ? { srcSet: `${WORK}/${small} 800w, ${WORK}/${large} 1280w`, sizes } : {};
+  // The eager picture is the first project, and scripts/sync-projects.js keeps a copy of it on this origin.
+  const base = eager ? "/work" : WORK;
+  const set = small ? { srcSet: `${base}/${small} 800w, ${base}/${large} 1280w`, sizes } : {};
   return (
     <Link className="shot" to={`/project/${project.slug}`} tabIndex={-1} aria-hidden="true">
-      <img src={`${WORK}/${small || large}`} {...set} alt="" width="800" height="450" decoding="async" {...(eager ? { fetchpriority: "high" } : { loading: "lazy" })} />
+      <img src={`${base}/${small || large}`} {...set} alt="" width="800" height="450" decoding="async" {...(eager ? { fetchpriority: "high" } : { loading: "lazy" })} />
     </Link>
   );
 }

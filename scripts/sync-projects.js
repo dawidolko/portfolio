@@ -5,7 +5,9 @@
  * Both files also get `shot`, the first screenshot from data/media.json there,
  * because the picture has to be in the prerendered page. Run it by hand after
  * the data changes and commit the result; the CI build uses the committed
- * files and needs no network.
+ * files and needs no network. The picture of the first project on the projects
+ * page is copied to public/work/, because it is the largest thing painted there
+ * and a second origin costs a connection before it can start.
  */
 const fs = require("fs");
 const path = require("path");
@@ -35,7 +37,25 @@ function shotOf(slug, media) {
   return still.endsWith("/poster.webp") && first.file === "desktop-1.webp" ? { large, small: `${slug}/poster.webp` } : { large };
 }
 
-Promise.all([load("projects.json"), load("media.json")]).then(([source, media]) => {
+const first = Object.keys(require("../src/data/highlights.json").cases)[0];
+
+async function copyFirst({ shot }) {
+  for (const rel of Object.values(shot)) {
+    const local = path.join(sibling, "..", "src", "assets", "img", "work", rel);
+    const target = path.join(__dirname, "..", "public", "work", rel);
+    let bytes;
+    if (fs.existsSync(local)) bytes = fs.readFileSync(local);
+    else {
+      const response = await fetch(`https://dawidolko.pl/src/assets/img/work/${rel}`);
+      if (!response.ok) throw new Error(`${rel} answered ${response.status}`);
+      bytes = Buffer.from(await response.arrayBuffer());
+    }
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.writeFileSync(target, bytes);
+  }
+}
+
+Promise.all([load("projects.json"), load("media.json")]).then(async ([source, media]) => {
   const projects = source.map((project) => ({ ...project, shot: shotOf(project.slug, media) }));
   const cards = projects.map(({ slug, title, start, end, kind, tagline, shows, stack, repo, live, video, private: closed, credit, creditUrl, shot }) => ({
     slug,
@@ -59,5 +79,7 @@ Promise.all([load("projects.json"), load("media.json")]).then(([source, media]) 
   }));
   fs.writeFileSync(path.join(dataDir, "projects.json"), `${JSON.stringify(projects, null, 2)}\n`);
   fs.writeFileSync(path.join(dataDir, "project-cards.json"), `${JSON.stringify(cards, null, 2)}\n`);
+  const lead = projects.find(({ slug }) => slug === first);
+  if (lead && lead.shot) await copyFirst(lead);
   console.log(`${projects.length} projects synced.`);
 });
