@@ -1,0 +1,63 @@
+/*
+ * Every colour, type size, space and corner of the site. Nothing outside this file writes a raw colour, except the
+ * Skribly block (skribly.css), which carries Skribly's own amber. The rules in words are in docs/styleguide.md and
+ * the samples are on /styleguide.
+ *
+ * The palette is a day and a night on a Polish mountain trail. By day the paper is the grey of lake mist and the accent
+ * is the red of the red trail. By night the ground is deep lake blue and the accent turns to the yellow trail, which
+ * is also the light of a headlamp. The night is its own set of colours, not the day turned inside out.
+ */
+:root {
+  --paper: #e7edef;
+  --sheet: #ffffff;
+  --tint: #d6e0e4;
+  --line: #b3c1c8;
+  --ink: #12232d;
+  --soft: #465a66;
+  --accent: #c0141c;
+  --on-accent: #ffffff;
+  --blaze: #ffffff;
+
+  --sans: "Overpass", "Overpass fallback", Arial, sans-serif;
+  --serif: "Brygada 1918", "Brygada fallback", Georgia, serif;
+
+  /* Six sizes and no others. */
+  --t-small: 0.9375rem;
+  --t-body: 1.125rem;
+  --t-lead: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --t-h2: clamp(1.875rem, 1.45rem + 1.9vw, 3rem);
+  --t-h1: clamp(2.5rem, 1.7rem + 4vw, 5rem);
+  --t-name: clamp(3.2rem, 1rem + 11vw, 8.5rem);
+
+  /* An 8px scale. */
+  --s-1: 0.5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2rem;
+  --s-6: 3rem;
+  --s-8: 4rem;
+  --s-section: clamp(4rem, 2.5rem + 6vw, 8rem);
+  --s-gutter: clamp(1.25rem, 4.5vw, 4rem);
+
+  /* A control, a picture. Boards and marks have square corners. */
+  --r-control: 4px;
+  --r-picture: 6px;
+
+  --w-page: 78rem;
+  --w-text: 40rem;
+  --nav: 4.5rem;
+
+  color-scheme: light;
+}
+
+:root[data-theme="night"] {
+  --paper: #0d2330;
+  --sheet: #173646;
+  --tint: #133040;
+  --line: #3a5a6b;
+  --ink: #eef4f5;
+  --soft: #adc2cc;
+  --accent: #ffdf3d;
+  --on-accent: #12232d;
+  color-scheme: dark;
+}

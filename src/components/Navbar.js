@@ -1,148 +1,108 @@
-import React, { useState, useEffect } from "react";
-import Navbar from "react-bootstrap/Navbar";
-import Nav from "react-bootstrap/Nav";
-import Container from "react-bootstrap/Container";
-// import logo from "../assets/logo.svg";
+import React, { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import {
-  AiOutlineHome,
-  AiOutlineFundProjectionScreen,
-  AiOutlineUser,
-} from "react-icons/ai";
-import { CgFileDocument } from "react-icons/cg";
-import { ImBlog } from "react-icons/im";
-import { MdWorkspaces } from "react-icons/md";
-import NavSupport, { NavSupportMenu } from "./NavSupport";
+import Blaze from "./Blaze";
+import NewTab from "./NewTab";
+import { SkriblyLink } from "./Skribly";
+import { SupportEntry, SupportOptions } from "./Support";
+import ThemeSwitch from "./ThemeSwitch";
 
-function NavBar() {
-  const [expand, updateExpanded] = useState(false);
-  const [navColour, updateNavbar] = useState(false);
-  const location = useLocation();
+const PAGES = [
+  ["/", "Home"],
+  ["/about", "About"],
+  ["/project", "Projects"],
+  ["/resume", "Resume"],
+  ["/blog", "Blog"],
+];
 
+/* A project page belongs to Projects, so the mark stays there. */
+function currentFor(to, path) {
+  if (path === to) return "page";
+  return to === "/project" && path.startsWith("/project/") ? "true" : undefined;
+}
+
+function Navbar() {
+  const [open, setOpen] = useState(false);
+  const burger = useRef(null);
+  const { pathname } = useLocation();
+  const path = pathname.replace(/\/+$/, "") || "/";
+
+  useEffect(() => setOpen(false), [pathname]);
+
+  /*
+   * The phone menu covers the page, so the page behind it takes no focus and
+   * does not scroll. Growing past the phone width closes the menu.
+   */
   useEffect(() => {
-    function scrollHandler() {
-      updateNavbar(window.scrollY >= 20);
-    }
-    window.addEventListener("scroll", scrollHandler, { passive: true });
-    return () => window.removeEventListener("scroll", scrollHandler);
-  }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
-  const navItems = [
-    { path: "/", icon: <AiOutlineHome />, label: "Home" },
-    { path: "/about", icon: <AiOutlineUser />, label: "About" },
-    {
-      path: "/project",
-      icon: <AiOutlineFundProjectionScreen />,
-      label: "Projects",
-    },
-    { path: "/resume", icon: <CgFileDocument />, label: "Resume" },
-    { path: "/blog", icon: <ImBlog />, label: "Blog" },
-  ];
+    if (!open) return undefined;
+    const covered = [document.getElementById("main-content"), document.querySelector(".footer")];
+    const wide = window.matchMedia("(min-width: 1120px)");
+    const close = () => setOpen(false);
+    const onKey = (event) => {
+      if (event.key !== "Escape") return;
+      close();
+      burger.current.focus();
+    };
+    document.documentElement.classList.add("menu-open");
+    covered.forEach((node) => node.setAttribute("inert", ""));
+    document.addEventListener("keydown", onKey);
+    wide.addEventListener("change", close);
+    return () => {
+      document.documentElement.classList.remove("menu-open");
+      covered.forEach((node) => node.removeAttribute("inert"));
+      document.removeEventListener("keydown", onKey);
+      wide.removeEventListener("change", close);
+    };
+  }, [open]);
 
   return (
-    <Navbar
-      expanded={expand}
-      fixed="top"
-      expand="lg"
-      role="navigation"
-      aria-label="Primary"
-      className={navColour ? "sticky" : "navbar"}
-    >
-      <Container>
-        <Navbar.Brand
-          as={Link}
-          to="/"
-          onClick={scrollToTop}
-          className="d-flex align-items-center"
-        >
-          {/* <img src={logo} className="img-fluid logo" alt="brand" /> */}
-          <span className="navbar-brand-text">
-            <span className="brand-first">Dawid</span>
-            <span className="brand-dot">.</span>
-            <span className="brand-second">Olko</span>
-          </span>
-        </Navbar.Brand>
-        <Navbar.Toggle
-          aria-controls="responsive-navbar-nav"
-          aria-expanded={expand ? true : false}
-          aria-label="Toggle navigation menu"
-          onClick={() => updateExpanded(expand ? false : "expanded")}
-        >
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-        </Navbar.Toggle>
-        <Navbar.Collapse id="responsive-navbar-nav">
-          <Nav className="ms-auto" defaultActiveKey="#home">
-            {navItems.map((item) => (
-              <Nav.Item key={item.path}>
-                <Nav.Link
-                  as={Link}
-                  to={item.path}
-                  onClick={() => updateExpanded(false)}
-                  aria-current={
-                    location.pathname === item.path ? "page" : undefined
-                  }
-                  className={
-                    location.pathname === item.path ? "active-nav" : ""
-                  }
-                >
-                  <span className="nav-icon" aria-hidden="true">
-                    {item.icon}
-                  </span>
-                  {item.label}
-                </Nav.Link>
-              </Nav.Item>
-            ))}
-            <Nav.Item>
-              <Nav.Link
-                href="https://workstation.dawidolko.pl/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="WorkStation (opens in a new tab)"
-                className="external-link nav-workstation"
-              >
-                <MdWorkspaces
-                  aria-hidden="true"
-                  style={{ marginBottom: "2px" }}
-                />{" "}
-                WorkStation
-                <span className="nav-external-badge" aria-hidden="true">
-                  ↗
-                </span>
-              </Nav.Link>
-            </Nav.Item>
-            <Nav.Item>
-              <Nav.Link
-                href="https://cv.dawidolko.pl/en/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="CV (opens in a new tab)"
-                className="external-link"
-              >
-                <CgFileDocument
-                  aria-hidden="true"
-                  style={{ marginBottom: "2px" }}
-                />{" "}
-                CV
-                <span className="nav-external-badge" aria-hidden="true">
-                  ↗
-                </span>
-              </Nav.Link>
-            </Nav.Item>
-            <Nav.Item className="nav-support">
-              <NavSupport />
-              <NavSupportMenu />
-            </Nav.Item>
-          </Nav>
-        </Navbar.Collapse>
-      </Container>
-    </Navbar>
+    <nav className={`nav${open ? " is-open" : ""}`} aria-label="Primary">
+      <div className="nav__in wrap">
+        <Link className="brand" to="/">
+          <Blaze />
+          Dawid Olko
+        </Link>
+        <ThemeSwitch className="nav__bar-only" />
+        <button
+          ref={burger}
+          type="button"
+          className="icon-btn burger nav__bar-only"
+          aria-expanded={open}
+          aria-controls="menu"
+          aria-label="Menu"
+          onClick={() => setOpen(!open)}>
+          <i aria-hidden="true" />
+          <i aria-hidden="true" />
+          <i aria-hidden="true" />
+        </button>
+        <ul className="nav__list" id="menu">
+          {PAGES.map(([to, label]) => (
+            <li key={to}>
+              <Link
+                className="nav__link"
+                to={to}
+                aria-current={currentFor(to, path)}
+                onClick={() => setOpen(false)}>
+                <Blaze />
+                {label}
+              </Link>
+            </li>
+          ))}
+          <li>
+            <NewTab className="nav__link" href="https://workstation.dawidolko.pl/">WorkStation</NewTab>
+          </li>
+          <li>
+            <NewTab className="nav__link" href="https://cv.dawidolko.pl/en/">CV</NewTab>
+          </li>
+          <li className="nav__menu-only"><SupportOptions /></li>
+          <li className="nav__wide-only nav__tools">
+            <SupportEntry />
+            <ThemeSwitch />
+          </li>
+          <li><SkriblyLink /></li>
+        </ul>
+      </div>
+    </nav>
   );
 }
 
-export default NavBar;
+export default Navbar;

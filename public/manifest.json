@@ -13,6 +13,6 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "theme_color": "#0a1410",
-  "background_color": "#0a1410"
+  "theme_color": "#e7edef",
+  "background_color": "#e7edef"
 }

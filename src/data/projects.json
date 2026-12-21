@@ -26,7 +26,10 @@
     ],
     "live": "https://fleetscope.dawidolko.pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "fleetscope/desktop-1.webp"
+    }
   },
   {
     "repo": "Revline-Platform-Nuxt",
@@ -54,7 +57,10 @@
     ],
     "live": "https://revline.dawidolko.pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "revline/desktop-1.webp"
+    }
   },
   {
     "repo": "Voltfare-Platform-Astro",
@@ -82,7 +88,10 @@
     ],
     "live": "https://voltfare.dawidolko.pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "voltfare/desktop-1.webp"
+    }
   },
   {
     "repo": "RigReady-Platform-NextJS",
@@ -110,7 +119,10 @@
     ],
     "live": "https://rigready.dawidolko.pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "rigready/desktop-1.webp"
+    }
   },
   {
     "repo": "Ratepulse-Platform-Solid",
@@ -138,7 +150,10 @@
     ],
     "live": "https://ratepulse.dawidolko.pl/en/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "ratepulse/desktop-1.webp"
+    }
   },
   {
     "repo": "Airwise-Platform-Vue",
@@ -167,7 +182,10 @@
     ],
     "live": "https://airwise.dawidolko.pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "airwise/desktop-1.webp"
+    }
   },
   {
     "repo": "Citymatch-Platform-React",
@@ -196,7 +214,10 @@
     ],
     "live": "https://citymatch.dawidolko.pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "citymatch/desktop-1.webp"
+    }
   },
   {
     "repo": "Rollcall-Platform-Astro",
@@ -224,7 +245,10 @@
     ],
     "live": "https://rollcall.dawidolko.pl/pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "rollcall/desktop-1.webp"
+    }
   },
   {
     "repo": "Verifirm-Platform-Preact",
@@ -253,7 +277,10 @@
     ],
     "live": "https://verifirm.dawidolko.pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "verifirm/desktop-1.webp"
+    }
   },
   {
     "repo": "Skyboard-Platform-React",
@@ -282,7 +309,10 @@
     ],
     "live": "https://skyboard.dawidolko.pl/",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "skyboard/desktop-1.webp"
+    }
   },
   {
     "repo": "frontend-skills",
@@ -316,7 +346,11 @@
       }
     ],
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "frontend-skills/desktop-1.webp",
+      "small": "frontend-skills/poster.webp"
+    }
   },
   {
     "repo": "CommentModerator-LLM-Python",
@@ -345,7 +379,10 @@
     "live": "",
     "video": "",
     "private": false,
-    "metaDescription": "A Python app that moderates forum comments with a local LLM on Ollama: categories, severity, a decision and a reason, with RAG over the rules."
+    "metaDescription": "A Python app that moderates forum comments with a local LLM on Ollama: categories, severity, a decision and a reason, with RAG over the rules.",
+    "shot": {
+      "large": "comment-moderator-llm/shot-1.webp"
+    }
   },
   {
     "repo": "StudentAssistant-LLM-Python",
@@ -373,7 +410,10 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "student-assistant-llm/shot-1.webp"
+    }
   },
   {
     "repo": "MarketingCreator-LLM-Python",
@@ -401,7 +441,10 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "marketing-creator-llm/shot-1.webp"
+    }
   },
   {
     "repo": "",
@@ -479,7 +522,11 @@
     ],
     "video": "",
     "private": true,
-    "credit": "Piotr Smoła, Michał Pilecki, Konrad Pluta, Mateusz Olko"
+    "credit": "Piotr Smoła, Michał Pilecki, Konrad Pluta, Mateusz Olko",
+    "shot": {
+      "large": "skribly/desktop-1.webp",
+      "small": "skribly/poster.webp"
+    }
   },
   {
     "repo": "cv.dawidolko.pl",
@@ -505,7 +552,11 @@
     ],
     "live": "https://cv.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "cv/desktop-1.webp",
+      "small": "cv/poster.webp"
+    }
   },
   {
     "repo": "ZbudujKompa",
@@ -532,7 +583,11 @@
     ],
     "live": "https://zbudujkompa.dawidolko.pl/pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "zbudujkompa/desktop-1.webp",
+      "small": "zbudujkompa/poster.webp"
+    }
   },
   {
     "repo": "",
@@ -561,7 +616,11 @@
     ],
     "live": "https://mp-industries.pl",
     "video": "",
-    "private": true
+    "private": true,
+    "shot": {
+      "large": "mp-industries/desktop-1.webp",
+      "small": "mp-industries/poster.webp"
+    }
   },
   {
     "repo": "CVForge-Platform",
@@ -589,7 +648,11 @@
     "live": "https://cvforge.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaDescription": "CVForge turns a form into a finished CV: six templates, an A4 print that matches the preview and a check like an applicant tracking system."
+    "metaDescription": "CVForge turns a form into a finished CV: six templates, an A4 print that matches the preview and a check like an applicant tracking system.",
+    "shot": {
+      "large": "cvforge/desktop-1.webp",
+      "small": "cvforge/poster.webp"
+    }
   },
   {
     "repo": "ReelCut-Platform",
@@ -616,7 +679,11 @@
     ],
     "live": "https://reelcut.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "reelcut/desktop-1.webp",
+      "small": "reelcut/poster.webp"
+    }
   },
   {
     "repo": "NeoBank-Platform-Nuxt",
@@ -644,7 +711,11 @@
     ],
     "live": "https://neobank.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "neobank/desktop-1.webp",
+      "small": "neobank/poster.webp"
+    }
   },
   {
     "repo": "BodyKit-Shop-Frontend-NextJS",
@@ -671,7 +742,11 @@
     ],
     "live": "https://bodykit.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "bodykit/desktop-1.webp",
+      "small": "bodykit/poster.webp"
+    }
   },
   {
     "repo": "EzPace-Platform-NextJS",
@@ -698,7 +773,11 @@
     ],
     "live": "https://ezpace.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "ezpace/desktop-1.webp",
+      "small": "ezpace/poster.webp"
+    }
   },
   {
     "repo": "EzScout-Platform-NextJS",
@@ -725,7 +804,11 @@
     ],
     "live": "https://ezscout.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "ezscout/desktop-1.webp",
+      "small": "ezscout/poster.webp"
+    }
   },
   {
     "repo": "Airline-Passenger-Classifier-Python-MLP-Classifier-Python",
@@ -753,7 +836,10 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "airline-passenger-satisfaction/shot-1.webp"
+    }
   },
   {
     "repo": "CyberAttack-Classifier-Python",
@@ -781,7 +867,10 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "cyber-security-attacks-classifier/shot-1.webp"
+    }
   },
   {
     "repo": "WineQuality-Classifier-Python",
@@ -809,7 +898,10 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "wine-quality-classification/shot-1.webp"
+    }
   },
   {
     "repo": "BitRecruit-Platform-NextJS",
@@ -837,7 +929,11 @@
     ],
     "live": "https://bitrecruit.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "bitrecruit/desktop-1.webp",
+      "small": "bitrecruit/poster.webp"
+    }
   },
   {
     "repo": "CinemaReserve-Project-Node-Angular",
@@ -866,7 +962,10 @@
     ],
     "live": "",
     "video": "https://youtu.be/7ygXIAm0sFc",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "cinemareserve/shot-1.webp"
+    }
   },
   {
     "repo": "DevTechBlog-Platform-React",
@@ -893,7 +992,11 @@
     ],
     "live": "https://devtechblog.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "devpulse/desktop-1.webp",
+      "small": "devpulse/poster.webp"
+    }
   },
   {
     "repo": "MovieVault-Project-SpringBoot-React",
@@ -923,7 +1026,10 @@
     "live": "",
     "video": "https://youtu.be/ooIoa_PGRzk",
     "private": false,
-    "metaDescription": "MovieVault is a full-stack movie review platform inspired by IMDb and Filmweb: ratings, watchlists, statistics and weighted critic reviews."
+    "metaDescription": "MovieVault is a full-stack movie review platform inspired by IMDb and Filmweb: ratings, watchlists, statistics and weighted critic reviews.",
+    "shot": {
+      "large": "movievault/shot-1.webp"
+    }
   },
   {
     "repo": "SmartRecommender-Project-Django-React",
@@ -952,7 +1058,11 @@
     "live": "https://project.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaTitle": "SmartRecommender: product recommendations | Dawid Olko"
+    "metaTitle": "SmartRecommender: product recommendations | Dawid Olko",
+    "shot": {
+      "large": "smartrecommender/desktop-1.webp",
+      "small": "smartrecommender/poster.webp"
+    }
   },
   {
     "repo": "",
@@ -980,7 +1090,11 @@
     ],
     "live": "https://hirudozdrowie.com",
     "video": "",
-    "private": true
+    "private": true,
+    "shot": {
+      "large": "hirudozdrowie/desktop-1.webp",
+      "small": "hirudozdrowie/poster.webp"
+    }
   },
   {
     "repo": "WorkStation-Vue-TypeScript",
@@ -1009,7 +1123,11 @@
     "live": "https://workstation.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaTitle": "WorkStation: interactive hardware setup tour | Dawid Olko"
+    "metaTitle": "WorkStation: interactive hardware setup tour | Dawid Olko",
+    "shot": {
+      "large": "workstation/desktop-1.webp",
+      "small": "workstation/poster.webp"
+    }
   },
   {
     "repo": "Comparison-ANFIS-Classical-Machine-Learning-Models-Python",
@@ -1037,7 +1155,8 @@
     ],
     "live": "",
     "video": "https://youtu.be/O3X3MsWPVi8",
-    "private": false
+    "private": false,
+    "shot": null
   },
   {
     "repo": "ITHelpDeskSystem-Project-ASPNetCore-Vue",
@@ -1065,7 +1184,10 @@
     ],
     "live": "https://ithelpdesk.dawidolko.pl",
     "video": "https://youtu.be/CjPaI4beypc",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "it-help-desk/desktop-1.webp"
+    }
   },
   {
     "repo": "TaskApp-JavaFX",
@@ -1094,7 +1216,10 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "taskapp/shot-1.webp"
+    }
   },
   {
     "repo": "DataFusion-App-Python",
@@ -1122,7 +1247,11 @@
     ],
     "live": "https://datafusion.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "datafusion/desktop-1.webp",
+      "small": "datafusion/poster.webp"
+    }
   },
   {
     "repo": "FrameVision-Project-HTML-CSS-JS-SASS",
@@ -1149,7 +1278,11 @@
     ],
     "live": "https://framevision.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "framevision/desktop-1.webp",
+      "small": "framevision/poster.webp"
+    }
   },
   {
     "repo": "Rent-App-Vue",
@@ -1175,7 +1308,11 @@
     ],
     "live": "https://rent.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "rent-app/desktop-1.webp",
+      "small": "rent-app/poster.webp"
+    }
   },
   {
     "repo": "Kebab-Project-React",
@@ -1201,7 +1338,11 @@
     ],
     "live": "https://kebab.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "kebab/desktop-1.webp",
+      "small": "kebab/poster.webp"
+    }
   },
   {
     "repo": "Shop-Vue-Firestore-Demo",
@@ -1230,7 +1371,10 @@
     "live": "",
     "video": "https://www.youtube.com/watch?v=WTi2i2wHPt0",
     "private": false,
-    "metaDescription": "Shop on Vue and Firestore is the serverless twin of a Laravel storefront: catalogue, baskets and checkout in Firestore, guarded by Firebase Auth."
+    "metaDescription": "Shop on Vue and Firestore is the serverless twin of a Laravel storefront: catalogue, baskets and checkout in Firestore, guarded by Firebase Auth.",
+    "shot": {
+      "large": "shop/shot-1.webp"
+    }
   },
   {
     "repo": "Employees-List-Project-Laravel",
@@ -1258,7 +1402,10 @@
     ],
     "live": "",
     "video": "https://youtu.be/IrXowM1RJ0U?si=BhE7ExEXMQ9pChby",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "employee-directory/shot-1.webp"
+    }
   },
   {
     "repo": "Layout-Simple-Vue",
@@ -1284,7 +1431,11 @@
     ],
     "live": "https://simplelayout.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "layout-simple/desktop-1.webp",
+      "small": "layout-simple/poster.webp"
+    }
   },
   {
     "repo": "Shop-App-Laravel-Vue",
@@ -1314,7 +1465,8 @@
     "live": "",
     "video": "",
     "private": false,
-    "metaDescription": "Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database."
+    "metaDescription": "Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database.",
+    "shot": null
   },
   {
     "repo": "Weather-App-Laravel-React",
@@ -1343,7 +1495,10 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "weather-app/shot-1.webp"
+    }
   },
   {
     "repo": "WiFiDirectFileTransfer-Kotlin",
@@ -1371,7 +1526,10 @@
     "live": "",
     "video": "https://www.youtube.com/shorts/CwdRK33g_8U",
     "private": false,
-    "metaDescription": "WiFiDirect File Transfer moves files between two Android phones over Wi-Fi Direct, with no server, no upload and no shared network."
+    "metaDescription": "WiFiDirect File Transfer moves files between two Android phones over Wi-Fi Direct, with no server, no upload and no shared network.",
+    "shot": {
+      "large": "wifidirect-file-transfer/shot-1.webp"
+    }
   },
   {
     "repo": "dawidolko.pl",
@@ -1398,7 +1556,11 @@
     ],
     "live": "https://dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "dawidolko-pl/desktop-1.webp",
+      "small": "dawidolko-pl/poster.webp"
+    }
   },
   {
     "repo": "LanguageCourses-Project-Laravel",
@@ -1427,7 +1589,8 @@
     "live": "",
     "video": "https://youtu.be/Rjnw00AN1Xw",
     "private": false,
-    "metaDescription": "Language Courses is a Laravel enrolment platform: browse courses, see lessons and teachers, pick a date and check out into real enrolments."
+    "metaDescription": "Language Courses is a Laravel enrolment platform: browse courses, see lessons and teachers, pick a date and check out into real enrolments.",
+    "shot": null
   },
   {
     "repo": "TechByte-Project-Laravel",
@@ -1455,7 +1618,11 @@
     ],
     "live": "https://techbyte.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "techbyte/desktop-1.webp",
+      "small": "techbyte/poster.webp"
+    }
   },
   {
     "repo": "RentalVOD-Project-Laravel",
@@ -1484,7 +1651,8 @@
     "live": "",
     "video": "https://www.youtube.com/watch?v=uPIp8MLDDec",
     "private": false,
-    "metaDescription": "RentalVOD rents films: browse the catalogue, fill a basket and get a loan with a return date, plus premium titles, loyalty points and referrals."
+    "metaDescription": "RentalVOD rents films: browse the catalogue, fill a basket and get a loan with a return date, plus premium titles, loyalty points and referrals.",
+    "shot": null
   },
   {
     "repo": "WidgetMart-Project-HTML-CSS-JS",
@@ -1512,7 +1680,11 @@
     ],
     "live": "https://projekt2.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "widgetmart/desktop-1.webp",
+      "small": "widgetmart/poster.webp"
+    }
   },
   {
     "repo": "ATM-System-Java-Swing",
@@ -1539,7 +1711,8 @@
     ],
     "live": "",
     "video": "https://www.youtube.com/watch?v=PrwN3nVvUKE",
-    "private": false
+    "private": false,
+    "shot": null
   },
   {
     "repo": "CuriositiesMagazine-Project-HTML-CSS",
@@ -1567,7 +1740,11 @@
     ],
     "live": "https://projekt1.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "curiosities-magazine/desktop-1.webp",
+      "small": "curiosities-magazine/poster.webp"
+    }
   },
   {
     "repo": "FitnessGym-Project-React",
@@ -1594,7 +1771,11 @@
     ],
     "live": "https://fitnessgym.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "fitnessgym/desktop-1.webp",
+      "small": "fitnessgym/poster.webp"
+    }
   },
   {
     "repo": "F1Zone-Project-HTML-CSS-JS-SASS",
@@ -1621,7 +1802,11 @@
     ],
     "live": "https://f1.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "f1-zone/desktop-1.webp",
+      "small": "f1-zone/poster.webp"
+    }
   },
   {
     "repo": "Windows-Simulaing-System-GUI",
@@ -1651,7 +1836,10 @@
     "private": false,
     "credit": "Based on Portfolio_OS_Theme by Srinibas Biswal",
     "creditUrl": "https://github.com/srinibasbiswal/Portfolio_OS_Theme",
-    "metaTitle": "Windows Desktop Portfolio: a CV that boots | Dawid Olko"
+    "metaTitle": "Windows Desktop Portfolio: a CV that boots | Dawid Olko",
+    "shot": {
+      "large": "windows-desktop-portfolio/desktop-1.webp"
+    }
   },
   {
     "repo": "Ubuntu-Simulaing-System-GUI",
@@ -1681,7 +1869,10 @@
     "private": false,
     "credit": "Based on vivek9patel.github.io by Vivek Patel",
     "creditUrl": "https://github.com/vivek9patel/vivek9patel.github.io",
-    "metaTitle": "Ubuntu Desktop Portfolio: GNOME as a website | Dawid Olko"
+    "metaTitle": "Ubuntu Desktop Portfolio: GNOME as a website | Dawid Olko",
+    "shot": {
+      "large": "ubuntu-desktop-portfolio/desktop-1.webp"
+    }
   },
   {
     "repo": "Linux-Simulaing-System-GUI",
@@ -1711,7 +1902,10 @@
     "private": false,
     "credit": "Based on GoodManWEN.github.io by GoodManWEN",
     "creditUrl": "https://github.com/GoodManWEN/GoodManWEN.github.io",
-    "metaTitle": "Deepin Desktop Portfolio: a blog in a desktop | Dawid Olko"
+    "metaTitle": "Deepin Desktop Portfolio: a blog in a desktop | Dawid Olko",
+    "shot": {
+      "large": "deepin-desktop-portfolio/desktop-1.webp"
+    }
   },
   {
     "repo": "Macos-Simulaing-System-GUI",
@@ -1742,7 +1936,10 @@
     "private": false,
     "credit": "Based on playground-macos by Xiaohan Zou",
     "creditUrl": "https://github.com/Renovamen/playground-macos",
-    "metaTitle": "macOS Desktop Portfolio: dock and launchpad | Dawid Olko"
+    "metaTitle": "macOS Desktop Portfolio: dock and launchpad | Dawid Olko",
+    "shot": {
+      "large": "macos-desktop-portfolio/desktop-1.webp"
+    }
   },
   {
     "repo": "Website-Templates",
@@ -1768,7 +1965,11 @@
     ],
     "live": "https://templateswebsite.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "website-templates/desktop-1.webp",
+      "small": "website-templates/poster.webp"
+    }
   },
   {
     "repo": "Github-Badges-Achievements",
@@ -1794,7 +1995,11 @@
     ],
     "live": "https://achievements.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": {
+      "large": "github-achievements/desktop-1.webp",
+      "small": "github-achievements/poster.webp"
+    }
   },
   {
     "repo": "portfolio",
@@ -1821,7 +2026,11 @@
     "live": "https://olkodawid.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaDescription": "A personal website built as a single-page React app: dark theme, project cards, a photo blog with a lightbox, a PDF résumé viewer and a GitHub calendar."
+    "metaDescription": "A personal website built as a single-page React app: dark theme, project cards, a photo blog with a lightbox, a PDF résumé viewer and a GitHub calendar.",
+    "shot": {
+      "large": "portfolio/desktop-1.webp",
+      "small": "portfolio/poster.webp"
+    }
   },
   {
     "repo": "Wordpress-Cinema-Docker",
@@ -1849,6 +2058,7 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "shot": null
   }
 ]

@@ -11,6 +11,16 @@
       "Speedometer dial for the share of plug-in cars",
       "Voivodeship map and Europe by NUTS 2 region"
     ],
+    "stack": [
+      "SvelteKit",
+      "Svelte",
+      "TypeScript",
+      "Apache ECharts",
+      "MapLibre GL"
+    ],
+    "shot": {
+      "large": "fleetscope/desktop-1.webp"
+    },
     "repo": "Fleetscope-Platform-SvelteKit",
     "live": "https://fleetscope.dawidolko.pl/",
     "video": "",
@@ -28,6 +38,15 @@
       "EU Safety Gate and NHTSA recalls",
       "Browser-only garage with service reminders"
     ],
+    "stack": [
+      "Nuxt",
+      "Vue",
+      "TypeScript",
+      "Nuxt i18n"
+    ],
+    "shot": {
+      "large": "revline/desktop-1.webp"
+    },
     "repo": "Revline-Platform-Nuxt",
     "live": "https://revline.dawidolko.pl/",
     "video": "",
@@ -45,6 +64,15 @@
       "Charger finder on a map with plug types and power",
       "Electric or petrol cost per 100 km"
     ],
+    "stack": [
+      "Astro",
+      "Svelte",
+      "TypeScript",
+      "MapLibre GL"
+    ],
+    "shot": {
+      "large": "voltfare/desktop-1.webp"
+    },
     "repo": "Voltfare-Platform-Astro",
     "live": "https://voltfare.dawidolko.pl/",
     "video": "",
@@ -62,6 +90,15 @@
       "All-time lows with a buy now or wait hint",
       "Part-by-part requirement check from Steam"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "rigready/desktop-1.webp"
+    },
     "repo": "RigReady-Platform-NextJS",
     "live": "https://rigready.dawidolko.pl/",
     "video": "",
@@ -79,6 +116,15 @@
       "History from 2002 with shareable charts",
       "Gold per gram and per troy ounce"
     ],
+    "stack": [
+      "SolidJS",
+      "TypeScript",
+      "Apache ECharts",
+      "Vite"
+    ],
+    "shot": {
+      "large": "ratepulse/desktop-1.webp"
+    },
     "repo": "Ratepulse-Platform-Solid",
     "live": "https://ratepulse.dawidolko.pl/en/",
     "video": "",
@@ -96,6 +142,16 @@
       "Nearest GIOŚ station against WHO guidelines",
       "Map of every station with a table alternative"
     ],
+    "stack": [
+      "Vue",
+      "TypeScript",
+      "Pinia",
+      "Apache ECharts",
+      "MapLibre GL"
+    ],
+    "shot": {
+      "large": "airwise/desktop-1.webp"
+    },
     "repo": "Airwise-Platform-Vue",
     "live": "https://airwise.dawidolko.pl/",
     "video": "",
@@ -113,6 +169,16 @@
       "About 885 European cities from the Urban Audit",
       "Head to head for two or three cities"
     ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "React Router",
+      "Tailwind CSS",
+      "Apache ECharts"
+    ],
+    "shot": {
+      "large": "citymatch/desktop-1.webp"
+    },
     "repo": "Citymatch-Platform-React",
     "live": "https://citymatch.dawidolko.pl/",
     "video": "",
@@ -130,6 +196,15 @@
       "Attendance and party-line dissent",
       "Neutral SVG hemicycle with table fallback"
     ],
+    "stack": [
+      "Astro",
+      "Vue",
+      "TypeScript",
+      "Pagefind"
+    ],
+    "shot": {
+      "large": "rollcall/desktop-1.webp"
+    },
     "repo": "Rollcall-Platform-Astro",
     "live": "https://rollcall.dawidolko.pl/pl/",
     "video": "",
@@ -147,6 +222,16 @@
       "KRS, MF VAT white list, VIES and GLEIF registers",
       "Zero-logging Hono Cloudflare Worker"
     ],
+    "stack": [
+      "Preact",
+      "TypeScript",
+      "Vanilla Extract",
+      "Hono",
+      "Cloudflare Workers"
+    ],
+    "shot": {
+      "large": "verifirm/desktop-1.webp"
+    },
     "repo": "Verifirm-Platform-Preact",
     "live": "https://verifirm.dawidolko.pl/",
     "video": "",
@@ -164,6 +249,16 @@
       "Live METAR weather and VFR/MVFR/IFR badges",
       "Split-flap dark board and blueprint light theme"
     ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "TanStack Query",
+      "Hono",
+      "Cloudflare Workers"
+    ],
+    "shot": {
+      "large": "skyboard/desktop-1.webp"
+    },
     "repo": "Skyboard-Platform-React",
     "live": "https://skyboard.dawidolko.pl/",
     "video": "",
@@ -181,6 +276,16 @@
       "275 sourced rules with fixes",
       "Learns your project's conventions"
     ],
+    "stack": [
+      "Node.js",
+      "JavaScript",
+      "Markdown",
+      "Biome"
+    ],
+    "shot": {
+      "large": "frontend-skills/desktop-1.webp",
+      "small": "frontend-skills/poster.webp"
+    },
     "repo": "frontend-skills",
     "live": "https://skills.dawidolko.pl",
     "video": "",
@@ -198,6 +303,16 @@
       "Memes read by a vision model",
       "Batch moderation with TXT and SVG reports"
     ],
+    "stack": [
+      "Python",
+      "Ollama",
+      "Gradio",
+      "Docker",
+      "RAG"
+    ],
+    "shot": {
+      "large": "comment-moderator-llm/shot-1.webp"
+    },
     "repo": "CommentModerator-LLM-Python",
     "live": "",
     "video": "",
@@ -215,6 +330,16 @@
       "Hybrid search with bge-m3",
       "Questions about photos"
     ],
+    "stack": [
+      "Python",
+      "Ollama",
+      "Bielik",
+      "RAG",
+      "Docker"
+    ],
+    "shot": {
+      "large": "student-assistant-llm/shot-1.webp"
+    },
     "repo": "StudentAssistant-LLM-Python",
     "live": "",
     "video": "",
@@ -232,6 +357,16 @@
       "Copy from a product photo",
       "Batch catalogue from a CSV"
     ],
+    "stack": [
+      "Python",
+      "Ollama",
+      "Gradio",
+      "Docker",
+      "LLM"
+    ],
+    "shot": {
+      "large": "marketing-creator-llm/shot-1.webp"
+    },
     "repo": "MarketingCreator-LLM-Python",
     "live": "",
     "video": "",
@@ -249,6 +384,18 @@
       "58 skills for 15 coding agents",
       "Open source under the MIT licence"
     ],
+    "stack": [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Electron",
+      "React Aria",
+      "Astro"
+    ],
+    "shot": {
+      "large": "skribly/desktop-1.webp",
+      "small": "skribly/poster.webp"
+    },
     "repo": "",
     "live": "https://skribly.pl",
     "video": "",
@@ -266,6 +413,15 @@
       "The print output is the deliverable",
       "Light palette forced when printing"
     ],
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "No JavaScript"
+    ],
+    "shot": {
+      "large": "cv/desktop-1.webp",
+      "small": "cv/poster.webp"
+    },
     "repo": "cv.dawidolko.pl",
     "live": "https://cv.dawidolko.pl",
     "video": "",
@@ -283,6 +439,16 @@
       "Components",
       "Platforms"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "zbudujkompa/desktop-1.webp",
+      "small": "zbudujkompa/poster.webp"
+    },
     "repo": "ZbudujKompa",
     "live": "https://zbudujkompa.dawidolko.pl/pl",
     "video": "",
@@ -300,6 +466,18 @@
       "Everything editable in Filament",
       "Page content is data"
     ],
+    "stack": [
+      "Laravel",
+      "PHP",
+      "Filament",
+      "Tailwind CSS",
+      "Alpine.js",
+      "MySQL"
+    ],
+    "shot": {
+      "large": "mp-industries/desktop-1.webp",
+      "small": "mp-industries/poster.webp"
+    },
     "repo": "",
     "live": "https://mp-industries.pl",
     "video": "",
@@ -317,6 +495,16 @@
       "Open the finished CV in its own tab",
       "Import an existing CV from a PDF"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "cvforge/desktop-1.webp",
+      "small": "cvforge/poster.webp"
+    },
     "repo": "CVForge-Platform",
     "live": "https://cvforge.dawidolko.pl",
     "video": "",
@@ -334,6 +522,16 @@
       "Delete, not just disable",
       "Nothing is uploaded"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "reelcut/desktop-1.webp",
+      "small": "reelcut/poster.webp"
+    },
     "repo": "ReelCut-Platform",
     "live": "https://reelcut.dawidolko.pl",
     "video": "",
@@ -351,6 +549,17 @@
       "Double-Entry Ledger",
       "Instant Internal Transfers"
     ],
+    "stack": [
+      "Nuxt",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Vitest"
+    ],
+    "shot": {
+      "large": "neobank/desktop-1.webp",
+      "small": "neobank/poster.webp"
+    },
     "repo": "NeoBank-Platform-Nuxt",
     "live": "https://neobank.dawidolko.pl",
     "video": "",
@@ -368,6 +577,16 @@
       "Full catalog",
       "Cart & checkout"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "bodykit/desktop-1.webp",
+      "small": "bodykit/poster.webp"
+    },
     "repo": "BodyKit-Shop-Frontend-NextJS",
     "live": "https://bodykit.dawidolko.pl",
     "video": "",
@@ -385,6 +604,16 @@
       "Splits that include the leftover distance",
       "Three plans, one price each"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "ezpace/desktop-1.webp",
+      "small": "ezpace/poster.webp"
+    },
     "repo": "EzPace-Platform-NextJS",
     "live": "https://ezpace.dawidolko.pl",
     "video": "",
@@ -402,6 +631,16 @@
       "A sample report card in the hero",
       "Honest results section"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "ezscout/desktop-1.webp",
+      "small": "ezscout/poster.webp"
+    },
     "repo": "EzScout-Platform-NextJS",
     "live": "https://ezscout.dawidolko.pl",
     "video": "",
@@ -419,6 +658,16 @@
       "18-configuration grid search",
       "Random Forest reference"
     ],
+    "stack": [
+      "Python",
+      "PyTorch",
+      "scikit-learn",
+      "pandas",
+      "Streamlit"
+    ],
+    "shot": {
+      "large": "airline-passenger-satisfaction/shot-1.webp"
+    },
     "repo": "Airline-Passenger-Classifier-Python-MLP-Classifier-Python",
     "live": "",
     "video": "",
@@ -436,6 +685,16 @@
       "Automatic data acquisition",
       "Full EDA suite"
     ],
+    "stack": [
+      "Python",
+      "scikit-learn",
+      "pandas",
+      "Streamlit",
+      "Kaggle"
+    ],
+    "shot": {
+      "large": "cyber-security-attacks-classifier/shot-1.webp"
+    },
     "repo": "CyberAttack-Classifier-Python",
     "live": "",
     "video": "",
@@ -453,6 +712,16 @@
       "Nine classifier variants",
       "Majority-voting ensemble"
     ],
+    "stack": [
+      "Python",
+      "scikit-learn",
+      "pandas",
+      "Plotly",
+      "Streamlit"
+    ],
+    "shot": {
+      "large": "wine-quality-classification/shot-1.webp"
+    },
     "repo": "WineQuality-Classifier-Python",
     "live": "",
     "video": "",
@@ -470,6 +739,17 @@
       "Pagination",
       "Sorting"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Mantine",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "bitrecruit/desktop-1.webp",
+      "small": "bitrecruit/poster.webp"
+    },
     "repo": "BitRecruit-Platform-NextJS",
     "live": "https://bitrecruit.dawidolko.pl",
     "video": "",
@@ -487,6 +767,17 @@
       "Movie Detail",
       "Seat Selection"
     ],
+    "stack": [
+      "Angular",
+      "TypeScript",
+      "Node.js",
+      "Sequelize",
+      "MySQL",
+      "Tailwind CSS"
+    ],
+    "shot": {
+      "large": "cinemareserve/shot-1.webp"
+    },
     "repo": "CinemaReserve-Project-Node-Angular",
     "live": "",
     "video": "https://youtu.be/7ygXIAm0sFc",
@@ -504,6 +795,16 @@
       "Post Detail Pages",
       "Category System"
     ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Ant Design",
+      "Styled Components"
+    ],
+    "shot": {
+      "large": "devpulse/desktop-1.webp",
+      "small": "devpulse/poster.webp"
+    },
     "repo": "DevTechBlog-Platform-React",
     "live": "https://devtechblog.dawidolko.pl",
     "video": "",
@@ -521,6 +822,17 @@
       "Filtering & Sorting",
       "JWT Authentication"
     ],
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "React",
+      "TypeScript",
+      "MariaDB",
+      "Docker"
+    ],
+    "shot": {
+      "large": "movievault/shot-1.webp"
+    },
     "repo": "MovieVault-Project-SpringBoot-React",
     "live": "",
     "video": "https://youtu.be/ooIoa_PGRzk",
@@ -538,6 +850,17 @@
       "Content-Based Filtering",
       "Association Rules"
     ],
+    "stack": [
+      "Python",
+      "Django",
+      "React",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "shot": {
+      "large": "smartrecommender/desktop-1.webp",
+      "small": "smartrecommender/poster.webp"
+    },
     "repo": "SmartRecommender-Project-Django-React",
     "live": "https://project.dawidolko.pl",
     "video": "",
@@ -555,6 +878,17 @@
       "Type-checked before it ships",
       "Content as typed data"
     ],
+    "stack": [
+      "Vue.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vite",
+      "Pinia"
+    ],
+    "shot": {
+      "large": "hirudozdrowie/desktop-1.webp",
+      "small": "hirudozdrowie/poster.webp"
+    },
     "repo": "",
     "live": "https://hirudozdrowie.com",
     "video": "",
@@ -572,6 +906,17 @@
       "Six Hardware Categories",
       "Detailed Specifications"
     ],
+    "stack": [
+      "Vue",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Cypress"
+    ],
+    "shot": {
+      "large": "workstation/desktop-1.webp",
+      "small": "workstation/poster.webp"
+    },
     "repo": "WorkStation-Vue-TypeScript",
     "live": "https://workstation.dawidolko.pl",
     "video": "",
@@ -589,6 +934,14 @@
       "Rules exported as JSON",
       "Membership functions plotted"
     ],
+    "stack": [
+      "Python",
+      "TensorFlow",
+      "scikit-learn",
+      "pandas",
+      "Streamlit"
+    ],
+    "shot": null,
     "repo": "Comparison-ANFIS-Classical-Machine-Learning-Models-Python",
     "live": "",
     "video": "https://youtu.be/O3X3MsWPVi8",
@@ -606,6 +959,16 @@
       "Assignment System",
       "Seven Ticket Statuses"
     ],
+    "stack": [
+      "Vue.js",
+      "ASP.NET Core",
+      "MySQL",
+      "TypeScript",
+      "Docker"
+    ],
+    "shot": {
+      "large": "it-help-desk/desktop-1.webp"
+    },
     "repo": "ITHelpDeskSystem-Project-ASPNetCore-Vue",
     "live": "https://ithelpdesk.dawidolko.pl",
     "video": "https://youtu.be/CjPaI4beypc",
@@ -623,6 +986,17 @@
       "Tasks with a history",
       "Projects, teams and members as real relations"
     ],
+    "stack": [
+      "Java",
+      "JavaFX",
+      "MariaDB",
+      "Maven",
+      "JUnit 5",
+      "iText"
+    ],
+    "shot": {
+      "large": "taskapp/shot-1.webp"
+    },
     "repo": "TaskApp-JavaFX",
     "live": "",
     "video": "",
@@ -640,6 +1014,17 @@
       "Descriptive statistics on demand",
       "Both correlation matrices, side by side"
     ],
+    "stack": [
+      "Python",
+      "PySimpleGUI",
+      "pandas",
+      "scikit-learn",
+      "Matplotlib"
+    ],
+    "shot": {
+      "large": "datafusion/desktop-1.webp",
+      "small": "datafusion/poster.webp"
+    },
     "repo": "DataFusion-App-Python",
     "live": "https://datafusion.dawidolko.pl",
     "video": "",
@@ -657,6 +1042,16 @@
       "A navigation that reacts to position",
       "A burger menu that closes itself"
     ],
+    "stack": [
+      "HTML5",
+      "Sass",
+      "JavaScript",
+      "WebP"
+    ],
+    "shot": {
+      "large": "framevision/desktop-1.webp",
+      "small": "framevision/poster.webp"
+    },
     "repo": "FrameVision-Project-HTML-CSS-JS-SASS",
     "live": "https://framevision.dawidolko.pl",
     "video": "",
@@ -674,6 +1069,15 @@
       "Three range sliders, not six number fields",
       "A panel that expands"
     ],
+    "stack": [
+      "Vue.js",
+      "Vite",
+      "noUiSlider"
+    ],
+    "shot": {
+      "large": "rent-app/desktop-1.webp",
+      "small": "rent-app/poster.webp"
+    },
     "repo": "Rent-App-Vue",
     "live": "https://rent.dawidolko.pl",
     "video": "",
@@ -691,6 +1095,15 @@
       "Quantities keyed by product name",
       "A sidebar, not a separate page"
     ],
+    "stack": [
+      "React",
+      "React Router",
+      "styled-components"
+    ],
+    "shot": {
+      "large": "kebab/desktop-1.webp",
+      "small": "kebab/poster.webp"
+    },
     "repo": "Kebab-Project-React",
     "live": "https://kebab.dawidolko.pl",
     "video": "",
@@ -708,6 +1121,16 @@
       "The dataset ships with the code",
       "A basket per account"
     ],
+    "stack": [
+      "Vue.js",
+      "Firebase",
+      "Firestore",
+      "Pinia",
+      "Vite"
+    ],
+    "shot": {
+      "large": "shop/shot-1.webp"
+    },
     "repo": "Shop-Vue-Firestore-Demo",
     "live": "",
     "video": "https://www.youtube.com/watch?v=WTi2i2wHPt0",
@@ -725,6 +1148,16 @@
       "Exports match the screen",
       "One person, their whole history"
     ],
+    "stack": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Blade",
+      "dompdf"
+    ],
+    "shot": {
+      "large": "employee-directory/shot-1.webp"
+    },
     "repo": "Employees-List-Project-Laravel",
     "live": "",
     "video": "https://youtu.be/IrXowM1RJ0U?si=BhE7ExEXMQ9pChby",
@@ -742,6 +1175,15 @@
       "One stylesheet per section",
       "Nine sections that stand alone"
     ],
+    "stack": [
+      "Vue.js",
+      "Vue CLI",
+      "CSS3"
+    ],
+    "shot": {
+      "large": "layout-simple/desktop-1.webp",
+      "small": "layout-simple/poster.webp"
+    },
     "repo": "Layout-Simple-Vue",
     "live": "https://simplelayout.dawidolko.pl",
     "video": "",
@@ -759,6 +1201,15 @@
       "Checkout writes the paperwork",
       "Browse by category or by brand"
     ],
+    "stack": [
+      "Laravel",
+      "PHP",
+      "Vue.js",
+      "Pinia",
+      "Vite",
+      "MySQL"
+    ],
+    "shot": null,
     "repo": "Shop-App-Laravel-Vue",
     "live": "",
     "video": "",
@@ -776,6 +1227,17 @@
       "Your own list of cities",
       "Search any city in the world"
     ],
+    "stack": [
+      "Laravel",
+      "PHP",
+      "React",
+      "Vite",
+      "Sass",
+      "MySQL"
+    ],
+    "shot": {
+      "large": "weather-app/shot-1.webp"
+    },
     "repo": "Weather-App-Laravel-React",
     "live": "",
     "video": "",
@@ -793,6 +1255,15 @@
       "Sender and receiver are separate screens",
       "Transfer history"
     ],
+    "stack": [
+      "Kotlin",
+      "Android",
+      "Gradle",
+      "Jetpack Compose"
+    ],
+    "shot": {
+      "large": "wifidirect-file-transfer/shot-1.webp"
+    },
     "repo": "WiFiDirectFileTransfer-Kotlin",
     "live": "",
     "video": "https://www.youtube.com/shorts/CwdRK33g_8U",
@@ -810,6 +1281,16 @@
       "Modular SASS architecture",
       "Responsive image pipeline"
     ],
+    "stack": [
+      "HTML5",
+      "SASS",
+      "JavaScript",
+      "webpack"
+    ],
+    "shot": {
+      "large": "dawidolko-pl/desktop-1.webp",
+      "small": "dawidolko-pl/poster.webp"
+    },
     "repo": "dawidolko.pl",
     "live": "https://dawidolko.pl",
     "video": "",
@@ -827,6 +1308,14 @@
       "A date chosen at the point of buying",
       "Roles enforced by middleware"
     ],
+    "stack": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Blade",
+      "Docker"
+    ],
+    "shot": null,
     "repo": "LanguageCourses-Project-Laravel",
     "live": "",
     "video": "https://youtu.be/Rjnw00AN1Xw",
@@ -844,6 +1333,17 @@
       "Logic in PL/SQL where it belongs",
       "Two guards, two areas"
     ],
+    "stack": [
+      "Laravel",
+      "PHP",
+      "Oracle",
+      "PL/SQL",
+      "Blade"
+    ],
+    "shot": {
+      "large": "techbyte/desktop-1.webp",
+      "small": "techbyte/poster.webp"
+    },
     "repo": "TechByte-Project-Laravel",
     "live": "https://techbyte.dawidolko.pl",
     "video": "",
@@ -861,6 +1361,14 @@
       "Rentals, not purchases",
       "Loyalty points and referral codes"
     ],
+    "stack": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Stripe",
+      "Hoa Ruler"
+    ],
+    "shot": null,
     "repo": "RentalVOD-Project-Laravel",
     "live": "",
     "video": "https://www.youtube.com/watch?v=uPIp8MLDDec",
@@ -878,6 +1386,17 @@
       "Live weather with a search history",
       "A note manager as a real class"
     ],
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "OpenWeatherMap",
+      "WebP"
+    ],
+    "shot": {
+      "large": "widgetmart/desktop-1.webp",
+      "small": "widgetmart/poster.webp"
+    },
     "repo": "WidgetMart-Project-HTML-CSS-JS",
     "live": "https://projekt2.dawidolko.pl",
     "video": "",
@@ -895,6 +1414,13 @@
       "A PIN gate with card selection",
       "Four operations, each its own window"
     ],
+    "stack": [
+      "Java",
+      "MySQL",
+      "IntelliJ IDEA",
+      "PlantUML"
+    ],
+    "shot": null,
     "repo": "ATM-System-Java-Swing",
     "live": "",
     "video": "https://www.youtube.com/watch?v=PrwN3nVvUKE",
@@ -912,6 +1438,17 @@
       "Sixteen pages, one visual language",
       "A full purchase path"
     ],
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "No JavaScript",
+      "JSON-LD",
+      "W3C"
+    ],
+    "shot": {
+      "large": "curiosities-magazine/desktop-1.webp",
+      "small": "curiosities-magazine/poster.webp"
+    },
     "repo": "CuriositiesMagazine-Project-HTML-CSS",
     "live": "https://projekt1.dawidolko.pl",
     "video": "",
@@ -929,6 +1466,16 @@
       "Scroll as a narrative device",
       "Page transitions, not page jumps"
     ],
+    "stack": [
+      "React",
+      "React Router",
+      "Sass",
+      "Framer Motion"
+    ],
+    "shot": {
+      "large": "fitnessgym/desktop-1.webp",
+      "small": "fitnessgym/poster.webp"
+    },
     "repo": "FitnessGym-Project-React",
     "live": "https://fitnessgym.dawidolko.pl",
     "video": "",
@@ -946,6 +1493,16 @@
       "Duplicate protection with feedback",
       "The catalogue is data"
     ],
+    "stack": [
+      "HTML5",
+      "Sass",
+      "JavaScript",
+      "WebP"
+    ],
+    "shot": {
+      "large": "f1-zone/desktop-1.webp",
+      "small": "f1-zone/poster.webp"
+    },
     "repo": "F1Zone-Project-HTML-CSS-JS-SASS",
     "live": "https://f1.dawidolko.pl",
     "video": "",
@@ -963,6 +1520,15 @@
       "A working start menu",
       "Fluent UI for the controls"
     ],
+    "stack": [
+      "React",
+      "Fluent UI",
+      "Firebase",
+      "EmailJS"
+    ],
+    "shot": {
+      "large": "windows-desktop-portfolio/desktop-1.webp"
+    },
     "repo": "Windows-Simulaing-System-GUI",
     "live": "https://windows.dawidolko.pl",
     "video": "",
@@ -982,6 +1548,15 @@
       "A GNOME dock and window behaviour",
       "Static export"
     ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "EmailJS"
+    ],
+    "shot": {
+      "large": "ubuntu-desktop-portfolio/desktop-1.webp"
+    },
     "repo": "Ubuntu-Simulaing-System-GUI",
     "live": "https://ubuntu.dawidolko.pl",
     "video": "",
@@ -1001,6 +1576,15 @@
       "A toy terminal",
       "A music player"
     ],
+    "stack": [
+      "Vue.js",
+      "Vuetify",
+      "Tailwind CSS",
+      "Markdown"
+    ],
+    "shot": {
+      "large": "deepin-desktop-portfolio/desktop-1.webp"
+    },
     "repo": "Linux-Simulaing-System-GUI",
     "live": "https://linux.dawidolko.pl",
     "video": "",
@@ -1020,6 +1604,16 @@
       "Launchpad and window management",
       "A real markdown editor"
     ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Framer Motion",
+      "Milkdown"
+    ],
+    "shot": {
+      "large": "macos-desktop-portfolio/desktop-1.webp"
+    },
     "repo": "Macos-Simulaing-System-GUI",
     "live": "https://macos.dawidolko.pl",
     "video": "",
@@ -1039,6 +1633,15 @@
       "Complete sites, not fragments",
       "Responsive throughout"
     ],
+    "stack": [
+      "HTML5",
+      "Bootstrap",
+      "CSS3"
+    ],
+    "shot": {
+      "large": "website-templates/desktop-1.webp",
+      "small": "website-templates/poster.webp"
+    },
     "repo": "Website-Templates",
     "live": "https://templateswebsite.dawidolko.pl",
     "video": "",
@@ -1056,6 +1659,15 @@
       "Honest about the unknowns",
       "Skin-tone variants"
     ],
+    "stack": [
+      "Jekyll",
+      "Markdown",
+      "GitHub Pages"
+    ],
+    "shot": {
+      "large": "github-achievements/desktop-1.webp",
+      "small": "github-achievements/poster.webp"
+    },
     "repo": "Github-Badges-Achievements",
     "live": "https://achievements.dawidolko.pl",
     "video": "",
@@ -1073,6 +1685,15 @@
       "Responsive Design",
       "Project Showcase"
     ],
+    "stack": [
+      "React",
+      "React Router",
+      "Bootstrap"
+    ],
+    "shot": {
+      "large": "portfolio/desktop-1.webp",
+      "small": "portfolio/poster.webp"
+    },
     "repo": "portfolio",
     "live": "https://olkodawid.dawidolko.pl",
     "video": "",
@@ -1090,6 +1711,14 @@
       "wp-content in git, core in the image",
       "A custom theme"
     ],
+    "stack": [
+      "WordPress",
+      "Docker",
+      "MySQL",
+      "WooCommerce",
+      "Elementor"
+    ],
+    "shot": null,
     "repo": "Wordpress-Cinema-Docker",
     "live": "",
     "video": "",

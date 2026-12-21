@@ -1,0 +1,105 @@
+/* The navigation bar, the phone menu, the support entry and the footer. */
+.site-header { position: sticky; top: 0; z-index: 50; }
+.nav { background: var(--paper); border-bottom: 1px solid var(--line); font-family: var(--sans); }
+.nav__in { display: flex; align-items: center; gap: var(--s-1); min-height: var(--nav); }
+.brand { display: inline-flex; align-items: center; gap: 0.6em; min-height: 2.75rem; margin-right: auto; color: var(--ink); font: 800 1.25rem / 1 var(--sans); letter-spacing: -0.02em; text-decoration: none; white-space: nowrap; }
+.brand .blaze { transition: transform 0.25s ease; }
+.brand:hover .blaze { transform: translateY(-3px); }
+.nav__list { display: flex; align-items: center; gap: 0.125rem; }
+.nav__link { position: relative; display: inline-flex; align-items: center; gap: 0.5em; min-height: 2.75rem; padding: 0 0.7rem; color: var(--ink); font-size: 1rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.nav__link:hover { color: var(--accent); }
+.nav__link .blaze { display: none; }
+.icon-btn { display: inline-grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: var(--r-control); background: transparent; color: var(--ink); cursor: pointer; }
+.icon-btn:hover, .icon-btn[aria-expanded="true"] { background: var(--tint); color: var(--accent); }
+.icon-btn svg { width: 1.5rem; height: 1.5rem; }
+.theme__moon { display: block; }
+.theme__sun { display: none; }
+[data-theme="night"] .theme__moon { display: none; }
+[data-theme="night"] .theme__sun { display: block; }
+
+.support { position: relative; }
+.support__panel { position: absolute; top: calc(100% + 0.6rem); right: 0; width: 19rem; padding: var(--s-2); border: 2px solid var(--ink); border-radius: var(--r-picture); background: var(--sheet); }
+.support__lead { margin: 0 0 var(--s-1); font: 700 1rem / 1.4 var(--sans); }
+.support__option { display: flex; align-items: center; gap: 0.75rem; min-height: 3.25rem; padding: 0.4rem 0.6rem; border-radius: var(--r-control); color: var(--ink); font-family: var(--sans); line-height: 1.25; text-decoration: none; }
+.support__option:hover { background: var(--tint); }
+.support__option svg { flex: none; width: 1.4rem; height: 1.4rem; }
+.support__option strong { display: block; font-size: 1rem; font-weight: 700; }
+.support__option small { display: block; color: var(--soft); font-size: var(--t-small); font-weight: 500; }
+
+@media (min-width: 1120px) {
+  .nav__bar-only, .nav__menu-only { display: none; }
+  .nav__link[aria-current]::after { content: ""; position: absolute; inset: auto 0.7rem -0.87rem; height: 9px; background: linear-gradient(var(--blaze) 3px, var(--accent) 3px 6px, var(--blaze) 6px); }
+  .nav__tools { display: flex; align-items: center; }
+  .nav__list > li:last-child { margin-left: 0.75rem; }
+}
+
+/* Below that the ten entries become a page of their own. */
+@media (max-width: 1119px) {
+  :root { --nav: 4rem; }
+  .nav__wide-only { display: none; }
+  .nav__list {
+    position: fixed;
+    inset: var(--nav) 0 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: var(--s-1) var(--s-gutter) 10rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--paper);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-0.75rem);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s 0.2s;
+  }
+  .nav.is-open .nav__list { visibility: visible; opacity: 1; transform: none; transition: opacity 0.2s ease, transform 0.2s ease; }
+  .nav__list > li:not(.nav__menu-only) { border-bottom: 1px solid var(--line); }
+  .nav__link { display: flex; min-height: 3.5rem; padding: 0; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; }
+  .nav__link[aria-current] .blaze { display: inline-block; }
+  .nav__menu-only .support__options { display: grid; gap: var(--s-1); margin-top: var(--s-3); }
+  .nav__menu-only .support__option { border: 1px solid var(--line); background: var(--sheet); }
+  .burger { position: relative; }
+  .burger i { position: absolute; left: 0.65rem; width: 1.45rem; height: 3px; background: currentColor; transition: transform 0.22s ease, opacity 0.15s ease; }
+  .burger i:nth-child(1) { transform: translateY(-7px); }
+  .burger i:nth-child(3) { transform: translateY(7px); }
+  .is-open .burger i:nth-child(1) { transform: rotate(45deg); }
+  .is-open .burger i:nth-child(2) { opacity: 0; }
+  .is-open .burger i:nth-child(3) { transform: rotate(-45deg); }
+}
+@media (min-width: 560px) and (max-width: 1119px) {
+  .nav__menu-only .support__options { grid-template-columns: 1fr 1fr; }
+}
+
+.footer { padding-block: var(--s-8) var(--s-4); border-top: 1px solid var(--line); background: var(--tint); }
+.footer__grid { display: grid; gap: var(--s-6) var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); }
+.footer h2 { margin-bottom: var(--s-1); font-size: var(--t-body); letter-spacing: -0.01em; }
+.footer__who { display: flex; align-items: center; gap: 0.6em; }
+.footer__links a { min-width: 2.75rem; display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--ink); font: 500 1rem / 1.3 var(--sans); text-decoration: none; }
+.footer__links a:hover { color: var(--accent); text-decoration: underline; }
+.footer__about { max-width: 20rem; }
+.footer__end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--s-4); margin-top: var(--s-6); padding-top: var(--s-2); border-top: 1px solid var(--line); }
+.footer__end p { margin: 0; }
+@media (min-width: 900px) {
+  .footer__grid { grid-template-columns: 1.5fr 0.8fr 0.8fr 0.9fr 1.7fr; }
+}
+/* The page end clears the two floating buttons in the bottom corner. */
+@media (max-width: 1400px) {
+  .footer { padding-bottom: 9.5rem; }
+}
+
+/* Donation links and the install button. public/pwa.js sets data-pwa when the browser offers an install. */
+.give__actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: var(--s-1); }
+.give .btn { flex: 1 1 11rem; min-height: 2.75rem; padding-inline: 0.9em; font-size: var(--t-small); }
+.give .give__install { display: none; flex-basis: 100%; }
+html[data-pwa="prompt"] .give .give__install, html[data-pwa="ios"] .give .give__install { display: inline-flex; }
+.give__lead { margin: 0; font: 800 var(--t-body) / 1.3 var(--sans); letter-spacing: -0.01em; }
+.give__hint { margin-top: var(--s-1); }
+
+/* The two floating buttons come with their own colours; these join them to the page. */
+body .supb { --supb-accent: #a8121a; }
+.menu-open .a11yp, .menu-open .supb { display: none; }
+.menu-open { overflow: hidden; }
+
+@media print {
+  .site-header, .footer, .supb { display: none; }
+}
