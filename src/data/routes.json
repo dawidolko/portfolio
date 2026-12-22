@@ -1,13 +1,13 @@
 {
   "/": {
     "title": "Dawid Olko | Fullstack / AI Developer Portfolio",
-    "description": "Dawid Olko is a Fullstack / AI Developer from Rzeszów, Poland, building with Laravel, Django, React and Vue.js. View projects, blog and resume.",
+    "description": "Dawid Olko is a Fullstack / AI Developer from Rzeszów, Poland, building with Laravel, Django, React and Vue.js. View his projects, blog and resume.",
     "heading": "Dawid Olko, Fullstack / AI Developer"
   },
   "/project": {
     "title": "Projects | Dawid Olko, Fullstack / AI Developer",
     "description": "Projects by Dawid Olko: Skribly, SmartRecommender, NeoBank, WorkStation and more, built with React, Vue, Laravel, Django and TypeScript.",
-    "heading": "Projects"
+    "heading": "My Recent Works"
   },
   "/about": {
     "title": "About | Dawid Olko, Fullstack / AI Developer",
@@ -17,7 +17,7 @@
   "/resume": {
     "title": "Resume | Dawid Olko, Fullstack / AI Developer",
     "description": "Resume of Dawid Olko, Fullstack / AI Developer from Rzeszów, Poland. Read it in the browser or download the PDF in English or Polish.",
-    "heading": "Resume of Dawid Olko"
+    "heading": "Resume — Dawid Olko"
   },
   "/blog": {
     "title": "Blog | Dawid Olko, Fullstack / AI Developer",

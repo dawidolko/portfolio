@@ -5,7 +5,7 @@ emerge — do not pad sections with content that is not established yet.
 
 ## What this project is
 
-A single-page React portfolio (Create React App, React Router, no CSS framework)
+A single-page React portfolio (Create React App, React Router, react-bootstrap)
 deployed to GitHub Pages. It presents projects, a blog, a résumé viewer and an
 about page.
 
@@ -43,12 +43,10 @@ Non-negotiable, and cheap if you keep to the existing components:
 
 ## Styling
 
-Read [docs/styleguide.md](docs/styleguide.md) before changing how anything looks. `src/styles/tokens.css` holds every
-colour, size and space for the day and the night theme; the other files use those names only. Check both themes. When a
-part changes, `/styleguide` (`src/pages/Styleguide.js`) shows it too.
-
-The theme is set before the first paint by `scripts/theme-boot.js`, which the build puts inline and allows in the
-Content-Security-Policy by its hash. Nothing else may be inline.
+`src/style.css` is loaded **after** Bootstrap so the project's own rules — the
+focus ring in particular — win on source order. Do not move the Bootstrap import
+below it: Bootstrap ships `.btn:focus-visible { outline: 0 }`, which collapses
+the focus ring back into an invisible border.
 
 ## Prerendering
 
@@ -65,16 +63,13 @@ the build and in the browser:
 ## Project data
 
 `src/data/projects.json` and `project-cards.json` are copies of `data/projects.json` in the dawidolko.pl
-repository; change the data there and run `npm run projects:sync`, never edit the copies. `src/data/highlights.json` is
-this site's own: which projects get a large row or a tile, in what order and with what text. The date rule
+repository; change the data there and run `npm run projects:sync`, never edit the copies. The date rule
 lives there too: `end` is `present` only for projects still worked on (Skribly, the personal sites, the CV,
 MP Industries); every other project ends in the month of its last feature commit.
 
 ## Before finishing
 
 - [ ] `npm run build` succeeds.
-- [ ] `CI=true npm test` passes.
-- [ ] Both themes look right at 360 px and 1440 px.
 - [ ] Keyboard focus is visible on every interactive element.
 - [ ] One `<h1>` per route and no skipped heading levels.
 - [ ] No secrets committed.

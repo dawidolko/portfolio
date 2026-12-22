@@ -1,0 +1,22 @@
+html {
+  overscroll-behavior: none;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Plus Jakarta Sans",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0a1410;
+  background-image: linear-gradient(to left, rgb(15 25 20), rgb(10 20 16));
+}
+
+code,
+.Typewriter__wrapper,
+.Typewriter__cursor {
+  font-family: "JetBrains Mono", monospace !important;
+}

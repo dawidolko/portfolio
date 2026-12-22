@@ -1,15 +1,25 @@
 import React, { lazy, Suspense } from "react";
-import { BrowserRouter as Router, matchRoutes, Route, Routes } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-import PageMeta from "./components/PageMeta";
+import {
+  BrowserRouter as Router,
+  matchRoutes,
+  Route,
+  Routes
+} from "react-router-dom";
 import ScrollToTop from "./components/ScrollToTop";
-import { SkriblyGate } from "./components/Skribly";
-import "./styles/tokens.css";
-import "./styles/base.css";
-import "./styles/chrome.css";
-import "./styles/pages.css";
-import "./styles/skribly.css";
+import PageMeta from "./components/PageMeta";
+/*
+ * Bootstrap first so the project's own styles (including the focus rules in
+ * style.css) cascade over the framework defaults rather than under them.
+ * Bootstrap's `.btn:focus-visible { outline: 0 }` otherwise wins on source
+ * order and collapses the focus ring.
+ */
+import "bootstrap/dist/css/bootstrap.min.css";
+import "./style.css";
+import "./App.css";
+import "./components/Projects/ProjectUi.css";
+import "./components/Projects/ProjectDetail.css";
 
 /*
  * A page that is already loaded renders without Suspense. Hydration needs that:
@@ -38,14 +48,13 @@ function page(load) {
 }
 
 const pages = [
-  { path: "/", Page: page(() => import("./pages/Home")) },
-  { path: "/project", Page: page(() => import("./pages/Projects")) },
-  { path: "/project/:slug", Page: page(() => import("./pages/ProjectDetail")) },
-  { path: "/about", Page: page(() => import("./pages/About")) },
-  { path: "/resume", Page: page(() => import("./pages/Resume")) },
-  { path: "/blog", Page: page(() => import("./pages/Blog")) },
-  { path: "/styleguide", Page: page(() => import("./pages/Styleguide")) },
-  { path: "*", Page: page(() => import("./pages/NotFound")) },
+  { path: "/", Page: page(() => import("./components/Home/Home")) },
+  { path: "/project", Page: page(() => import("./components/Projects/Projects")) },
+  { path: "/project/:slug", Page: page(() => import("./components/Projects/ProjectDetail")) },
+  { path: "/about", Page: page(() => import("./components/About/About")) },
+  { path: "/resume", Page: page(() => import("./components/Resume/ResumeNew")) },
+  { path: "/blog", Page: page(() => import("./components/Blog/Blog")) },
+  { path: "*", Page: page(() => import("./components/NotFound")) },
 ];
 
 export function preloadPage(pathname) {
@@ -55,31 +64,31 @@ export function preloadPage(pathname) {
 function App() {
   return (
     <Router>
-      <a
-        className="skip"
-        href="#main-content"
+      <div className="App" id="scroll">
+        <a className="skip-link" href="#main-content"
         onClick={(event) => {
           event.preventDefault();
           const main = document.getElementById("main-content");
+          if (!main) return;
           main.focus();
-          main.scrollIntoView({ block: "start" });
+          main.scrollIntoView({ behavior: "smooth", block: "start" });
         }}>
-        Skip to main content
-      </a>
-      <header className="site-header">
-        <Navbar />
-      </header>
-      <ScrollToTop />
-      <PageMeta />
-      <SkriblyGate />
-      <main id="main-content" tabIndex={-1}>
-        <Routes>
-          {pages.map(({ path, Page }) => (
-            <Route key={path} path={path} element={<Page />} />
-          ))}
-        </Routes>
-      </main>
-      <Footer />
+          Skip to main content
+        </a>
+        <header className="site-header">
+          <Navbar />
+        </header>
+        <ScrollToTop />
+        <PageMeta />
+        <main id="main-content" tabIndex={-1}>
+          <Routes>
+            {pages.map(({ path, Page }) => (
+              <Route key={path} path={path} element={<Page />} />
+            ))}
+          </Routes>
+        </main>
+        <Footer />
+      </div>
     </Router>
   );
 }

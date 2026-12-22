@@ -14,7 +14,6 @@
  * also left out of sitemap.xml. build/404.html answers everything else with a
  * real 404 status.
  */
-const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 const { JSDOM, ResourceLoader, VirtualConsole } = require("jsdom");
@@ -34,16 +33,6 @@ if (!fs.existsSync(indexPath)) {
 
 
 const shell = fs.readFileSync(indexPath, "utf8");
-
-/*
- * The theme has to be known before the first paint, so its script goes inline,
- * and the policy names that one script by its hash instead of allowing all.
- */
-const boot = fs
-  .readFileSync(path.join(__dirname, "theme-boot.js"), "utf8")
-  .replace(/\/\*[\s\S]*?\*\//g, "")
-  .replace(/\s*\n\s*/g, "");
-const bootHash = `'sha256-${crypto.createHash("sha256").update(boot).digest("base64")}'`;
 const manifest = JSON.parse(fs.readFileSync(path.join(buildDir, "asset-manifest.json"), "utf8"));
 
 const esc = (value) =>
@@ -91,9 +80,10 @@ function prerender(pathname) {
 /*
  * Drops every rule that needs a class or data attribute which appears in
  * neither the rendered pages nor the scripts those pages run, so classes added
- * at run time (the open menu, the Skribly overlay) keep their rules. Anything
- * unsure is kept: a rule only goes when something it requires is nowhere to be
- * found.
+ * at run time (a collapsing navbar, the tooltip) keep their rules. Custom
+ * properties nothing reads go too, which is most of Bootstrap's :root block.
+ * Anything unsure is kept: a rule only goes when something it requires is
+ * nowhere to be found.
  */
 function trimCss(css, sources) {
   const known = new Set(sources.join(" ").match(/[\w-]+/g));
@@ -106,6 +96,15 @@ function trimCss(css, sources) {
     if (kept.length === 0) rule.remove();
     else if (kept.length < rule.selectors.length) rule.selector = kept.join(",");
   });
+  for (let removed = true; removed; ) {
+    removed = false;
+    const read = new Set(tree.toString().match(/var\(--[\w-]+/g));
+    tree.walkDecls(/^--bs-/, (decl) => {
+      if (read.has(`var(${decl.prop}`) || known.has(decl.prop)) return;
+      decl.remove();
+      removed = true;
+    });
+  }
   tree.walkRules((rule) => {
     if (rule.nodes.length === 0) rule.remove();
   });
@@ -162,8 +161,6 @@ function renderPage({ title, description, url, robots, image, pathname, body, ch
   }
   const preloads = imagePreload(body) + chunks.map((src) => `<link rel="preload" as="script" href="${src}"/>`).join("");
   return html
-    .replace("script-src 'self'", () => `script-src 'self' ${bootHash}`)
-    .replace(/<meta name="theme-color"[^>]*>/, (meta) => `${meta}<script>${boot}</script>`)
     .replace(/<link[^>]*href="\/fonts\/fonts\.css"[^>]*>/, () => "")
     .replace(/<link[^>]*href="\/static\/css\/main\.[^>]*>/, () => `<style>${css}</style>`)
     .replace(/<link rel="preload" as="font"/, (font) => `${preloads}${font}`)
@@ -194,14 +191,6 @@ const pages = [
     image: `https://dawidolko.pl/src/assets/img/og/${p.slug}.jpg`,
   })),
   {
-    title: "Style guide | Dawid Olko",
-    description: "The colours, type, spacing and parts this site is made of.",
-    route: "styleguide",
-    pathname: "/styleguide/",
-    url: `${SITE}/styleguide/`,
-    robots: "noindex, follow",
-  },
-  {
     title: "Page not found | Dawid Olko",
     description: "This address does not exist on this site. Go back to the home page, or open the projects, about, resume or blog pages from the links above.",
     route: "404",
@@ -220,11 +209,10 @@ async function main() {
   const scripts = [...new Set([manifest.files["main.js"], ...pages.flatMap((page) => page.chunks)])]
     .map((file) => fs.readFileSync(path.join(buildDir, file), "utf8"));
   const panel = fs.readFileSync(path.join(buildDir, "a11y/a11y-panel.js"), "utf8");
-  const support = fs.readFileSync(path.join(buildDir, "support/support-button.js"), "utf8");
   const pwa = fs.readFileSync(path.join(buildDir, "pwa.js"), "utf8");
   const sheet = fs.readFileSync(path.join(buildDir, manifest.files["main.css"]), "utf8");
   const fonts = fs.readFileSync(path.join(buildDir, "fonts/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//, "").trim();
-  const css = fonts + trimCss(sheet, [...pages.map((page) => page.body), ...scripts, panel, support, pwa]);
+  const css = fonts + trimCss(sheet, [...pages.map((page) => page.body), ...scripts, panel, pwa]);
   console.log(`Inlined stylesheet: ${sheet.length} bytes trimmed to ${css.length}.`);
 
   for (const page of pages) {

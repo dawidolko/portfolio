@@ -1,48 +1,36 @@
 /*
- * Overpass for headings and controls, Brygada 1918 for text. Both are cut down to the letters of English and Polish.
- * The "fallback" faces reshape Arial and Georgia to the same widths, so the text does not move when the fonts arrive.
+ * Self-hosted Plus Jakarta Sans and JetBrains Mono, Latin and Latin Extended
+ * only, so no page depends on a third-party font host.
  */
 @font-face {
-  font-family: "Overpass";
-  font-weight: 500 800;
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 500;
   font-display: swap;
-  src: url("/fonts/overpass-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+2013-2026, U+20AC, U+2122;
+  src: url("/fonts/jetbrains-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: "Overpass";
-  font-weight: 500 800;
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 500;
   font-display: swap;
-  src: url("/fonts/overpass-latin-ext.woff2") format("woff2");
-  unicode-range: U+0100-024F;
+  src: url("/fonts/jetbrains-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: "Brygada 1918";
-  font-weight: 400 600;
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 300 800;
   font-display: swap;
-  src: url("/fonts/brygada-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+2013-2026, U+20AC, U+2122;
+  src: url("/fonts/jakarta-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: "Brygada 1918";
-  font-weight: 400 600;
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 300 800;
   font-display: swap;
-  src: url("/fonts/brygada-latin-ext.woff2") format("woff2");
-  unicode-range: U+0100-024F;
-}
-@font-face {
-  font-family: "Overpass fallback";
-  src: local("Arial Bold"), local("Arial-BoldMT");
-  size-adjust: 94%;
-  ascent-override: 104.2%;
-  descent-override: 30.3%;
-  line-gap-override: 0%;
-}
-@font-face {
-  font-family: "Brygada fallback";
-  src: local("Georgia");
-  size-adjust: 105.2%;
-  ascent-override: 87.4%;
-  descent-override: 23.8%;
-  line-gap-override: 0%;
+  src: url("/fonts/jakarta-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }

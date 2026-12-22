@@ -1,16 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" style="background-color: #0a1410">
   <head>
     <meta charset="utf-8" />
 
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://dawidolko.pl; font-src 'self'; connect-src 'self' https://dawidolko.pl https://github-contributions-api.jogruber.de; frame-src https://www.youtube-nocookie.com https://cv.dawidolko.pl; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <link rel="preload" as="font" type="font/woff2" href="%PUBLIC_URL%/fonts/overpass-latin.woff2" crossorigin />
-    <link rel="preload" as="font" type="font/woff2" href="%PUBLIC_URL%/fonts/brygada-latin.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="%PUBLIC_URL%/fonts/jakarta-latin.woff2" crossorigin />
     <link rel="stylesheet" href="%PUBLIC_URL%/fonts/fonts.css" />
-
-    <!-- Project screenshots live there. -->
-    <link rel="preconnect" href="https://dawidolko.pl" />
 
     <!-- Favicons -->
     <link rel="icon" href="%PUBLIC_URL%/favicon.svg" type="image/svg+xml" />
@@ -19,15 +15,15 @@
 
     <!-- Viewport & Theme -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#e7edef" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0a1410" />
+    <meta name="color-scheme" content="dark" />
 
     <!-- Primary Meta Tags -->
     <title>Dawid Olko | Fullstack / AI Developer Portfolio</title>
     <meta name="title" content="Dawid Olko | Fullstack / AI Developer Portfolio" />
     <meta
       name="description"
-      content="Dawid Olko is a Fullstack / AI Developer from Rzeszów, Poland, building with Laravel, Django, React and Vue.js. View projects, blog and resume." />
+      content="Dawid Olko is a Fullstack / AI Developer from Rzeszów, Poland, building with Laravel, Django, React and Vue.js. View his projects, blog and resume." />
     <meta
       name="keywords"
       content="Dawid Olko, Fullstack / AI Developer, Laravel, Django, React, Vue.js, TypeScript, PHP, Python, Docker, AI Developer, Portfolio, Rzeszów, Poland, dawidolko" />
@@ -70,7 +66,7 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Dawid Olko, Fullstack / AI Developer, by Lake Solina" />
+      content="Dawid Olko, Fullstack / AI Developer, working at his desk" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -86,7 +82,7 @@
       content="https://olkodawid.dawidolko.pl/og-image.jpg" />
     <meta
       name="twitter:image:alt"
-      content="Dawid Olko, Fullstack / AI Developer, by Lake Solina" />
+      content="Dawid Olko, Fullstack / AI Developer, working at his desk" />
 
 
     <!-- JSON-LD Structured Data -->
@@ -141,9 +137,28 @@
         }
       }
     </script>
-    <script src="/a11y/a11y-panel.js" data-accent="#1b4a60" data-position="right" defer></script>
+    <script src="/a11y/a11y-panel.js" data-accent="#1d4ed8" defer></script>
     <script src="%PUBLIC_URL%/pwa.js" defer></script>
-    <script src="%PUBLIC_URL%/support/support-button.js" data-position="right" defer></script>
+    <script src="%PUBLIC_URL%/support/support-button.js" defer></script>
+    <style>
+      .static-page {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 24px 12px;
+        color: #fff;
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+      .static-page img {
+        width: 100%;
+        max-width: 653px;
+        height: auto;
+        border-radius: 20px;
+      }
+      .static-page a {
+        color: #6ee7b7;
+        margin-right: 12px;
+      }
+    </style>
   </head>
 
   <body>

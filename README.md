@@ -1,77 +1,150 @@
-<a href="https://olkodawid.dawidolko.pl/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-night.webp">
-    <img src="docs/readme/banner-day.webp" alt="Dawid Olko, Fullstack / AI Developer from Rzeszów, Poland" width="100%">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://olkodawid.dawidolko.pl/"><img src="docs/readme/banner.webp" alt="dawidolko.pl — Portfolio: personal site. Personal portfolio website of Dawid Olko" width="100%"></a>
+</p>
 
-# Portfolio
+# dawidolko.pl — Portfolio
 
-The personal site of Dawid Olko, Fullstack / AI Developer from Rzeszów, Poland. It shows 64 projects with their
-screenshots, a photo blog, the current CV and the way to [Skribly](https://skribly.pl/). The look comes from Polish
-mountain trails: painted stripes mark where you are, signpost boards show where to go, and the night theme walks the
-yellow trail instead of the red one.
+> Personal portfolio website of **Dawid Olko** — Fullstack / AI Developer from Rzeszów, Poland.  
+> Built with **React.js**, featuring a modern dark theme with emerald accents.
 
-[Live site](https://olkodawid.dawidolko.pl/) | [Style guide](docs/styleguide.md) | [CV](https://cv.dawidolko.pl/en/) | [dawidolko.pl](https://dawidolko.pl/)
+![React](https://img.shields.io/badge/React-17-61DAFB?logo=react&logoColor=black)
+![React Router](https://img.shields.io/badge/React%20Router-6-CA4245?logo=reactrouter&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
+![WCAG](https://img.shields.io/badge/WCAG%202.1-AA-16A34A?logo=accessibleicon&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-## Screenshots
+**[Live site](https://olkodawid.dawidolko.pl/)** · [Screenshots](#️-screenshots) · [Getting started](#-getting-started)
 
-| Home, day | Home, night |
-| --- | --- |
-| ![Home page by day: the name, a signpost and a portrait by Lake Solina](docs/screenshots/home-day.webp) | ![Home page by night, on deep blue with the yellow trail](docs/screenshots/home-night.webp) |
+---
 
-| Projects | Skribly on the home page |
-| --- | --- |
-| ![Projects page with a technology filter and large rows](docs/screenshots/projects.webp) | ![Amber band with a signpost to the live parts of Skribly](docs/screenshots/skribly.webp) |
+## 🎯 Key Features
 
-| About | Blog |
-| --- | --- |
-| ![Skills with links to the projects that use them](docs/screenshots/about.webp) | ![Photo journal with wide and tall pictures](docs/screenshots/blog.webp) |
+- **Modern UI** — Dark theme with glassmorphism navbar, smooth animations, and emerald accent colors
+- **Responsive Design** — Fully optimized for mobile, tablet, and desktop
+- **Project Showcase** — Card grid with hover overlays, an info tooltip on every card and a detail page per project
+- **Skribly** — A home page section about my largest project, with links to its live parts
+- **Personal Blog** — Photo blog with lightbox viewer (fullscreen with close button)
+- **Resume/CV** — The live CV from cv.dawidolko.pl, readable on a phone, with a PDF download
+- **About Section** — Professional skillset badges, toolstack, and GitHub activity calendar
+- **SEO Optimized** — JSON-LD structured data, Open Graph tags, Google Search Console integration
+- **Performance** — Lazy loading, code splitting, optimized images, preconnect hints
+- **Particle Background** — Interactive particle animation across all pages
+- **Section Backgrounds** — Subtle greyscale photography backgrounds on each page
+- **Back to Top** — Floating scroll-to-top button
+- **Custom Font** — Plus Jakarta Sans for a polished, modern look
 
-## Features
+---
 
-- **Projects by technology.** Filter the list, or start from a skill on the About page. The address keeps the choice.
-- **Two designed themes.** The first visit follows the system, the switch in the bar is remembered.
-- **Ready before the script.** Every address is prerendered HTML that React then hydrates.
-- **Accessible.** Checked with axe against WCAG 2.2 AA in both themes, with a panel for text size, contrast and motion.
-- **Installable.** A PWA that opens offline, with an install button in the footer.
-- **One source of data.** Project text and screenshots come from [dawidolko.pl](https://github.com/dawidolko/dawidolko.pl).
+## 🖼️ Screenshots
 
-## Getting started
+| Home — animated intro | About — skills & GitHub activity |
+|---|---|
+| [<img src="docs/screenshots/home.webp" alt="Portfolio home page with typewriter intro and particle background"/>](docs/screenshots/home.webp) | [<img src="docs/screenshots/about.webp" alt="About page showing skillset badges, toolstack and GitHub contribution calendar"/>](docs/screenshots/about.webp) |
 
-Node.js 22 is what the deployment uses.
+| Projects — card grid | Blog — photo journal |
+|---|---|
+| [<img src="docs/screenshots/projects.webp" alt="Projects page with card grid and hover overlays linking to GitHub and live demos"/>](docs/screenshots/projects.webp) | [<img src="docs/screenshots/blog.webp" alt="Blog page with photo cards opening in a fullscreen lightbox"/>](docs/screenshots/blog.webp) |
+
+| Resume — the live CV from cv.dawidolko.pl |
+|---|
+| [<img src="docs/screenshots/resume.webp" alt="Resume page showing the live CV from cv.dawidolko.pl with a download button" width="49%"/>](docs/screenshots/resume.webp) |
+
+---
+
+## 🛠️ Technology Stack
+
+| Category       | Technologies                                        |
+| -------------- | --------------------------------------------------- |
+| **Framework**  | React.js 17                                         |
+| **Styling**    | React Bootstrap 5, Custom CSS                       |
+| **Routing**    | React Router v6                                     |
+| **Animations** | TSParticles, TypeWriter Effect |
+| **Data**       | React GitHub Calendar, Axios                        |
+| **PDF**        | React PDF                                           |
+| **Icons**      | React Icons                                         |
+| **Font**       | Plus Jakarta Sans, JetBrains Mono                   |
+| **Deployment** | GitHub Pages via GitHub Actions                     |
+
+---
+
+## 🚀 Getting Started
 
 ```bash
+# Clone the repository
 git clone https://github.com/dawidolko/portfolio.git
 cd portfolio
-npm ci
+
+# Install dependencies
+npm install
+
+# Start development server
 npm start
+
+# Build for production
+npm run build
 ```
 
-| Script | What it does |
-| --- | --- |
-| `npm start` | development server |
-| `npm run build` | production build and a static page for every address |
-| `npm test` | tests |
-| `npm run projects:sync` | copies the project data from dawidolko.pl |
+---
 
-A push to `main` publishes the site through GitHub Actions.
+## 📁 Project Structure
 
-## Structure
-
-```text
-public/        fonts, icons, service worker, accessibility panel, support button
-scripts/       prerendering, theme start-up, project data sync
+```
 src/
-  pages/       one file for each address
-  components/  navigation, signpost, project rows, Skribly, picture viewer
-  data/        routes, project data, chosen projects
-  styles/      tokens first, then base, chrome, pages, skribly
-docs/          style guide and pictures for this file
+├── assets/            # Images, SVGs, backgrounds, tech icons
+├── components/
+│   ├── About/         # About page, skills, tools, GitHub calendar
+│   ├── Blog/          # Blog cards with lightbox and hover overlay
+│   ├── Home/          # Landing page, intro, social links
+│   ├── Projects/      # Project cards, tooltip and detail page
+│   ├── Resume/        # the live CV from cv.dawidolko.pl in a frame
+│   ├── Navbar.js      # Glassmorphism navigation bar
+│   ├── Footer.js      # Multi-column footer with tech badges
+│   ├── Particle.js    # TSParticles background
+│   ├── Pre.js         # CSS preloader spinner
+│   └── ScrollToTop.js # Scroll restoration
+├── data/              # Route table and project data synced from dawidolko.pl
+├── style.css          # Main stylesheet
+├── index.css          # Font imports & base styles
+└── App.js             # Router & layout
 ```
 
-React 17, React Router 6, Create React App and plain CSS.
+---
 
-## Licence
+## 🚢 Deployment
 
-The code is under the [MIT License](LICENSE). Fonts keep their own licences, listed in [CREDITS.md](CREDITS.md).
+Automatically deployed to **GitHub Pages** via GitHub Actions on push to `main`.
+
+**Important:** In your GitHub repository settings, set Pages source to **GitHub Actions** (not "Deploy from a branch"). This ensures `index.html` is served instead of `README.md`.
+
+---
+
+## 🔍 SEO
+
+- Google Search Console verified via HTML file and meta tags
+- JSON-LD structured data for Person and WebSite schemas
+- Open Graph and Twitter Card meta tags
+- Canonical URL configured
+- `robots.txt`, `sitemap.xml` and `llms.txt` included
+- `scripts/static-routes.js` runs the built bundle in jsdom after the build and writes the rendered page per route with the stylesheet trimmed and inlined, which React then hydrates; project detail pages are `noindex, follow` because they are indexed on dawidolko.pl
+- The resume page shows the live CV from [cv.dawidolko.pl](https://cv.dawidolko.pl/) in a frame that takes the height the page reports, so it reads well on a phone and a new CV needs no change here. The download buttons point at the PDF there.
+- Project text comes from `npm run projects:sync`; screenshots load from dawidolko.pl, listed in its `data/media.json`
+
+---
+
+## ♿ Accessibility
+
+An accessibility panel in the corner of every page changes text size, contrast, font and motion, and remembers the choice on the device. It sits on top of the markup and does not replace accessible markup.
+
+---
+
+## 📄 License
+
+This project is open source under the [MIT License](LICENSE). Fonts and other third-party material keep their own licences, listed in [CREDITS.md](CREDITS.md).
+
+---
+
+## 👨‍💻 Author
+
+**Dawid Olko** · Fullstack / AI Developer
+
+[Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
