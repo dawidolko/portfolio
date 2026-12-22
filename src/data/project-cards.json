@@ -170,6 +170,40 @@
     "private": false
   },
   {
+    "slug": "obwodnik",
+    "title": "Obwodnik",
+    "start": "Dec 2026",
+    "end": "Dec 2026",
+    "kind": "Electric circuits you wire in the browser",
+    "tagline": "Wire home circuits on the screen and see what happens",
+    "shows": [
+      "A circuit simulation written from scratch",
+      "18 guided tasks with hints",
+      "The same circuit as a picture and a diagram"
+    ],
+    "repo": "Obwodnik",
+    "live": "https://obwodnik.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "kamionka",
+    "title": "Kamionka",
+    "start": "Dec 2026",
+    "end": "Dec 2026",
+    "kind": "Farm and quarry game in Flutter",
+    "tagline": "Dig stone, build a farm and climb the league",
+    "shows": [
+      "Game rules in a separate, tested Dart package",
+      "A balance simulator in CI",
+      "Art and sound made by scripts"
+    ],
+    "repo": "Kamionka-Game-Flutter",
+    "live": "https://kamionka.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
     "slug": "frontend-skills",
     "title": "Frontend Skills",
     "start": "Nov 2026",
@@ -1070,7 +1104,7 @@
     "tagline": "My projects, CV and photo journal in one place",
     "shows": [
       "Prerendered React, hydrated in the browser",
-      "64 projects, each with its own page",
+      "66 projects, each with its own page",
       "Photo journal with a lightbox"
     ],
     "repo": "portfolio",
