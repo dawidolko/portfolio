@@ -1,0 +1,56 @@
+# Changelog
+
+What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
+
+## Unreleased
+
+## 1.1 (2026-12-07)
+
+The portfolio becomes an installable app with support links, reads the CV live from cv.dawidolko.pl, serves real HTML per route and shows the newest projects.
+
+### Highlights
+- Installable PWA with support links, a navbar support entry and the floating support button.
+- Resume page reads the CV from the cv.dawidolko.pl API and shows the live CV in a frame that fits phones.
+- Real HTML per route, prerendered from the production bundle.
+- Project tooltips and detail pages; new cards for the live data apps, the LLM course projects and Frontend Skills.
+- New photo set, portrait and the Fullstack / AI Developer title.
+
+### Added
+- Web app manifest, service worker, install button, support links, a navbar support entry and the floating support button.
+- Project tooltips and detail pages; credits for the original desktop simulator projects.
+- Project cards for the live data apps, the LLM course projects, Frontend Skills, CVForge, ReelCut and FrameVision.
+- Accessibility panel; font licence texts and CREDITS.md.
+
+### Changed
+- Resume reads the CV from the cv.dawidolko.pl API instead of a local copy.
+- Every route prerendered; the hero painted from served HTML; blog and resume images sized for phones.
+- New colour photo set and portrait; work presented as full-stack; projects ordered by depth.
+- Tablet layout improved for cards, navigation and the portrait; the name is the home page heading.
+- Contact address updated; README unified; code comments in English.
+
+### Fixed
+- SPA routes are real addresses on GitHub Pages, so deep links can be indexed.
+- Prerendered pages are valid HTML; invalid itemprop tags dropped.
+- Card buttons centred and kept inside four-column cards; project logos padded.
+- Skip link moves focus and scroll; focus ring visibility repaired.
+- Lockfile refreshed to clear critical advisories.
+
+**Live demo:** https://olkodawid.dawidolko.pl
+
+**Full changelog:** https://github.com/dawidolko/portfolio/compare/ver1.0...ver1.1
+
+## 1.0 (2026-02-28)
+
+First release of the portfolio site, with projects, a resume and a preloader.
+
+### Highlights
+- Projects section.
+- Resume section.
+- Preloader.
+
+### Added
+- Components and styles for projects, resume and the preloader.
+
+**Live demo:** https://olkodawid.dawidolko.pl
+
+**Full changelog:** https://github.com/dawidolko/portfolio/commits/ver1.0
