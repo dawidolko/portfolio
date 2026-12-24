@@ -394,13 +394,13 @@
     "slug": "bodykit",
     "title": "BodyKit",
     "start": "Jun 2026",
-    "end": "Jul 2026",
-    "kind": "Front-end web shop with static export",
-    "tagline": "A front-end shop for car body kits and styling parts",
+    "end": "Dec 2026",
+    "kind": "Car parts shop with a configurator",
+    "tagline": "See the parts on the car before the cart",
     "shows": [
-      "Bilingual",
-      "Full catalog",
-      "Cart & checkout"
+      "A configurator with eight drawn cars and 16 parts",
+      "A set that becomes a cart, a link or a picture",
+      "A wheel offset calculator with a drawing"
     ],
     "repo": "BodyKit-Shop-Frontend-NextJS",
     "live": "https://bodykit.dawidolko.pl",
@@ -530,13 +530,13 @@
     "slug": "devpulse",
     "title": "DevPulse",
     "start": "Jan 2026",
-    "end": "Feb 2026",
-    "kind": "Developer blog as a React single-page app",
-    "tagline": "Modern Developer Tech Blog with React & TypeScript",
+    "end": "Dec 2026",
+    "kind": "Developer blog written as static pages",
+    "tagline": "Every article has its own pulse",
     "shows": [
-      "Blog Post Cards",
-      "Post Detail Pages",
-      "Category System"
+      "A pulse line drawn from the structure of every article",
+      "Search over titles, headings and full text, opened with a key",
+      "Eight topics, five reading paths and marks for read articles"
     ],
     "repo": "DevTechBlog-Platform-React",
     "live": "https://devtechblog.dawidolko.pl",
@@ -700,13 +700,13 @@
     "slug": "rent-app",
     "title": "Rent App",
     "start": "Apr 2025",
-    "end": "Apr 2025",
-    "kind": "Vue property search page",
-    "tagline": "Filters that show their work",
+    "end": "Dec 2026",
+    "kind": "Flat finder on an interactive building",
+    "tagline": "Lift a floor off and choose a flat",
     "shows": [
-      "Active filters are visible and individually clearable",
-      "Three range sliders, not six number fields",
-      "A panel that expands"
+      "A building whose floors lift off to show the flats",
+      "Plans, areas, sun and prices from one set of data",
+      "Filters kept in the address, saved flats and a comparison"
     ],
     "repo": "Rent-App-Vue",
     "live": "https://rent.dawidolko.pl",
@@ -717,13 +717,13 @@
     "slug": "kebab",
     "title": "Kebab",
     "start": "Mar 2025",
-    "end": "Mar 2025",
-    "kind": "React restaurant ordering page",
-    "tagline": "The cart is in one place",
+    "end": "Dec 2026",
+    "kind": "Kebab builder and restaurant page",
+    "tagline": "Build it layer by layer",
     "shows": [
-      "One cart, three consumers",
-      "Quantities keyed by product name",
-      "A sidebar, not a separate page"
+      "A kebab that builds and takes apart layer by layer",
+      "A price counted from the menu, with half and half fillings",
+      "A party calculator that also gives amounts for cooking at home"
     ],
     "repo": "Kebab-Project-React",
     "live": "https://kebab.dawidolko.pl",
