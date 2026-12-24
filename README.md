@@ -59,8 +59,7 @@
 | **Styling**    | React Bootstrap 5, Custom CSS                       |
 | **Routing**    | React Router v6                                     |
 | **Animations** | TSParticles, TypeWriter Effect |
-| **Data**       | React GitHub Calendar, Axios                        |
-| **PDF**        | React PDF                                           |
+| **Data**       | React GitHub Calendar                               |
 | **Icons**      | React Icons                                         |
 | **Font**       | Plus Jakarta Sans, JetBrains Mono                   |
 | **Deployment** | GitHub Pages via GitHub Actions                     |
