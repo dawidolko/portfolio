@@ -463,17 +463,6 @@ button:focus {
   }
 }
 
-.myAvtar {
-  display: flex;
-  justify-content: flex-end;
-}
-
-.myAvtar img {
-  width: 100%;
-  height: auto;
-}
-
-/* From tablets up the lake photo fills the section from its top to its bottom and runs to the window edge. */
 @media (min-width: 768px) {
   .home-content {
     padding-bottom: 0 !important;
@@ -485,21 +474,6 @@ button:focus {
 
   .home-portrait {
     align-self: flex-end;
-  }
-
-  .home-about-description {
-    padding-right: 4vw !important;
-  }
-
-  .myAvtar img {
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 36vw;
-    max-width: 675px;
-    height: 100%;
-    object-fit: cover;
-    object-position: 40% 62%;
   }
 }
 
@@ -513,28 +487,12 @@ button:focus {
   }
 
   .home-portrait,
-  .myAvtar {
-    justify-content: center;
-    padding-top: 32px;
-  }
 
   .home-section {
     padding-bottom: 0 !important;
   }
 
-  .myAvtar {
-    padding-right: 0;
-    padding-left: 0;
-  }
 
-  .myAvtar img {
-    width: 100vw;
-    max-width: none;
-    margin: 0 calc(50% - 50vw) -64px;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    object-position: 50% 70%;
-  }
 }
 
 .home-projects-section {
@@ -566,6 +524,67 @@ button:focus {
   font-size: 1.1em !important;
   text-align: left;
   line-height: 1.75;
+}
+
+.home-intro {
+  display: grid;
+  gap: 40px;
+}
+
+.home-intro-lead {
+  max-width: 34ch;
+  margin: 20px 0 0;
+  font-size: clamp(1.25rem, 1.9vw, 1.6rem);
+  line-height: 1.45;
+}
+
+.home-stack {
+  display: grid;
+  margin: 0;
+  text-align: left;
+}
+
+.home-stack > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  padding: 22px 0;
+  border-top: 1px solid rgba(52, 211, 153, 0.28);
+}
+
+.home-stack > div:last-child {
+  border-bottom: 1px solid rgba(52, 211, 153, 0.28);
+}
+
+.home-stack dt {
+  width: 100%;
+  color: #34d399;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.home-stack dd {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: #ffffff;
+}
+
+.home-stack img,
+.home-stack svg {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+@media (min-width: 992px) {
+  .home-intro {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 72px;
+    align-items: center;
+  }
 }
 
 .home-lead {

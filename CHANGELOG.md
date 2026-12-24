@@ -4,6 +4,8 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+- The introduction on the home page shows the stack by area in place of the lake photograph.
+
 ## 1.1 (2026-12-07)
 
 The portfolio becomes an installable app with support links, reads the CV live from cv.dawidolko.pl, serves real HTML per route and shows the newest projects.
