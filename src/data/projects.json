@@ -291,22 +291,22 @@
     "start": "Dec 2026",
     "end": "Dec 2026",
     "dateSource": "git",
-    "kind": "Electric circuits you wire in the browser",
-    "tagline": "Wire home circuits on the screen and see what happens",
-    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. You take parts from a palette of 35, join them with wires in the Polish cable colours and switch the power on: the simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors, and explains in words what is wrong. The same circuit can be read as a picture of the devices or as a diagram. Eighteen guided tasks check your wiring and give hints, and around them stand eight chapters, an atlas of symbols, six calculators with their working, a glossary and a page of sources. The bench works with a mouse, touch or only a keyboard, circuits are saved in the browser and shared by a link, and the site installs as a PWA that opens offline.",
-    "metaDescription": "Obwodnik: wire home electric circuits in the browser, run them and read what is wrong. 35 parts, 18 guided tasks, 8 chapters and 6 calculators.",
+    "kind": "Home electrics to plan, wire and measure",
+    "tagline": "Plan the wiring of a flat, switch the power on and see what happens",
+    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. You draw a flat, place sockets and lamps, divide them into circuits, and the site draws the consumer unit in 3D, the single-line diagram and the papers, then lets you look for a hidden fault. On the bench you join 38 parts with wires in the Polish cable colours, and a simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors and explains in words what is wrong. There are 69 tasks on eleven paths, a virtual meter with a report, practice sheets for the ELE.02 exam, thirteen chapters, six guides, an atlas with a 3D model and both symbols of every part, and calculators with their working. Technical remarks by an electrician are worked into the site. It works with a mouse, touch or only a keyboard, keeps everything in the browser and opens offline.",
+    "metaDescription": "Obwodnik: plan the wiring of a flat, join 38 parts on a bench, measure faults and practise 69 tasks and the ELE.02 exam in the browser.",
     "shows": [
+      "A flat planned from walls to consumer unit",
       "A circuit simulation written from scratch",
-      "18 guided tasks with hints",
-      "The same circuit as a picture and a diagram",
-      "Works by mouse, touch and keyboard",
-      "PWA that opens offline"
+      "69 tasks on eleven paths",
+      "Virtual meter and ELE.02 practice",
+      "38 parts in 3D with named terminals"
     ],
     "stack": [
       "Astro",
       "Svelte",
       "TypeScript",
-      "SVG"
+      "three.js"
     ],
     "live": "https://obwodnik.dawidolko.pl/",
     "video": "",
@@ -623,17 +623,17 @@
     "slug": "cvforge",
     "title": "CVForge",
     "start": "Aug 2026",
-    "end": "Sep 2026",
-    "dateSource": "linkedin",
+    "end": "Dec 2026",
+    "dateSource": "git",
     "kind": "CV builder that runs in the browser",
-    "tagline": "The preview is the print",
-    "summary": "CVForge turns a form into a finished CV. Fill in your details, choose one of six templates, and print an A4 sheet that looks exactly like the preview. A separate tab reviews the document the way an applicant tracking system would, and tells you what it found.",
+    "tagline": "Write on the sheet, print what you see",
+    "summary": "CVForge is a CV editor that works on the A4 sheet itself: click a line to rewrite it, drag sections and single points, crop a photo into the template. A check with 86 written rules marks the places to correct and says why, for a CV made here or for a PDF and DOCX file you already have. Everything stays in the browser.",
     "shows": [
-      "The preview is the printed sheet",
-      "Open the finished CV in its own tab",
-      "Import an existing CV from a PDF",
-      "An ATS check that explains itself",
-      "Six templates, one set of content"
+      "Editing on the printed sheet, with undo and keyboard moves",
+      "25 templates sharing one document model",
+      "A CV check with 86 rules, each with its reason",
+      "Import from PDF, DOCX and LinkedIn, export to PDF, DOCX, PNG and text",
+      "130 pages in Polish and English with examples and guides"
     ],
     "stack": [
       "Next.js",
@@ -644,34 +644,35 @@
     "live": "https://cvforge.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaDescription": "CVForge turns a form into a finished CV: six templates, an A4 print that matches the preview and a check like an applicant tracking system."
+    "metaDescription": "CVForge is a free CV editor that works on the A4 sheet itself: 25 templates, a check with 86 rules, import from PDF and DOCX, all in the browser."
   },
   {
     "repo": "ReelCut-Platform",
     "slug": "reelcut",
     "title": "ReelCut",
     "start": "Aug 2026",
-    "end": "Sep 2026",
-    "dateSource": "linkedin",
+    "end": "Dec 2026",
+    "dateSource": "git",
     "kind": "Video editor that runs in the browser",
-    "tagline": "The footage never leaves the tab",
-    "summary": "ReelCut is a video editor that runs inside a browser tab. Load a clip from disk, split it on the timeline, switch off the parts you do not want, crop it to the shape the platform wants, correct picture and sound, and render a finished file you can download straight away.",
+    "tagline": "Cut the film by its words",
+    "summary": "ReelCut is a video editor that runs inside a browser tab. Delete a word in the transcript and the picture and sound go with it, or press once to tidy the speech, level the sound, frame it for a phone and add captions. Everything lands on a real timeline with tracks, keyframes and transitions, and the footage never leaves the device.",
     "shows": [
-      "Several clips on one timeline",
-      "Delete, not just disable",
-      "Nothing is uploaded",
-      "Non-destructive cutting",
-      "A render that actually produces a file"
+      "Editing by text: hesitations, repeats and pauses marked in Polish and English",
+      "One press from a raw recording to a vertical clip",
+      "Clips picked from a long recording, each with its reasons",
+      "Eighteen caption styles, green screen, colour wheels and noise reduction",
+      "Export to MP4, WebM, GIF and sound files on your own device"
     ],
     "stack": [
       "Next.js",
       "React",
       "TypeScript",
-      "Tailwind CSS"
+      "WebCodecs"
     ],
     "live": "https://reelcut.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "ReelCut is a free online video editor: cut by the transcript, tidy speech, add captions and export MP4 in the browser, with nothing uploaded."
   },
   {
     "repo": "NeoBank-Platform-Nuxt",
@@ -871,28 +872,27 @@
     "slug": "bitrecruit",
     "title": "BitRecruit",
     "start": "Feb 2026",
-    "end": "Mar 2026",
-    "dateSource": "linkedin",
-    "kind": "IT job board front end",
-    "tagline": "IT Career Platform",
-    "summary": "BitRecruit is a modern IT job board platform built with Next.js 13, React 18, Mantine UI and Tailwind CSS. It ships with built-in mock data (48 realistic job offers generated at build time), so the whole application runs client-side with no server required.",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "IT job board built around your skills",
+    "tagline": "Pick what you work with, the offers sort themselves",
+    "summary": "BitRecruit is a job board that starts with the visitor. You mark the skills you have, and the offers move between three columns: you have it all, one skill away, two skills away. There is a list with search and a preview, a comparison of two offers, a calculator of B2B against an employment contract for 2026, a board for your own applications, and pages about technologies, roles and interviews in Polish and English. The offers and companies are invented, the tools work, and everything you enter stays in the browser.",
     "shows": [
-      "Filter offers",
-      "Pagination",
-      "Sorting",
-      "Grid / List view",
-      "Salary display"
+      "A living board that sorts offers by your skills",
+      "Search with suggestions, filters with counts and a preview",
+      "B2B against employment, counted for 2026",
+      "An application tracker with drag and keyboard moves",
+      "No interface library, only Next.js and React"
     ],
     "stack": [
       "Next.js",
       "React",
-      "TypeScript",
-      "Mantine",
-      "Tailwind CSS"
+      "TypeScript"
     ],
     "live": "https://bitrecruit.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "BitRecruit: a demo IT job board that sorts offers by your skills, compares two of them, counts B2B against employment and tracks applications."
   },
   {
     "repo": "CinemaReserve-Project-Node-Angular",

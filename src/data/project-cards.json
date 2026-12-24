@@ -174,12 +174,12 @@
     "title": "Obwodnik",
     "start": "Dec 2026",
     "end": "Dec 2026",
-    "kind": "Electric circuits you wire in the browser",
-    "tagline": "Wire home circuits on the screen and see what happens",
+    "kind": "Home electrics to plan, wire and measure",
+    "tagline": "Plan the wiring of a flat, switch the power on and see what happens",
     "shows": [
+      "A flat planned from walls to consumer unit",
       "A circuit simulation written from scratch",
-      "18 guided tasks with hints",
-      "The same circuit as a picture and a diagram"
+      "69 tasks on eleven paths"
     ],
     "repo": "Obwodnik",
     "live": "https://obwodnik.dawidolko.pl/",
@@ -343,13 +343,13 @@
     "slug": "cvforge",
     "title": "CVForge",
     "start": "Aug 2026",
-    "end": "Sep 2026",
+    "end": "Dec 2026",
     "kind": "CV builder that runs in the browser",
-    "tagline": "The preview is the print",
+    "tagline": "Write on the sheet, print what you see",
     "shows": [
-      "The preview is the printed sheet",
-      "Open the finished CV in its own tab",
-      "Import an existing CV from a PDF"
+      "Editing on the printed sheet, with undo and keyboard moves",
+      "25 templates sharing one document model",
+      "A CV check with 86 rules, each with its reason"
     ],
     "repo": "CVForge-Platform",
     "live": "https://cvforge.dawidolko.pl",
@@ -360,13 +360,13 @@
     "slug": "reelcut",
     "title": "ReelCut",
     "start": "Aug 2026",
-    "end": "Sep 2026",
+    "end": "Dec 2026",
     "kind": "Video editor that runs in the browser",
-    "tagline": "The footage never leaves the tab",
+    "tagline": "Cut the film by its words",
     "shows": [
-      "Several clips on one timeline",
-      "Delete, not just disable",
-      "Nothing is uploaded"
+      "Editing by text: hesitations, repeats and pauses marked in Polish and English",
+      "One press from a raw recording to a vertical clip",
+      "Clips picked from a long recording, each with its reasons"
     ],
     "repo": "ReelCut-Platform",
     "live": "https://reelcut.dawidolko.pl",
@@ -496,13 +496,13 @@
     "slug": "bitrecruit",
     "title": "BitRecruit",
     "start": "Feb 2026",
-    "end": "Mar 2026",
-    "kind": "IT job board front end",
-    "tagline": "IT Career Platform",
+    "end": "Dec 2026",
+    "kind": "IT job board built around your skills",
+    "tagline": "Pick what you work with, the offers sort themselves",
     "shows": [
-      "Filter offers",
-      "Pagination",
-      "Sorting"
+      "A living board that sorts offers by your skills",
+      "Search with suggestions, filters with counts and a preview",
+      "B2B against employment, counted for 2026"
     ],
     "repo": "BitRecruit-Platform-NextJS",
     "live": "https://bitrecruit.dawidolko.pl",
