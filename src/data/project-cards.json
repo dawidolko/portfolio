@@ -394,13 +394,13 @@
     "slug": "bodykit",
     "title": "BodyKit",
     "start": "Jun 2026",
-    "end": "Dec 2026",
-    "kind": "Car parts shop with a configurator",
-    "tagline": "See the parts on the car before the cart",
+    "end": "Jul 2026",
+    "kind": "Front-end web shop with static export",
+    "tagline": "A front-end shop for car body kits and styling parts",
     "shows": [
-      "A configurator with eight drawn cars and 16 parts",
-      "A set that becomes a cart, a link or a picture",
-      "A wheel offset calculator with a drawing"
+      "Bilingual",
+      "Full catalog",
+      "Cart & checkout"
     ],
     "repo": "BodyKit-Shop-Frontend-NextJS",
     "live": "https://bodykit.dawidolko.pl",
@@ -496,13 +496,13 @@
     "slug": "bitrecruit",
     "title": "BitRecruit",
     "start": "Feb 2026",
-    "end": "Dec 2026",
-    "kind": "IT job board built around your skills",
-    "tagline": "Pick what you work with, the offers sort themselves",
+    "end": "Mar 2026",
+    "kind": "IT job board front end",
+    "tagline": "IT Career Platform",
     "shows": [
-      "A living board that sorts offers by your skills",
-      "Search with suggestions, filters with counts and a preview",
-      "B2B against employment, counted for 2026"
+      "Filter offers",
+      "Pagination",
+      "Sorting"
     ],
     "repo": "BitRecruit-Platform-NextJS",
     "live": "https://bitrecruit.dawidolko.pl",
@@ -530,13 +530,13 @@
     "slug": "devpulse",
     "title": "DevPulse",
     "start": "Jan 2026",
-    "end": "Dec 2026",
-    "kind": "Developer blog written as static pages",
-    "tagline": "Every article has its own pulse",
+    "end": "Feb 2026",
+    "kind": "Developer blog as a React single-page app",
+    "tagline": "Modern Developer Tech Blog with React & TypeScript",
     "shows": [
-      "A pulse line drawn from the structure of every article",
-      "Search over titles, headings and full text, opened with a key",
-      "Eight topics, five reading paths and marks for read articles"
+      "Blog Post Cards",
+      "Post Detail Pages",
+      "Category System"
     ],
     "repo": "DevTechBlog-Platform-React",
     "live": "https://devtechblog.dawidolko.pl",
@@ -717,13 +717,13 @@
     "slug": "kebab",
     "title": "Kebab",
     "start": "Mar 2025",
-    "end": "Dec 2026",
-    "kind": "Kebab builder and restaurant page",
-    "tagline": "Build it layer by layer",
+    "end": "Mar 2025",
+    "kind": "React restaurant ordering page",
+    "tagline": "The cart is in one place",
     "shows": [
-      "A kebab that builds and takes apart layer by layer",
-      "A price counted from the menu, with half and half fillings",
-      "A party calculator that also gives amounts for cooking at home"
+      "One cart, three consumers",
+      "Quantities keyed by product name",
+      "A sidebar, not a separate page"
     ],
     "repo": "Kebab-Project-React",
     "live": "https://kebab.dawidolko.pl",

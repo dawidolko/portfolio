@@ -393,12 +393,22 @@ button:focus {
   justify-content: flex-end;
 }
 
+/*
+ * The portrait stands on the lower edge of the hero and its dark room fades into the page, so the photo
+ * has no frame of its own. The two masks are intersected: sides first, then the top.
+ */
 .home-portrait img {
+  display: block;
   width: 100%;
-  max-width: 420px;
-  border-radius: 20px;
-  border: 1px solid rgba(16, 185, 129, 0.25);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+  max-width: 560px;
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent 0, #000 26%, #000 78%, transparent 100%),
+    linear-gradient(180deg, transparent 0, #000 22%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent 0, #000 26%, #000 78%, transparent 100%),
+    linear-gradient(180deg, transparent 0, #000 22%);
+  mask-composite: intersect;
 }
 
 .home-section {
@@ -460,11 +470,37 @@ button:focus {
 
 .myAvtar img {
   width: 100%;
-  max-width: 330px;
   height: auto;
-  border-radius: 20px;
-  border: 1px solid rgba(16, 185, 129, 0.25);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* From tablets up the lake photo fills the section from its top to its bottom and runs to the window edge. */
+@media (min-width: 768px) {
+  .home-content {
+    padding-bottom: 0 !important;
+  }
+
+  .home-section {
+    padding-bottom: 0 !important;
+  }
+
+  .home-portrait {
+    align-self: flex-end;
+  }
+
+  .home-about-description {
+    padding-right: 4vw !important;
+  }
+
+  .myAvtar img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 36vw;
+    max-width: 675px;
+    height: 100%;
+    object-fit: cover;
+    object-position: 40% 62%;
+  }
 }
 
 @media (max-width: 767px) {
@@ -480,6 +516,24 @@ button:focus {
   .myAvtar {
     justify-content: center;
     padding-top: 32px;
+  }
+
+  .home-section {
+    padding-bottom: 0 !important;
+  }
+
+  .myAvtar {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .myAvtar img {
+    width: 100vw;
+    max-width: none;
+    margin: 0 calc(50% - 50vw) -64px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 50% 70%;
   }
 }
 
@@ -1395,8 +1449,6 @@ button:focus {
   height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
-  border-radius: 16px;
-  border: 1px solid rgba(16, 185, 129, 0.25);
 }
 
 .about-photos figcaption {
