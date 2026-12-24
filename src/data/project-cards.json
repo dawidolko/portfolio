@@ -683,13 +683,13 @@
     "slug": "framevision",
     "title": "FrameVision",
     "start": "May 2025",
-    "end": "May 2025",
-    "kind": "Single-page studio website",
-    "tagline": "One page, five sections, no framework",
+    "end": "Dec 2026",
+    "kind": "Photography studio you can look through",
+    "tagline": "Turn the rings and the picture answers",
     "shows": [
-      "Reveal animations written by hand",
-      "A navigation that reacts to position",
-      "A burger menu that closes itself"
+      "A viewfinder with real optics, drawn in WebGL",
+      "An exposure simulator with four assignments",
+      "A golden hour calculator for eight cities"
     ],
     "repo": "FrameVision-Project-HTML-CSS-JS-SASS",
     "live": "https://framevision.dawidolko.pl",
