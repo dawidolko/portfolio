@@ -12,7 +12,7 @@ import {
 import { CgFileDocument } from "react-icons/cg";
 import { ImBlog } from "react-icons/im";
 import { MdWorkspaces } from "react-icons/md";
-import skriblyMark from "../assets/Skribly/mark.svg";
+import SkriblyMark from "./SkriblyMark";
 import NavSupport, { NavSupportMenu } from "./NavSupport";
 
 function NavBar() {
@@ -105,9 +105,9 @@ function NavBar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Skribly (opens in a new tab)"
-                className="external-link nav-skribly"
+                className="external-link nav-skribly skribly-host"
               >
-                <img src={skriblyMark} alt="" width="20" height="20" />{" "}
+                <SkriblyMark />{" "}
                 Skribly
                 <span className="nav-external-badge" aria-hidden="true">
                   ↗

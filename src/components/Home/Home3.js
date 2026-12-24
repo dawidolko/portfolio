@@ -7,29 +7,26 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import Button from "react-bootstrap/Button";
 import { Link } from "react-router-dom";
-import mark from "../../assets/Skribly/mark.svg";
-import agent from "../../assets/Skribly/agent.svg";
-import skills from "../../assets/Skribly/skills.svg";
-import tracker from "../../assets/Skribly/tracker.svg";
+import SkriblyMark from "../SkriblyMark";
 import shot from "../../assets/Skribly/agent.webp";
 import shotSmall from "../../assets/Skribly/agent-700.webp";
 
 const parts = [
   {
     name: "Skribly Agent",
-    icon: agent,
+    mark: "agent",
     href: "https://agent.skribly.pl/",
     text: "Desktop app that runs Claude Code, Codex, Cursor and other coding agents side by side. Open source.",
   },
   {
     name: "agent-skills",
-    icon: skills,
+    mark: "skills",
     href: "https://skills.skribly.pl/",
     text: "60 ready skills for coding agents: commits, reviews, tests and audits. Open source.",
   },
   {
     name: "Skribly Tracker",
-    icon: tracker,
+    mark: "tracker",
     href: "https://tracker.skribly.pl/",
     text: "Issue tracker with boards, a roadmap and a Gantt chart, and an API that agents can use.",
   },
@@ -41,8 +38,8 @@ function Home3() {
       <Container>
         <Row className="align-items-center">
           <Col lg={6} className="home-skribly-text">
-            <h2 className="project-heading" id="skribly-title">
-              <img src={mark} alt="" width="44" height="44" className="home-skribly-mark" />
+            <h2 className="project-heading skribly-host" id="skribly-title">
+              <SkriblyMark size={44} className="home-skribly-mark" />
               My biggest project: <strong className="skribly-name">Skribly</strong>
             </h2>
             <p>
@@ -51,8 +48,8 @@ function Home3() {
             </p>
             <ul className="home-skribly-parts">
               {parts.map((part) => (
-                <li key={part.name}>
-                  <img src={part.icon} alt="" width="36" height="36" loading="lazy" />
+                <li key={part.name} className="skribly-host">
+                  <SkriblyMark part={part.mark} size={36} />
                   <div>
                     <a
                       href={part.href}
