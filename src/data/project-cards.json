@@ -940,11 +940,11 @@
     "start": "Jan 2026",
     "end": "Feb 2026",
     "kind": "Full-stack movie review platform",
-    "tagline": "Full-Stack Movie Review Platform",
+    "tagline": "Every movie gets two scores",
     "shows": [
-      "Movie Catalogue",
-      "Filtering & Sorting",
-      "JWT Authentication"
+      "Critics and viewers, side by side",
+      "Search by title, director and actor",
+      "The spread of scores on every movie page"
     ],
     "repo": "MovieVault-Project-SpringBoot-React",
     "live": "https://movievault.dawidolko.pl",
@@ -1197,9 +1197,9 @@
     "kind": "Full-stack Laravel and React weather app",
     "tagline": "Weather that remembers",
     "shows": [
+      "A week, hour by hour, as a chart and as a table",
       "Readings are kept, not discarded",
-      "Your own list of cities",
-      "Search any city in the world"
+      "Your own list of cities"
     ],
     "repo": "Weather-App-Laravel-React",
     "live": "https://weather.dawidolko.pl",
