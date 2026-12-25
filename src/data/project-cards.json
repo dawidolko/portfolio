@@ -1178,11 +1178,11 @@
     "start": "Feb 2025",
     "end": "Feb 2025",
     "kind": "Full-stack Laravel and Vue shop",
-    "tagline": "A basket that survives the browser",
+    "tagline": "Every product on one shelf",
     "shows": [
-      "The basket is a table, not browser state",
-      "Checkout writes the paperwork",
-      "Browse by category or by brand"
+      "Filters kept in the address of the page",
+      "A cart drawer with undo",
+      "Prices and delivery counted on the server"
     ],
     "repo": "Shop-App-Laravel-Vue",
     "live": "https://shop.dawidolko.pl",
