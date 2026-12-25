@@ -6,6 +6,7 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 - Every project is listed with the month it started, also the ones still being built: the Skribly apps, RecruitScout, Lex, Venue, SOM, Archive, Janta Meble and more.
 - Two early course pages, Curiosities Magazine and WidgetMart, are no longer listed.
+- Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 
 ## 1.2 (2026-12-25)
 
