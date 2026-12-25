@@ -4,7 +4,15 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+## 1.2 (2026-12-25)
+
+The portfolio keeps its dark green look and gets a tidier introduction, a Skribly section and current project data.
+
 - The introduction on the home page shows the stack by area in place of the lake photograph.
+- The portrait stands in the first screen and the photographs no longer have rounded frames.
+- A Skribly section with its mark, which comes apart under the pointer.
+- Projects, dates and links are read from the same source as dawidolko.pl.
+- The support button hides while the accessibility panel is open, so the two no longer stand on each other.
 
 ## 1.1 (2026-12-07)
 
