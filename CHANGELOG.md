@@ -4,6 +4,9 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+- Every project is listed with the month it started, also the ones still being built: the Skribly apps, RecruitScout, Lex, Venue, SOM, Archive, Janta Meble and more.
+- Two early course pages, Curiosities Magazine and WidgetMart, are no longer listed.
+
 ## 1.2 (2026-12-25)
 
 The portfolio keeps its dark green look and gets a tidier introduction, a Skribly section and current project data.

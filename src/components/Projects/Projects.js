@@ -20,7 +20,7 @@ import devtechblog from "../../assets/Projects/devtechblog.svg";
 import cinemareserve from "../../assets/Projects/cinemareserve.svg";
 import weatherapp from "../../assets/Projects/weatherapp.svg";
 import simplelayout from "../../assets/Projects/simplelayout.svg";
-import curiositiesmagazine from "../../assets/Projects/curiositiesmagazine.svg";
+import recruitscout from "../../assets/Projects/recruitscout.svg";
 import bitrecruit from "../../assets/Projects/bitrecruit.svg";
 import mpindustries from "../../assets/Projects/logo30.svg";
 import zbudujkompa from "../../assets/Projects/zbudujkompa.svg";
@@ -158,10 +158,10 @@ const featured = [
       "Formula 1 fan site built with HTML, CSS, JS, SASS. Features race schedules, driver profiles, team standings, and latest news updates.",
   },
   {
-    slug: "curiosities-magazine",
-    imgPath: curiositiesmagazine,
+    slug: "recruitscout",
+    imgPath: recruitscout,
     description:
-      "Magazine-style website built with JS, HTML and SASS featuring article layouts, image galleries, and polished editorial design elements.",
+      "Job hunting helper: ranks public job ads from 0 to 100 with the reasons, builds a CV from LaTeX templates using only confirmed facts, and keeps applications on a board. Next.js, TypeScript, PostgreSQL.",
   },
   {
     slug: "layout-simple",

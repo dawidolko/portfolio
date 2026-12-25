@@ -1,5 +1,39 @@
 [
   {
+    "slug": "janta-meble",
+    "title": "Janta Meble",
+    "start": "Dec 2026",
+    "end": "present",
+    "kind": "Website and 3D planner of a carpentry workshop",
+    "tagline": "Plan a room in 3D and send it to the workshop",
+    "shows": [
+      "A 3D room planner in the browser",
+      "A desk designer on a second site",
+      "Everything editable by the workshop"
+    ],
+    "repo": "",
+    "live": "https://jantameble.pl/en",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "grocerylens",
+    "title": "GroceryLens",
+    "start": "Dec 2026",
+    "end": "present",
+    "kind": "Grocery recognition from a phone photo",
+    "tagline": "From PyTorch to a small ONNX model in Docker",
+    "shows": [
+      "Transfer learning on 81 classes",
+      "Export to ONNX and INT8",
+      "An API that can say unknown"
+    ],
+    "repo": "GroceryLens-Classifier-ONNX",
+    "live": "",
+    "video": "",
+    "private": false
+  },
+  {
     "slug": "fleetscope",
     "title": "Fleetscope",
     "start": "Nov 2026",
@@ -289,6 +323,346 @@
     "private": true
   },
   {
+    "slug": "skribly-agent",
+    "title": "Skribly Agent",
+    "start": "Oct 2026",
+    "end": "present",
+    "kind": "Desktop app for AI coding agents",
+    "tagline": "Several agents side by side, each with its own task",
+    "shows": [
+      "Agents in tabs and split panes with live state",
+      "A separate Git worktree for each agent",
+      "Review of changes before a commit"
+    ],
+    "repo": "",
+    "live": "https://agent.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "agent-skills",
+    "title": "agent-skills",
+    "start": "Oct 2026",
+    "end": "present",
+    "kind": "Portable skills for AI coding agents",
+    "tagline": "Teach any coding agent how to do the work well",
+    "shows": [
+      "60 skills from a ticket to a commit",
+      "One installer for 15 coding agents",
+      "No runtime dependencies"
+    ],
+    "repo": "",
+    "live": "https://skills.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-tracker",
+    "title": "Skribly Tracker",
+    "start": "Oct 2026",
+    "end": "present",
+    "kind": "Issue tracker for people and agents",
+    "tagline": "Tasks that people and coding agents share",
+    "shows": [
+      "Boards, lists and a Gantt chart",
+      "REST API with personal tokens",
+      "MCP tools that ask before they write"
+    ],
+    "repo": "",
+    "live": "https://tracker.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-id",
+    "title": "Skribly ID",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "One sign-in for every Skribly app",
+    "tagline": "One account, organisations and passkeys",
+    "shows": [
+      "OpenID Connect provider",
+      "Passkeys and limited sign-in attempts",
+      "Organisations, workspaces and roles"
+    ],
+    "repo": "",
+    "live": "https://id.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-hub",
+    "title": "Skribly Hub",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Console of the Skribly platform",
+    "tagline": "The state of every product on one page",
+    "shows": [
+      "Products and repositories in one list",
+      "Checks and state of each repository",
+      "Sign-in through Skribly ID"
+    ],
+    "repo": "",
+    "live": "https://hub.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-api",
+    "title": "Skribly API",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "One address for the REST APIs",
+    "tagline": "One place for a script or an agent to start",
+    "shows": [
+      "Routes to the app that answers",
+      "A manifest written from the register",
+      "Nothing to keep running"
+    ],
+    "repo": "",
+    "live": "https://api.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-mcp",
+    "title": "Skribly MCP",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "One MCP server for coding agents",
+    "tagline": "Every Skribly app, reachable by an agent",
+    "shows": [
+      "Read-only tools without an account",
+      "An installer for seven coding agents",
+      "Gateway sign-in through Skribly ID"
+    ],
+    "repo": "",
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-core",
+    "title": "Skribly Core",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Shared contracts of the Skribly apps",
+    "tagline": "The rules every app shares, written once",
+    "shows": [
+      "API contracts as typed schemas",
+      "Events, audit and errors in one format",
+      "A register the sites are built from"
+    ],
+    "repo": "",
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-ui",
+    "title": "Skribly UI",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Design system and React components",
+    "tagline": "One look for every app and site",
+    "shows": [
+      "275 React components with tests",
+      "Tokens for three themes",
+      "An Astro site kit"
+    ],
+    "repo": "",
+    "live": "https://ui.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-docs",
+    "title": "Skribly Docs",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Documentation in English and Polish",
+    "tagline": "Learn the tools step by step",
+    "shows": [
+      "Guides in English and Polish",
+      "API reference generated from OpenAPI",
+      "Search and an index of every page"
+    ],
+    "repo": "",
+    "live": "https://docs.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-website",
+    "title": "skribly.pl",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Home page of the Skribly ecosystem",
+    "tagline": "One task, followed through every tool",
+    "shows": [
+      "Static pages in two languages",
+      "Three themes and an accessibility panel",
+      "Changelog, blog and search"
+    ],
+    "repo": "",
+    "live": "https://skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-newsletter",
+    "title": "Skribly Newsletter",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Daily AI digest for developers",
+    "tagline": "The AI news worth your time, with sources",
+    "shows": [
+      "Every item links to its source",
+      "A weekly issue checked by a person",
+      "Archive with topics, search and RSS"
+    ],
+    "repo": "",
+    "live": "https://newsletter.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-feedback",
+    "title": "Skribly Feedback",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Public roadmap and voting on ideas",
+    "tagline": "Say what should come next",
+    "shows": [
+      "A roadmap read from the tracker",
+      "Ideas, votes and moderated comments",
+      "RSS and JSON feeds"
+    ],
+    "repo": "",
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-bot",
+    "title": "Skribly Bot",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Discord bot of the Skribly server",
+    "tagline": "A whole server described in one file",
+    "shows": [
+      "Channels and roles as code",
+      "Tickets, voice rooms and moderation",
+      "Release announcements"
+    ],
+    "repo": "",
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "skribly-extension",
+    "title": "Skribly Extension",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Browser extension for WCAG 2.2 checks",
+    "tagline": "Accessibility checks that stay in your browser",
+    "shows": [
+      "Checks run locally, without a request",
+      "Reported elements marked on the page",
+      "Reports as JSON, Markdown or PDF"
+    ],
+    "repo": "",
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "recruitscout",
+    "title": "RecruitScout",
+    "start": "Dec 2026",
+    "end": "present",
+    "kind": "Job ads ranked, CVs without invented facts",
+    "tagline": "Finds the ad, explains the match, prepares the CV",
+    "shows": [
+      "A match score that explains itself",
+      "CVs built only from confirmed facts",
+      "LaTeX templates rendered to PDF"
+    ],
+    "repo": "",
+    "live": "https://recruitscout.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "lex",
+    "title": "Lex",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Polish labour law, with the provisions cited",
+    "tagline": "Every answer shows the article it rests on",
+    "shows": [
+      "Answers with the article quoted",
+      "No answer without evidence",
+      "Calculators with their legal basis"
+    ],
+    "repo": "",
+    "live": "https://lex.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "venue",
+    "title": "Venue",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Back office of a wedding and event hall",
+    "tagline": "From the guest list to the kitchen sheet",
+    "shows": [
+      "Seating by dragging, clicks or keyboard",
+      "Rules checked after every move",
+      "Portions by dish, diet and allergen"
+    ],
+    "repo": "",
+    "live": "https://venue.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "som",
+    "title": "SOM",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Child-protection standards of a school",
+    "tagline": "A working system instead of a document",
+    "shows": [
+      "Who signed the current version",
+      "Who has to sign after a change",
+      "Review dates counted from the act"
+    ],
+    "repo": "",
+    "live": "https://som.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "slug": "archive",
+    "title": "Archive",
+    "start": "Nov 2026",
+    "end": "present",
+    "kind": "Handwritten registers turned into data",
+    "tagline": "The scan beside its reading, line by line",
+    "shows": [
+      "Scan and reading side by side",
+      "Search that leads to the place on the scan",
+      "Models that run locally"
+    ],
+    "repo": "",
+    "live": "https://archive.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
     "slug": "cv",
     "title": "CV",
     "start": "Sep 2026",
@@ -321,6 +695,23 @@
     "live": "https://zbudujkompa.dawidolko.pl/pl",
     "video": "",
     "private": false
+  },
+  {
+    "slug": "cs-discord-bot",
+    "title": "CS Bot DC",
+    "start": "Aug 2026",
+    "end": "Oct 2026",
+    "kind": "Discord bot of a Counter-Strike community",
+    "tagline": "The server builds itself",
+    "shows": [
+      "Faceit accounts checked at the door",
+      "A server built by one command",
+      "A live ELO ranking"
+    ],
+    "repo": "",
+    "live": "",
+    "video": "",
+    "private": true
   },
   {
     "slug": "mp-industries",
@@ -901,23 +1292,6 @@
     "private": false
   },
   {
-    "slug": "widgetmart",
-    "title": "WidgetMart",
-    "start": "Jan 2024",
-    "end": "Feb 2024",
-    "kind": "Shop front without a framework",
-    "tagline": "Nine pages, one browser",
-    "shows": [
-      "A cart in localStorage",
-      "Live weather with a search history",
-      "A note manager as a real class"
-    ],
-    "repo": "WidgetMart-Project-HTML-CSS-JS",
-    "live": "https://projekt2.dawidolko.pl",
-    "video": "",
-    "private": false
-  },
-  {
     "slug": "atm-simulator",
     "title": "ATM Simulator",
     "start": "Dec 2023",
@@ -932,23 +1306,6 @@
     "repo": "ATM-System-Java-Swing",
     "live": "",
     "video": "https://www.youtube.com/watch?v=PrwN3nVvUKE",
-    "private": false
-  },
-  {
-    "slug": "curiosities-magazine",
-    "title": "Curiosities Magazine",
-    "start": "Nov 2023",
-    "end": "Dec 2023",
-    "kind": "Website template without JavaScript",
-    "tagline": "Sixteen pages, no JavaScript",
-    "shows": [
-      "No behavioural JavaScript",
-      "Sixteen pages, one visual language",
-      "A full purchase path"
-    ],
-    "repo": "CuriositiesMagazine-Project-HTML-CSS",
-    "live": "https://projekt1.dawidolko.pl",
-    "video": "",
     "private": false
   },
   {
@@ -1128,5 +1485,22 @@
     "live": "",
     "video": "",
     "private": false
+  },
+  {
+    "slug": "programming-course-sites",
+    "title": "Programming course sites",
+    "start": "Apr 2023",
+    "end": "May 2024",
+    "kind": "Notes and lab tasks from seven university courses",
+    "tagline": "C, C++, C#, Java, Python and the web, in one place each",
+    "shows": [
+      "Seven courses, one layout",
+      "Tasks grouped by class",
+      "Readable without cloning a repository"
+    ],
+    "repo": "",
+    "live": "https://c.dawidolko.pl/",
+    "video": "",
+    "private": true
   }
 ]
