@@ -947,7 +947,7 @@
       "JWT Authentication"
     ],
     "repo": "MovieVault-Project-SpringBoot-React",
-    "live": "",
+    "live": "https://movievault.dawidolko.pl",
     "video": "https://youtu.be/ooIoa_PGRzk",
     "private": false
   },
@@ -1151,7 +1151,7 @@
       "One person, their whole history"
     ],
     "repo": "Employees-List-Project-Laravel",
-    "live": "",
+    "live": "https://employees.dawidolko.pl",
     "video": "https://youtu.be/IrXowM1RJ0U?si=BhE7ExEXMQ9pChby",
     "private": false
   },
@@ -1185,7 +1185,7 @@
       "Browse by category or by brand"
     ],
     "repo": "Shop-App-Laravel-Vue",
-    "live": "",
+    "live": "https://shop.dawidolko.pl",
     "video": "",
     "private": false
   },
@@ -1202,7 +1202,7 @@
       "Search any city in the world"
     ],
     "repo": "Weather-App-Laravel-React",
-    "live": "",
+    "live": "https://weather.dawidolko.pl",
     "video": "",
     "private": false
   },
