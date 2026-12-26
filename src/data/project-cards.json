@@ -906,11 +906,11 @@
     "start": "Jan 2026",
     "end": "Feb 2026",
     "kind": "Full-stack cinema booking application",
-    "tagline": "Full-Stack Cinema Seat Reservation Platform",
+    "tagline": "From the programme to a ticket with a QR code",
     "shows": [
-      "Home",
-      "Movie Detail",
-      "Seat Selection"
+      "A seat map with seats held for eight minutes",
+      "24 real films with posters, stills and clips",
+      "Offers and club points counted on the server"
     ],
     "repo": "CinemaReserve-Project-Node-Angular",
     "live": "https://cinema.dawidolko.pl",
@@ -1246,11 +1246,11 @@
     "start": "May 2024",
     "end": "Jun 2024",
     "kind": "Laravel course enrolment platform",
-    "tagline": "Enrolment, not just a catalogue",
+    "tagline": "See the whole course before you enrol",
     "shows": [
-      "A basket that produces enrolments",
-      "A date chosen at the point of buying",
-      "Roles enforced by middleware"
+      "A placement test that explains every answer",
+      "The plan of every lesson before the enrolment",
+      "Start dates counted around Polish holidays"
     ],
     "repo": "LanguageCourses-Project-Laravel",
     "live": "https://languagecourses.dawidolko.pl",
@@ -1280,11 +1280,11 @@
     "start": "Apr 2024",
     "end": "May 2024",
     "kind": "Laravel film rental platform",
-    "tagline": "Rules the admin can rewrite",
+    "tagline": "Rent an old classic and press play",
     "shows": [
-      "An editable recommendation rule",
-      "Rentals, not purchases",
-      "Loyalty points and referral codes"
+      "Forty real films with their sources named",
+      "A player that opens only for a running rental",
+      "Choosing by genre, length or decade"
     ],
     "repo": "RentalVOD-Project-Laravel",
     "live": "https://rentalvod.dawidolko.pl",
