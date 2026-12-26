@@ -37,7 +37,7 @@
     "slug": "fleetscope",
     "title": "Fleetscope",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual vehicle registration statistics",
     "tagline": "What the roads really drive: official registration data from Poland's CEPiK register and Eurostat",
     "shows": [
@@ -54,7 +54,7 @@
     "slug": "revline",
     "title": "Revline",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual motoring news and recalls feed",
     "tagline": "Motoring news and safety recalls for the cars you care about",
     "shows": [
@@ -71,7 +71,7 @@
     "slug": "voltfare",
     "title": "Voltfare",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual EV charging cost calculator",
     "tagline": "What charging an electric car really costs",
     "shows": [
@@ -88,7 +88,7 @@
     "slug": "rigready",
     "title": "RigReady",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual game deals and requirements checker",
     "tagline": "Game deals that your PC can actually run",
     "shows": [
@@ -105,7 +105,7 @@
     "slug": "ratepulse",
     "title": "Ratepulse",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual exchange rate and gold tracker",
     "tagline": "Currencies and gold, with the story behind the numbers",
     "shows": [
@@ -122,7 +122,7 @@
     "slug": "airwise",
     "title": "Airwise",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual air quality forecast",
     "tagline": "When is the air good enough to open the window",
     "shows": [
@@ -139,7 +139,7 @@
     "slug": "citymatch",
     "title": "Citymatch",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual city ranking tool",
     "tagline": "Find the city that fits your life",
     "shows": [
@@ -156,7 +156,7 @@
     "slug": "rollcall",
     "title": "Rollcall",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual parliamentary voting record",
     "tagline": "Official voting records of the Polish Sejm and Polish MEPs",
     "shows": [
@@ -173,7 +173,7 @@
     "slug": "verifirm",
     "title": "Verifirm",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual company verification tool",
     "tagline": "Check a company before you pay it: KRS, VAT white list, VIES and GLEIF",
     "shows": [
@@ -190,7 +190,7 @@
     "slug": "skyboard",
     "title": "Skyboard",
     "start": "Nov 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual airport departures and weather board",
     "tagline": "Split-flap departures board, live airport METAR weather and runways",
     "shows": [
@@ -207,7 +207,7 @@
     "slug": "obwodnik",
     "title": "Obwodnik",
     "start": "Dec 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Home electrics to plan, wire and measure",
     "tagline": "Plan the wiring of a flat, switch the power on and see what happens",
     "shows": [
@@ -224,7 +224,7 @@
     "slug": "kamionka",
     "title": "Kamionka",
     "start": "Dec 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Farm and quarry game in Flutter",
     "tagline": "Dig stone, build a farm and climb the league",
     "shows": [
@@ -241,7 +241,7 @@
     "slug": "frontend-skills",
     "title": "Frontend Skills",
     "start": "Nov 2026",
-    "end": "Nov 2026",
+    "end": "present",
     "kind": "Open-source skills for AI coding agents",
     "tagline": "Front-end skills for every AI coding agent",
     "shows": [
@@ -683,7 +683,7 @@
     "slug": "zbudujkompa",
     "title": "ZbudujKompa",
     "start": "Jul 2026",
-    "end": "Dec 2026",
+    "end": "present",
     "kind": "Bilingual reference website for PC builders",
     "tagline": "Build your PC without guessing",
     "shows": [
@@ -768,7 +768,7 @@
     "slug": "neobank",
     "title": "NeoBank",
     "start": "Jul 2026",
-    "end": "Aug 2026",
+    "end": "Dec 2026",
     "kind": "Full-stack retail banking system",
     "tagline": "Fullstack Retail Banking Platform",
     "shows": [
@@ -887,7 +887,7 @@
     "slug": "bitrecruit",
     "title": "BitRecruit",
     "start": "Feb 2026",
-    "end": "Mar 2026",
+    "end": "Dec 2026",
     "kind": "IT job board front end",
     "tagline": "IT Career Platform",
     "shows": [
@@ -1074,7 +1074,7 @@
     "slug": "framevision",
     "title": "FrameVision",
     "start": "May 2025",
-    "end": "Dec 2026",
+    "end": "May 2025",
     "kind": "Photography studio you can look through",
     "tagline": "Turn the rings and the picture answers",
     "shows": [
@@ -1091,7 +1091,7 @@
     "slug": "rent-app",
     "title": "Rent App",
     "start": "Apr 2025",
-    "end": "Dec 2026",
+    "end": "Apr 2025",
     "kind": "Flat finder on an interactive building",
     "tagline": "Lift a floor off and choose a flat",
     "shows": [
@@ -1439,7 +1439,7 @@
     "slug": "github-achievements",
     "title": "GitHub Achievements",
     "start": "Jul 2023",
-    "end": "Apr 2024",
+    "end": "present",
     "kind": "Reference site for GitHub badges",
     "tagline": "Every badge, with the numbers behind it",
     "shows": [
