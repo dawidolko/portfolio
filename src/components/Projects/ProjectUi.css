@@ -125,8 +125,13 @@
   position: relative;
 }
 
-.project-card-view--plain .card-title {
-  padding-right: 34px;
+.project-card-logo {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 22px auto 0;
+  border-radius: 13px;
+  object-fit: contain;
 }
 
 .project-card--compact {

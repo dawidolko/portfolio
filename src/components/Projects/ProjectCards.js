@@ -30,7 +30,18 @@ function ProjectCards({ slug, imgPath, description, eager, priority }) {
           <ProjectTip project={project} />
         </div>
       ) : (
-        <ProjectTip project={project} />
+        <>
+          <img
+            className="project-card-logo"
+            src={`${process.env.PUBLIC_URL}/project-logos/${slug}.webp`}
+            alt=""
+            width="56"
+            height="56"
+            loading="lazy"
+            decoding="async"
+          />
+          <ProjectTip project={project} />
+        </>
       )}
       <Card.Body className="d-flex flex-column">
         <Card.Title>{project.title}</Card.Title>
