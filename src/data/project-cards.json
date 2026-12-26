@@ -891,9 +891,9 @@
     "kind": "IT job board front end",
     "tagline": "IT Career Platform",
     "shows": [
-      "Filter offers",
-      "Pagination",
-      "Sorting"
+      "Filters in the address",
+      "Menu made from the offers",
+      "Saved offers"
     ],
     "repo": "BitRecruit-Platform-NextJS",
     "live": "https://bitrecruit.dawidolko.pl",
