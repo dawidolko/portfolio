@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 1.3 (2026-12-26)
+
+Every project is listed, each with its logo and the month it started.
 
 - Every project in the longer list shows its logo, and nine that had only initials have a drawn mark now.
 - Every project is listed with the month it started, also the ones still being built: the Skribly apps, RecruitScout, Lex, Venue, SOM, Archive, Janta Meble and more.
