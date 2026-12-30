@@ -88,6 +88,12 @@ button:focus {
   font-size: 1.05rem !important;
 }
 
+.navbar-brand-mark {
+  width: auto;
+  height: 30px;
+  margin-right: 0.7rem;
+}
+
 .navbar-brand-text {
   font-weight: 700;
   font-size: 1.35rem;

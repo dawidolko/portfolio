@@ -60,7 +60,7 @@ function NavBar() {
           onClick={scrollToTop}
           className="d-flex align-items-center"
         >
-          {/* <img src={logo} className="img-fluid logo" alt="brand" /> */}
+          <img src="/logo.svg" className="navbar-brand-mark" alt="" width="55" height="32" />
           <span className="navbar-brand-text">
             <span className="brand-first">Dawid</span>
             <span className="brand-dot">.</span>

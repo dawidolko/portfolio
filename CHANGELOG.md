@@ -2,6 +2,10 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.4 (2026-12-30)
+
+- The new DO mark of dawidolko.pl stands in the bar, in the browser tab, among the icons of the installed app and on shared links.
+
 ## 1.3 (2026-12-26)
 
 Every project is listed, each with its logo and the month it started.
