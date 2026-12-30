@@ -204,6 +204,40 @@
     "private": false
   },
   {
+    "slug": "fivefold",
+    "title": "Fivefold",
+    "start": "Dec 2026",
+    "end": "present",
+    "kind": "UI recipes for React, Vue, Svelte, Solid and Angular",
+    "tagline": "Write the behaviour once, fold it into five frameworks",
+    "shows": [
+      "One core, five thin adapters",
+      "92 browser checks on every version",
+      "A component translator without AI"
+    ],
+    "repo": "fivefold",
+    "live": "https://fivefold.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "slug": "slowlight",
+    "title": "Slowlight",
+    "start": "Dec 2026",
+    "end": "present",
+    "kind": "Live wallpapers for Windows, macOS and Linux",
+    "tagline": "Animated wallpapers that follow the hour of the day",
+    "shows": [
+      "Shaders instead of videos",
+      "Stops behind windows and on the lock screen",
+      "The light of the real hour"
+    ],
+    "repo": "Slowlight",
+    "live": "https://slowlight.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
     "slug": "obwodnik",
     "title": "Obwodnik",
     "start": "Dec 2026",
@@ -213,7 +247,7 @@
     "shows": [
       "A flat planned from walls to consumer unit",
       "A circuit simulation written from scratch",
-      "69 tasks on eleven paths"
+      "72 tasks on eleven paths"
     ],
     "repo": "Obwodnik",
     "live": "https://obwodnik.dawidolko.pl/",
@@ -243,11 +277,11 @@
     "start": "Nov 2026",
     "end": "present",
     "kind": "Open-source skills for AI coding agents",
-    "tagline": "Front-end skills for every AI coding agent",
+    "tagline": "A design from one sentence, skills to build it and an audit",
     "shows": [
-      "One command for every agent",
-      "275 sourced rules with fixes",
-      "Learns your project's conventions"
+      "A design system from one sentence",
+      "79 skills for 17 coding agents",
+      "379 sourced rules, with automatic fixes"
     ],
     "repo": "frontend-skills",
     "live": "https://skills.dawidolko.pl",
@@ -824,8 +858,8 @@
     "tagline": "A report that says whether he is worth buying",
     "shows": [
       "Four packages",
-      "A sample report with the numbers it rests on",
-      "Honest results section"
+      "A match photograph with notes that open",
+      "A sample report with the numbers it rests on"
     ],
     "repo": "EzScout-Platform-NextJS",
     "live": "https://ezscout.dawidolko.pl",

@@ -2,6 +2,10 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.6.1 (2026-12-31)
+
+- Fivefold and Slowlight are on the project list, and Frontend Skills is described as it is since 1.0.
+
 ## 1.6 (2026-12-30)
 
 The logo opens the portfolio and carries you from page to page.
