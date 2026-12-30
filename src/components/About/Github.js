@@ -4,11 +4,11 @@ import { Row } from "react-bootstrap";
 
 /* Empty days are a dark square: the default light one glares on this page. */
 const calendarTheme = {
-  level0: "#17332a",
-  level1: "#0b5c45",
-  level2: "#0b7f5c",
-  level3: "#10b981",
-  level4: "#6ee7b7",
+  level0: "#2b2236",
+  level1: "#5f1078",
+  level2: "#a800d1",
+  level3: "#d97bf7",
+  level4: "#f6d9ff",
 };
 
 function Github() {

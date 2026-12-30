@@ -12,7 +12,7 @@
 
 .project-detail h2 {
   margin: 40px 0 14px;
-  color: #6ee7b7;
+  color: var(--d-accent);
   font-size: 1.6rem;
   font-weight: 700;
 }
@@ -25,7 +25,7 @@
   padding: 0;
   list-style: none;
   font-size: 0.9rem;
-  color: #d6e0dc;
+  color: var(--d-soft);
 }
 
 .detail-crumbs li {
@@ -38,12 +38,12 @@
 }
 
 .detail-crumbs a {
-  color: #6ee7b7;
+  color: var(--d-accent);
 }
 
 .detail-kind {
   margin: 18px 0 4px;
-  color: #6ee7b7;
+  color: var(--d-accent);
   font-weight: 600;
 }
 
@@ -56,7 +56,7 @@
 
 .detail-dates {
   margin: 6px 0;
-  color: #d6e0dc;
+  color: var(--d-soft);
 }
 
 .detail-tagline {
@@ -66,7 +66,7 @@
 
 .detail-credit {
   margin: 6px 0 0;
-  color: #d6e0dc;
+  color: var(--d-soft);
 }
 
 .detail-credit a {
@@ -106,9 +106,9 @@
 
 .detail-stack li {
   padding: 4px 12px;
-  border: 1px solid rgba(16, 185, 129, 0.45);
+  border: 1px solid rgba(217, 123, 247, 0.45);
   border-radius: 999px;
-  background: rgba(15, 41, 34, 0.7);
+  background: rgba(35, 26, 46, 0.7);
   font-size: 0.9rem;
 }
 
@@ -125,9 +125,9 @@
   display: block;
   overflow: hidden;
   aspect-ratio: 16 / 9;
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  border: 1px solid rgba(217, 123, 247, 0.3);
   border-radius: 10px;
-  background: rgba(15, 41, 34, 0.7);
+  background: rgba(35, 26, 46, 0.7);
 }
 
 .detail-gallery__link img {
@@ -203,7 +203,7 @@
 }
 
 .detail-note a {
-  color: #6ee7b7;
+  color: var(--d-accent);
 }
 
 .detail-demo {
@@ -232,16 +232,16 @@
   display: flex;
   flex-direction: column;
   padding: 14px 18px;
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  border: 1px solid rgba(217, 123, 247, 0.3);
   border-radius: 10px;
-  background: rgba(15, 41, 34, 0.7);
+  background: rgba(35, 26, 46, 0.7);
   color: #fff;
   font-weight: 600;
   text-decoration: none;
 }
 
 .detail-pager__link:hover {
-  border-color: #6ee7b7;
+  border-color: var(--d-accent);
   color: #fff;
 }
 
@@ -250,7 +250,7 @@
 }
 
 .detail-pager__link span {
-  color: #d6e0dc;
+  color: var(--d-soft);
   font-size: 0.85rem;
   font-weight: 400;
 }
@@ -300,7 +300,7 @@
   height: 44px;
   border: 1px solid rgba(255, 255, 255, 0.6);
   border-radius: 50%;
-  background: rgba(15, 41, 34, 0.95);
+  background: rgba(35, 26, 46, 0.95);
   color: #fff;
   font-size: 1.6rem;
   line-height: 1;
@@ -308,7 +308,7 @@
 }
 
 .detail-lightbox__control:hover {
-  background: #047857;
+  background: var(--d-fill);
 }
 
 .detail-lightbox__close {

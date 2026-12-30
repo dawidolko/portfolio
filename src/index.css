@@ -1,3 +1,25 @@
+/*
+ * The colours of dawidolko.pl, under the names its design system uses
+ * (src/css/system.css there). The accent is for text, icons, borders and focus,
+ * the fills carry white labels: on this ground they are too dark for text.
+ */
+:root {
+  --d-ground: #0e0d10;
+  --d-ground-2: #151318;
+  --d-line: #302b37;
+  --d-text: #f4f1f7;
+  --d-soft: #c0b9c9;
+  --d-accent: #d97bf7;
+  --d-deep: #3f0a50;
+  --d-fill: #a800d1;
+  --d-fill-2: #8b00b3;
+}
+
+::selection {
+  background: var(--d-fill);
+  color: #fff;
+}
+
 html {
   overscroll-behavior: none;
 }
@@ -11,8 +33,8 @@ body {
     sans-serif !important;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #0a1410;
-  background-image: linear-gradient(to left, rgb(15 25 20), rgb(10 20 16));
+  background-color: var(--d-ground);
+  background-image: linear-gradient(to left, var(--d-ground-2), var(--d-ground));
 }
 
 code,

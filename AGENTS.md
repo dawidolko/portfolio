@@ -48,6 +48,12 @@ focus ring in particular — win on source order. Do not move the Bootstrap impo
 below it: Bootstrap ships `.btn:focus-visible { outline: 0 }`, which collapses
 the focus ring back into an invisible border.
 
+Colours are the custom properties at the top of `src/index.css`, copied from
+`src/css/system.css` of dawidolko.pl. `--d-accent` is for text, icons, borders
+and focus; `--d-fill` carries white labels and is too dark for text on the page.
+Green stays only in the logos of others. `public/index.html`,
+`public/manifest.json` and the calendar in `Github.js` repeat the values.
+
 ## Prerendering
 
 Every address is served as HTML rendered from the production bundle, and React

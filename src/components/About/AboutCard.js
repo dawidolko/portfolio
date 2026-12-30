@@ -35,7 +35,7 @@ function AboutCard() {
             </li>
           </ul>
 
-          <p style={{ color: "rgb(110, 231, 183)" }}>
+          <p style={{ color: "var(--d-accent)" }}>
             "Feel free to contact me!"{" "}
           </p>
           <footer className="blockquote-footer">Dawid Olko</footer>

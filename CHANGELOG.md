@@ -2,6 +2,15 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.5 (2026-12-30)
+
+The portfolio wears the colours of dawidolko.pl: violet and pink on near black in place of green.
+
+- Links, headings with an accent, buttons, cards, the activity calendar, the focus ring and text selection use the violet family of dawidolko.pl; the layout, texts and photographs are the same.
+- The navigation bar and the back to top button have a solid ground instead of blurred glass.
+- The accessibility button has the same violet as on dawidolko.pl.
+- The installed app, the browser bar, the picture of shared links and the screenshots follow the new colours.
+
 ## 1.4 (2026-12-30)
 
 - The new DO mark of dawidolko.pl stands in the bar, in the browser tab, among the icons of the installed app and on shared links.

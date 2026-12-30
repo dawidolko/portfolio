@@ -1,15 +1,15 @@
 /*
  * Support block (GitHub Sponsors, Buy Coffee) and the "Install app" button,
- * in the portfolio's dark green palette. Shown in the footer's Connect
+ * in the portfolio's dark violet palette. Shown in the footer's Connect
  * column and under "Find Me On" on the home page.
  */
 .sk-support {
-  --sk-fg: #e6f4ee;
+  --sk-fg: var(--d-text);
   --sk-muted: rgba(255, 255, 255, 0.7);
-  --sk-bg: rgba(16, 185, 129, 0.08);
-  --sk-bg-hover: rgba(16, 185, 129, 0.16);
-  --sk-border: rgba(16, 185, 129, 0.35);
-  --sk-accent: #10b981;
+  --sk-bg: rgba(217, 123, 247, 0.08);
+  --sk-bg-hover: rgba(217, 123, 247, 0.16);
+  --sk-border: rgba(217, 123, 247, 0.35);
+  --sk-accent: var(--d-accent);
   --sk-radius: 10px;
   margin-top: 18px;
 }

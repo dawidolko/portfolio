@@ -27,16 +27,16 @@ html {
   --section-background-color: linear-gradient(
     to bottom left,
     rgba(17, 16, 16, 0.582),
-    rgba(8, 24, 20, 0.904)
+    rgba(21, 19, 24, 0.904)
   );
 
   --image-gradient: linear-gradient(
     to bottom left,
     rgba(17, 16, 16, 0.678),
-    rgba(8, 22, 18, 0.863)
+    rgba(14, 13, 16, 0.863)
   );
 
-  --imp-text-color: #10b981;
+  --imp-text-color: var(--d-accent);
 }
 
 .purple {
@@ -56,16 +56,16 @@ button:focus {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0f2922;
+  background: var(--d-ground-2);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(16, 185, 129, 0.7);
+  background: rgba(217, 123, 247, 0.7);
   border-radius: 12px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(52, 211, 153, 0.9);
+  background: rgba(217, 123, 247, 0.9);
   border-radius: 12px;
 }
 
@@ -73,12 +73,10 @@ button:focus {
 /* Navbar     */
 /* --------- */
 .sticky {
-  background-color: rgba(8, 18, 14, 0.78) !important;
+  background-color: var(--d-ground) !important;
   transition: all 0.3s ease-out 0s !important;
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3) !important;
-  backdrop-filter: blur(24px) saturate(180%) !important;
-  -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
-  border-bottom: 1px solid rgba(16, 185, 129, 0.08) !important;
+  border-bottom: 1px solid rgba(217, 123, 247, 0.08) !important;
 }
 
 .navbar {
@@ -105,13 +103,13 @@ button:focus {
 }
 
 .brand-dot {
-  color: #10b981;
+  color: var(--d-accent);
   font-weight: 800;
   margin: 0 1px;
 }
 
 .brand-second {
-  color: #10b981;
+  color: var(--d-accent);
 }
 
 .navbar-toggler {
@@ -122,7 +120,7 @@ button:focus {
 
 .navbar-toggler span {
   display: block !important;
-  background-color: #34d399 !important;
+  background-color: var(--d-accent) !important;
   height: 4px !important;
   width: 27px !important;
   margin-top: 5px !important;
@@ -168,7 +166,7 @@ button:focus {
   .navbar {
     padding: 1rem 2rem !important;
     font-size: 1.4rem !important;
-    background-color: rgba(8, 18, 14, 0.95) !important;
+    background-color: var(--d-ground) !important;
   }
   .navbar-nav .nav-item a::after {
     display: none !important;
@@ -201,11 +199,11 @@ button:focus {
 }
 
 .navbar-nav .nav-link:hover {
-  color: #10b981 !important;
+  color: var(--d-accent) !important;
 }
 
 .navbar-nav .nav-link.active-nav {
-  color: #10b981 !important;
+  color: var(--d-accent) !important;
 }
 
 .navbar-nav .nav-link.external-link {
@@ -213,7 +211,7 @@ button:focus {
 }
 
 .navbar-nav .nav-link.external-link:hover {
-  color: #34d399 !important;
+  color: var(--d-accent) !important;
 }
 
 .nav-external-badge {
@@ -286,7 +284,7 @@ button:focus {
   height: 2px;
   width: 0;
   border-radius: 16px;
-  background: linear-gradient(90deg, #10b981, #34d399);
+  background: var(--d-accent);
   bottom: 0px;
   left: 0;
   z-index: -1;
@@ -387,11 +385,11 @@ button:focus {
 
 .btn.btn-quiet {
   background-color: transparent !important;
-  border-color: rgba(52, 211, 153, 0.55) !important;
+  border-color: rgba(217, 123, 247, 0.55) !important;
 }
 
 .btn.btn-quiet:hover {
-  background-color: rgba(16, 185, 129, 0.15) !important;
+  background-color: rgba(217, 123, 247, 0.15) !important;
 }
 
 .home-portrait {
@@ -443,19 +441,19 @@ button:focus {
 }
 
 .main-name {
-  color: #34d399;
+  color: var(--d-accent);
   font-weight: 700 !important;
 }
 
 .Typewriter__wrapper {
   font-size: 2.2em !important;
-  color: #10b981 !important;
+  color: var(--d-accent) !important;
   font-weight: 500 !important;
 }
 
 .Typewriter__cursor {
   font-size: 2.4em !important;
-  color: #059669 !important;
+  color: var(--d-accent) !important;
 }
 
 @media (max-width: 767px) {
@@ -556,16 +554,16 @@ button:focus {
   align-items: center;
   gap: 12px 24px;
   padding: 22px 0;
-  border-top: 1px solid rgba(52, 211, 153, 0.28);
+  border-top: 1px solid rgba(217, 123, 247, 0.28);
 }
 
 .home-stack > div:last-child {
-  border-bottom: 1px solid rgba(52, 211, 153, 0.28);
+  border-bottom: 1px solid rgba(217, 123, 247, 0.28);
 }
 
 .home-stack dt {
   width: 100%;
-  color: #34d399;
+  color: var(--d-accent);
   font-size: 1.15rem;
   font-weight: 600;
 }
@@ -618,7 +616,7 @@ button:focus {
   padding-bottom: 64px;
   color: white;
   text-align: left;
-  background: radial-gradient(60% 90% at 80% 50%, rgba(245, 180, 80, 0.1), transparent 70%), #0c1511;
+  background: radial-gradient(60% 90% at 80% 50%, rgba(245, 180, 80, 0.1), transparent 70%), var(--d-ground);
   border-top: 1px solid rgba(245, 180, 80, 0.18);
   border-bottom: 1px solid rgba(245, 180, 80, 0.18);
 }
@@ -762,8 +760,8 @@ button:focus {
   text-align: center !important;
   font-size: 1.3em !important;
   line-height: 1 !important;
-  background: rgba(16, 185, 129, 0.12) !important;
-  border: 1px solid rgba(16, 185, 129, 0.3) !important;
+  background: rgba(217, 123, 247, 0.12) !important;
+  border: 1px solid rgba(217, 123, 247, 0.3) !important;
   border-radius: 50% !important;
   transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1) !important;
   z-index: 1 !important;
@@ -778,7 +776,7 @@ button:focus {
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  background: #065f46;
+  background: var(--d-deep);
   transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
   transform: scale(0.9);
   z-index: -1;
@@ -786,17 +784,18 @@ button:focus {
 
 .home-social-icons:hover {
   color: #fff !important;
-  background: #10b981 !important;
-  border-color: #10b981 !important;
+  background: var(--d-fill) !important;
+  border-color: var(--d-accent) !important;
   transform: translateY(-4px) scale(1.12);
   box-shadow:
-    0 0 20px rgba(16, 185, 129, 0.5),
-    0 8px 25px rgba(16, 185, 129, 0.3) !important;
+    0 0 20px rgba(168, 0, 209, 0.5),
+    0 8px 25px rgba(168, 0, 209, 0.3) !important;
 }
 
 .home-social-icons:hover::before {
+  background: var(--d-fill);
   transform: scale(1.2);
-  box-shadow: 0 0 20px #059669;
+  box-shadow: 0 0 20px var(--d-fill-2);
 }
 
 .social-icons {
@@ -806,7 +805,7 @@ button:focus {
 }
 
 .icon-colour {
-  color: #10b981 !important;
+  color: var(--d-accent) !important;
 }
 
 .home-social-icons:hover .icon-colour,
@@ -818,8 +817,8 @@ button:focus {
 /* Days I Code (GitHub Calendar) */
 /* ---------- */
 .github-calendar-wrapper {
-  background: rgba(16, 185, 129, 0.04);
-  border: 1px solid rgba(16, 185, 129, 0.12);
+  background: rgba(217, 123, 247, 0.04);
+  border: 1px solid rgba(217, 123, 247, 0.12);
   border-radius: 16px;
   padding: 30px 25px;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -831,16 +830,16 @@ button:focus {
 }
 
 .github-calendar-wrapper:hover {
-  background: rgba(16, 185, 129, 0.08);
-  border-color: rgba(16, 185, 129, 0.3);
+  background: rgba(217, 123, 247, 0.08);
+  border-color: rgba(217, 123, 247, 0.3);
   box-shadow:
-    0 0 30px rgba(16, 185, 129, 0.15),
+    0 0 30px rgba(168, 0, 209, 0.15),
     0 10px 40px rgba(0, 0, 0, 0.2);
   transform: translateY(-4px);
 }
 
 .github-calendar-wrapper rect:hover {
-  stroke: #10b981 !important;
+  stroke: var(--d-accent) !important;
   stroke-width: 1px;
   filter: brightness(1.4);
 }
@@ -850,7 +849,7 @@ button:focus {
 /* --------- */
 .footer {
   position: relative;
-  background-color: rgb(4, 20, 14);
+  background-color: var(--d-ground);
   padding-top: 50px !important;
   padding-bottom: 15px !important;
   overflow: hidden;
@@ -862,7 +861,7 @@ button:focus {
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, #10b981, transparent);
+  background: linear-gradient(90deg, transparent, var(--d-accent), transparent);
 }
 
 .footer-content {
@@ -875,7 +874,7 @@ button:focus {
 }
 
 .footer-title {
-  color: #10b981 !important;
+  color: var(--d-accent) !important;
   font-size: 1.15em;
   font-weight: 700;
   margin-bottom: 14px;
@@ -926,13 +925,13 @@ button:focus {
   content: "›";
   position: absolute;
   left: -10px;
-  color: #10b981;
+  color: var(--d-accent);
   opacity: 0;
   transition: all 0.3s ease;
 }
 
 .footer-links a:hover {
-  color: #10b981;
+  color: var(--d-accent);
   padding-left: 4px;
 }
 
@@ -947,8 +946,8 @@ button:focus {
 }
 
 .tech-badge {
-  background: rgba(16, 185, 129, 0.08);
-  border: 1px solid rgba(16, 185, 129, 0.2);
+  background: rgba(217, 123, 247, 0.08);
+  border: 1px solid rgba(217, 123, 247, 0.2);
   color: rgba(255, 255, 255, 0.6);
   padding: 3px 10px;
   border-radius: 12px;
@@ -958,9 +957,9 @@ button:focus {
 }
 
 .tech-badge:hover {
-  background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
-  border-color: rgba(16, 185, 129, 0.4);
+  background: rgba(217, 123, 247, 0.15);
+  color: var(--d-accent);
+  border-color: rgba(217, 123, 247, 0.4);
 }
 
 .footer-icons {
@@ -989,8 +988,8 @@ button:focus {
 }
 
 .footer-icons .social-icons a:hover {
-  color: #10b981;
-  background: rgba(16, 185, 129, 0.1);
+  color: var(--d-accent);
+  background: rgba(217, 123, 247, 0.1);
   transform: translateY(-2px);
 }
 
@@ -1008,7 +1007,7 @@ button:focus {
 }
 
 .footer-email a:hover {
-  color: #10b981;
+  color: var(--d-accent);
 }
 
 .footer-bottom {
@@ -1058,10 +1057,9 @@ button:focus {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: rgba(16, 185, 129, 0.15);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(16, 185, 129, 0.3);
-  color: #10b981;
+  background: var(--d-deep);
+  border: 1px solid rgba(217, 123, 247, 0.3);
+  color: var(--d-accent);
   font-size: 1.3em;
   display: flex;
   align-items: center;
@@ -1073,9 +1071,10 @@ button:focus {
 }
 
 .back-to-top:hover {
-  background: rgba(16, 185, 129, 0.25);
+  background: var(--d-fill);
+  color: #fff;
   transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.2);
+  box-shadow: 0 6px 20px rgba(168, 0, 209, 0.2);
 }
 
 @keyframes fadeInUp {
@@ -1090,7 +1089,7 @@ button:focus {
 }
 
 .blockquote-footer {
-  color: #6ee7b7 !important;
+  color: var(--d-accent) !important;
 }
 
 /* --------- */
@@ -1111,8 +1110,8 @@ button:focus {
 .project-card-view {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
   color: white !important;
-  background-color: rgba(15, 41, 34, 0.5) !important;
-  border: 1px solid rgba(16, 185, 129, 0.1) !important;
+  background-color: rgba(35, 26, 46, 0.5) !important;
+  border: 1px solid rgba(217, 123, 247, 0.1) !important;
   transition: all 0.45s cubic-bezier(0.4, 0, 0.2, 1) !important;
   height: 100% !important;
   overflow: hidden;
@@ -1123,8 +1122,8 @@ button:focus {
 
 .project-card-view:hover {
   transform: translateY(-10px) !important;
-  box-shadow: 0 20px 40px rgba(16, 185, 129, 0.15) !important;
-  border-color: rgba(16, 185, 129, 0.35) !important;
+  box-shadow: 0 20px 40px rgba(168, 0, 209, 0.15) !important;
+  border-color: rgba(217, 123, 247, 0.35) !important;
 }
 
 .project-card-img-wrapper {
@@ -1164,8 +1163,8 @@ button:focus {
   bottom: 0;
   background: linear-gradient(
     135deg,
-    rgba(5, 19, 14, 0.92),
-    rgba(16, 185, 129, 0.08)
+    rgba(14, 13, 16, 0.92),
+    rgba(217, 123, 247, 0.08)
   );
   display: flex;
   align-items: center;
@@ -1252,8 +1251,8 @@ button:focus {
 }
 
 .blog-card-view {
-  background-color: rgba(15, 41, 34, 0.5) !important;
-  border: 1px solid rgba(16, 185, 129, 0.1) !important;
+  background-color: rgba(35, 26, 46, 0.5) !important;
+  border: 1px solid rgba(217, 123, 247, 0.1) !important;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
   color: white !important;
   transition: all 0.45s cubic-bezier(0.4, 0, 0.2, 1) !important;
@@ -1267,8 +1266,8 @@ button:focus {
 
 .blog-card-view:hover {
   transform: translateY(-10px) !important;
-  box-shadow: 0 20px 40px rgba(16, 185, 129, 0.15) !important;
-  border-color: rgba(16, 185, 129, 0.35) !important;
+  box-shadow: 0 20px 40px rgba(168, 0, 209, 0.15) !important;
+  border-color: rgba(217, 123, 247, 0.35) !important;
 }
 
 .blog-img-wrapper {
@@ -1299,8 +1298,8 @@ button:focus {
   bottom: 0;
   background: linear-gradient(
     135deg,
-    rgba(5, 19, 14, 0.92),
-    rgba(16, 185, 129, 0.08)
+    rgba(14, 13, 16, 0.92),
+    rgba(217, 123, 247, 0.08)
   );
   display: flex;
   align-items: center;
@@ -1390,9 +1389,9 @@ button:focus {
 }
 
 .lightbox-close:hover {
-  color: #10b981;
-  background: rgba(16, 185, 129, 0.1);
-  border-color: rgba(16, 185, 129, 0.3);
+  color: var(--d-accent);
+  background: rgba(217, 123, 247, 0.1);
+  border-color: rgba(217, 123, 247, 0.3);
 }
 
 .lightbox-img {
@@ -1435,8 +1434,8 @@ button:focus {
 
 .btn-primary {
   color: #fff !important;
-  background-color: #065f46 !important;
-  border-color: #065f46 !important;
+  background-color: var(--d-fill) !important;
+  border-color: var(--d-fill) !important;
   border-radius: 8px !important;
   font-weight: 500 !important;
   transition: all 0.3s ease !important;
@@ -1444,8 +1443,8 @@ button:focus {
 
 .btn-primary:hover {
   color: #fff !important;
-  background-color: #059669 !important;
-  border-color: #059669 !important;
+  background-color: var(--d-fill-2) !important;
+  border-color: var(--d-accent) !important;
   transform: translateY(-1px) !important;
 }
 
@@ -1521,11 +1520,11 @@ button:focus {
   margin: 15px !important;
   padding: 10px 20px !important;
   opacity: 0.93 !important;
-  outline: 1.7px solid rgba(16, 185, 129, 0.4) !important;
+  outline: 1.7px solid rgba(217, 123, 247, 0.4) !important;
   vertical-align: middle !important;
   text-align: center !important;
   border-radius: 24px !important;
-  box-shadow: 4px 5px 4px 3px rgba(5, 150, 105, 0.1) !important;
+  box-shadow: 4px 5px 4px 3px rgba(168, 0, 209, 0.1) !important;
   overflow: hidden !important;
   transition: all 0.3s ease !important;
   width: fit-content !important;
@@ -1549,7 +1548,7 @@ button:focus {
 .tech-icons:hover {
   transform: scale(1.05) !important;
   overflow: hidden !important;
-  outline: 2.2px solid rgba(52, 211, 153, 0.8) !important;
+  outline: 2.2px solid rgba(217, 123, 247, 0.8) !important;
 }
 
 .tech-icon-images {
@@ -1656,14 +1655,14 @@ button:focus {
 .resume .resume-item {
   padding: 0 0 10px 25px;
   margin-top: -2px;
-  border-left: 2px solid #059669;
+  border-left: 2px solid var(--d-fill-2);
   position: relative;
 }
 
 .resume .resume-item .resume-title {
   line-height: 18px;
   font-size: 0.9em;
-  background: #0634295d;
+  background: #3f0a505d;
   padding: 8px 15px;
   display: inline-block;
   font-weight: 600;
@@ -1693,7 +1692,7 @@ button:focus {
   left: -9px;
   top: 0;
   background: #fff;
-  border: 2px solid #059669;
+  border: 2px solid var(--d-fill-2);
 }
 
 .like-item {
@@ -1702,8 +1701,8 @@ button:focus {
 }
 
 .like-btn {
-  background-color: #065f465e !important;
-  border-color: #065f465e !important;
+  background-color: #a800d15e !important;
+  border-color: #a800d15e !important;
   padding: 0.25rem 0.98rem !important;
   border-radius: 5px !important;
   line-height: 1.4 !important;
@@ -1712,8 +1711,8 @@ button:focus {
 
 .like-btn:hover {
   transform: translateY(-2px) !important;
-  background-color: #05966986 !important;
-  border-color: #05966986 !important;
+  background-color: #8b00b386 !important;
+  border-color: #8b00b386 !important;
 }
 
 .animate-like {
@@ -1738,7 +1737,7 @@ button:focus {
 
 .fork-btn-inner {
   line-height: 1.4em !important;
-  background-color: #065f465e !important;
+  background-color: #a800d15e !important;
   padding: 0.25rem 1.1rem !important;
   vertical-align: middle !important;
   text-align: center !important;
@@ -1746,8 +1745,8 @@ button:focus {
 
 .fork-btn-inner:hover {
   transform: translateY(-2px) !important;
-  background-color: #05966986 !important;
-  border-color: #05966986 !important;
+  background-color: #8b00b386 !important;
+  border-color: #8b00b386 !important;
 }
 
 .fork-btn-inner::after {
@@ -1779,11 +1778,11 @@ button:focus {
   z-index: 1000000;
   padding: 12px 20px;
   border-radius: 0 0 10px 10px;
-  background-color: #05130e;
+  background-color: var(--d-ground);
   color: #ffffff;
   font-weight: 600;
   text-decoration: none;
-  border: 2px solid #34d399;
+  border: 2px solid var(--d-accent);
   transition: top 0.2s ease-in-out;
 }
 
@@ -1792,7 +1791,7 @@ button:focus {
   top: 0;
   color: #ffffff;
   text-decoration: underline;
-  outline: 3px solid #6ee7b7;
+  outline: 3px solid var(--d-accent);
   outline-offset: 2px;
 }
 
@@ -1824,7 +1823,7 @@ textarea:focus-visible,
 select:focus-visible,
 summary:focus-visible,
 [tabindex]:focus-visible {
-  outline: 3px solid #6ee7b7 !important;
+  outline: 3px solid var(--d-accent) !important;
   outline-offset: 2px !important;
   border-radius: 4px;
 }
@@ -1845,12 +1844,12 @@ summary:focus-visible,
 .lightbox-close:focus-visible,
 .blog-card-view:focus-visible,
 .project-card-view a:focus-visible {
-  outline: 3px solid #6ee7b7 !important;
+  outline: 3px solid var(--d-accent) !important;
   outline-offset: 3px !important;
-  /* Dark halo separates the ring from the button fill; the outer emerald
+  /* Dark halo separates the ring from the button fill; the outer violet
      glow keeps the ring visible where an ancestor card clips the outline. */
-  box-shadow: 0 0 0 5px rgba(5, 19, 14, 0.95),
-    0 0 0 7px rgba(110, 231, 183, 0.55) !important;
+  box-shadow: 0 0 0 5px rgba(14, 13, 16, 0.95),
+    0 0 0 7px rgba(217, 123, 247, 0.55) !important;
 }
 
 /* Project and blog cards clip their children (overflow is not visible), so a
@@ -1865,7 +1864,7 @@ summary:focus-visible,
 /* Blog cards are activated with role="button" + tabIndex, so they need a
    focus ring that reads clearly against the dark card background. */
 .blog-card-view:focus-visible {
-  border-color: #6ee7b7 !important;
+  border-color: var(--d-accent) !important;
 }
 
 /* ------------------------------------------------------------------ */
@@ -1928,11 +1927,11 @@ html body textarea:focus-visible,
 html body select:focus-visible,
 html body summary:focus-visible,
 html body [tabindex]:focus-visible {
-  outline-color: #6ee7b7 !important;
+  outline-color: var(--d-accent) !important;
   outline-style: solid !important;
   outline-width: 3px !important;
   outline-offset: 3px !important;
-  box-shadow: 0 0 0 5px rgba(5, 19, 14, 0.95),
-    0 0 0 7px rgba(110, 231, 183, 0.55) !important;
+  box-shadow: 0 0 0 5px rgba(14, 13, 16, 0.95),
+    0 0 0 7px rgba(217, 123, 247, 0.55) !important;
   border-radius: 6px;
 }

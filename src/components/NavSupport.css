@@ -4,12 +4,12 @@
  * and the heart stays, so a crowded nav never wraps.
  */
 .nav-support {
-  --nsup-fg: #e6f4ee;
+  --nsup-fg: var(--d-text);
   --nsup-muted: rgba(255, 255, 255, 0.7);
-  --nsup-bg: #0b1a14;
-  --nsup-hover: rgba(16, 185, 129, 0.14);
-  --nsup-border: rgba(16, 185, 129, 0.35);
-  --nsup-accent: #10b981;
+  --nsup-bg: var(--d-ground-2);
+  --nsup-hover: rgba(217, 123, 247, 0.14);
+  --nsup-border: rgba(217, 123, 247, 0.35);
+  --nsup-accent: var(--d-accent);
   --nsup-radius: 10px;
   display: flex;
   align-items: center;

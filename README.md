@@ -5,7 +5,7 @@
 # dawidolko.pl — Portfolio
 
 > Personal portfolio website of **Dawid Olko** — Fullstack / AI Developer from Rzeszów, Poland.  
-> Built with **React.js**, featuring a modern dark theme with emerald accents.
+> Built with **React.js**, with a dark theme in the violet of [dawidolko.pl](https://dawidolko.pl).
 
 ![React](https://img.shields.io/badge/React-17-61DAFB?logo=react&logoColor=black)
 ![React Router](https://img.shields.io/badge/React%20Router-6-CA4245?logo=reactrouter&logoColor=white)
@@ -17,7 +17,7 @@
 
 ## Features
 
-- **Modern UI**: Dark theme with glassmorphism navbar, smooth animations, and emerald accent colors
+- **Modern UI**: Dark theme with a solid navbar, smooth animations, and the violet and pink of dawidolko.pl as accent colours
 - **Responsive Design**: Fully optimized for mobile, tablet, and desktop
 - **Project Showcase**: Card grid with hover overlays, an info tooltip on every card and a detail page per project
 - **Skribly**: A home page section about my largest project, with links to its live parts
@@ -86,14 +86,14 @@ src/
 │   ├── Home/          # Landing page, intro, social links
 │   ├── Projects/      # Project cards, tooltip and detail page
 │   ├── Resume/        # the live CV from cv.dawidolko.pl in a frame
-│   ├── Navbar.js      # Glassmorphism navigation bar
+│   ├── Navbar.js      # Navigation bar
 │   ├── Footer.js      # Multi-column footer with tech badges
 │   ├── Particle.js    # TSParticles background
 │   ├── Pre.js         # CSS preloader spinner
 │   └── ScrollToTop.js # Scroll restoration
 ├── data/              # Route table and project data synced from dawidolko.pl
 ├── style.css          # Main stylesheet
-├── index.css          # Font imports & base styles
+├── index.css          # Colour tokens & base styles
 └── App.js             # Router & layout
 ```
 
