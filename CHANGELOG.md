@@ -2,6 +2,14 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.6 (2026-12-30)
+
+The logo opens the portfolio and carries you from page to page.
+
+- On the first page of a visit the DO line draws itself, the violet dot lands and the page opens out of it. It shows once per tab, any key, click or scroll skips it, and with reduced motion it does not appear.
+- Every change of page closes the page into the violet dot and opens the next one out of it.
+- A link to another site of the family closes the page into the same mark. The script is the one of dawidolko.pl.
+
 ## 1.5 (2026-12-30)
 
 The portfolio wears the colours of dawidolko.pl: violet and pink on near black in place of green.

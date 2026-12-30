@@ -25,6 +25,7 @@
 - **Resume/CV**: The live CV from cv.dawidolko.pl, readable on a phone, with a PDF download
 - **About Section**: Professional skillset badges, toolstack, and GitHub activity calendar
 - **SEO Optimized**: JSON-LD structured data, Open Graph tags, Google Search Console integration
+- **Logo as the loader**: the DO mark opens the site and every page change, the same script as on dawidolko.pl, skipped with reduced motion
 - **Performance**: Lazy loading, code splitting, optimized images, preconnect hints
 - **Particle Background**: Interactive particle animation across all pages
 - **Section Backgrounds**: Subtle greyscale photography backgrounds on each page
