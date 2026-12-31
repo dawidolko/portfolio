@@ -10,6 +10,10 @@ import { FaLinkedinIn, FaTiktok, FaFacebookF } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import Button from "react-bootstrap/Button";
 import ProjectCard from "../Projects/ProjectCards";
+import fivefold from "../../assets/Projects/fivefold.svg";
+import slowlight from "../../assets/Projects/slowlight.svg";
+import cvforge from "../../assets/Projects/cvforge.svg";
+import reelcut from "../../assets/Projects/reelcut.svg";
 import frontendskills from "../../assets/Projects/frontend-skills.svg";
 import smartrecommender from "../../assets/Projects/smartrecommender.svg";
 import bitrecruit from "../../assets/Projects/bitrecruit.svg";
@@ -82,9 +86,23 @@ function Home() {
           <Row style={{ justifyContent: "center" }}>
             <Col xs={12} sm={6} xl={3} className="project-card">
               <ProjectCard
+                slug="fivefold"
+                imgPath={fivefold}
+                description="Interface recipes for React, Vue, Svelte, Solid and Angular: the behaviour lives in one TypeScript file, an adapter of a few lines connects it, and the same checks run on all five."
+              />
+            </Col>
+            <Col xs={12} sm={6} xl={3} className="project-card">
+              <ProjectCard
+                slug="slowlight"
+                imgPath={slowlight}
+                description="Live wallpapers for Windows, macOS and Linux. Each scene is a small program for the graphics card, follows the hour of the day and stops when nobody sees it."
+              />
+            </Col>
+            <Col xs={12} sm={6} xl={3} className="project-card">
+              <ProjectCard
                 slug="frontend-skills"
                 imgPath={frontendskills}
-                description="Free, open-source front-end skills for 17 AI coding agents: one command learns the project's stack, and the audit checks 288 sourced rules."
+                description="Free, open-source front-end skills for 17 AI coding agents: one command learns the project's stack, and the audit checks 379 sourced rules."
               />
             </Col>
             <Col xs={12} sm={6} xl={3} className="project-card">
@@ -105,7 +123,21 @@ function Home() {
               <ProjectCard
                 slug="workstation"
                 imgPath={workstation}
-                description="Workspace app built with Vue.js and TypeScript featuring task management, productivity tools, and a clean, modern user-friendly interface."
+                description="A tour of my real desk in Vue 3 and TypeScript: six categories of hardware, each with its own page, photos and full specifications."
+              />
+            </Col>
+            <Col xs={12} sm={6} xl={3} className="project-card">
+              <ProjectCard
+                slug="cvforge"
+                imgPath={cvforge}
+                description="CV builder that runs entirely in the browser: edit on the printed sheet, import a CV from a PDF and print an A4 page identical to the preview."
+              />
+            </Col>
+            <Col xs={12} sm={6} xl={3} className="project-card">
+              <ProjectCard
+                slug="reelcut"
+                imgPath={reelcut}
+                description="Video editor in the browser: edit by text, split the timeline, correct picture and sound, then export. Nothing is uploaded."
               />
             </Col>
           </Row>

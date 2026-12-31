@@ -4,6 +4,8 @@ import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
 import cards from "../../data/project-cards.json";
 import frontendskills from "../../assets/Projects/frontend-skills.svg";
+import fivefold from "../../assets/Projects/fivefold.svg";
+import slowlight from "../../assets/Projects/slowlight.svg";
 import skribly from "../../assets/Projects/skribly.svg";
 import smartrecommender from "../../assets/Projects/smartrecommender.svg";
 import fitnessgym from "../../assets/Projects/fitnessgym.svg";
@@ -35,13 +37,25 @@ const featured = [
     slug: "frontend-skills",
     imgPath: frontendskills,
     description:
-      "Free, open-source front-end skills for 17 AI coding agents. One command learns the project's stack and installs what fits; the audit checks 275 sourced rules and gives the line and the fix. Node.js, no dependencies.",
+      "Free, open-source front-end skills for 17 AI coding agents. One command learns the project's stack and installs what fits; the audit checks 379 sourced rules and gives the line and the fix. Node.js, no dependencies.",
+  },
+  {
+    slug: "fivefold",
+    imgPath: fivefold,
+    description:
+      "Interface recipes for React, Vue, Svelte, Solid and Angular: the behaviour lives in one TypeScript file, an adapter of a few lines connects it, and the same checks run on all five.",
+  },
+  {
+    slug: "slowlight",
+    imgPath: slowlight,
+    description:
+      "Live wallpapers for Windows, macOS and Linux. Each scene is a small program for the graphics card, follows the hour of the day and stops when nobody sees it.",
   },
   {
     slug: "skribly",
     imgPath: skribly,
     description:
-      "A private, non-commercial project of five developers: the open-source Skribly Agent for AI coding agents, agent-skills with 60 skills, and an issue tracker with an API. Node.js, TypeScript, Electron.",
+      "A private, non-commercial project of five developers: the open-source Skribly Agent for AI coding agents, agent-skills with 65 skills, and an issue tracker with an API. Node.js, TypeScript, Electron.",
   },
   {
     slug: "smartrecommender",
@@ -131,7 +145,7 @@ const featured = [
     slug: "workstation",
     imgPath: workstation,
     description:
-      "Workspace app built with Vue.js and TypeScript featuring task management, productivity tools, and a clean, modern user-friendly interface.",
+      "A tour of my real desk in Vue 3 and TypeScript: six categories of hardware, each with its own page, photos and full specifications.",
   },
   {
     slug: "devpulse",

@@ -348,7 +348,7 @@
     "tagline": "From a task to an approved commit",
     "shows": [
       "Coding agents side by side in one desktop app",
-      "60 skills for 15 coding agents",
+      "65 skills for 15 coding agents",
       "Open source under the MIT licence"
     ],
     "repo": "",
@@ -381,7 +381,7 @@
     "kind": "Portable skills for AI coding agents",
     "tagline": "Teach any coding agent how to do the work well",
     "shows": [
-      "60 skills from a ticket to a commit",
+      "65 skills from a ticket to a commit",
       "One installer for 15 coding agents",
       "No runtime dependencies"
     ],

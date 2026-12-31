@@ -22,7 +22,7 @@ const parts = [
     name: "agent-skills",
     mark: "skills",
     href: "https://skills.skribly.pl/",
-    text: "60 ready skills for coding agents: commits, reviews, tests and audits. Open source.",
+    text: "65 ready skills for coding agents: commits, reviews, tests and audits. Open source.",
   },
   {
     name: "Skribly Tracker",

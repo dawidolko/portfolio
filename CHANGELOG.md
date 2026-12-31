@@ -2,6 +2,12 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.6.2 (2026-12-31)
+
+- Fivefold, Slowlight, CVForge and ReelCut stand among the featured projects of the home page, the first two also at the top of the project list.
+- agent-skills is described as it is since 0.7.0: 65 skills.
+- WorkStation is described as what it is, a tour of the desk; the old text spoke of task management it never had.
+
 ## 1.6.1 (2026-12-31)
 
 - Fivefold and Slowlight are on the project list, and Frontend Skills is described as it is since 1.0.
