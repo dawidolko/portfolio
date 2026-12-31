@@ -398,9 +398,9 @@
     "kind": "Issue tracker for people and agents",
     "tagline": "Tasks that people and coding agents share",
     "shows": [
-      "Boards, lists and a Gantt chart",
-      "REST API with personal tokens",
-      "MCP tools that ask before they write"
+      "Boards, lists, a calendar and a Gantt chart",
+      "One page for every agent session",
+      "REST API with personal tokens"
     ],
     "repo": "",
     "live": "https://tracker.skribly.pl/",
