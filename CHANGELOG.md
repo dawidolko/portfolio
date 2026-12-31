@@ -2,6 +2,10 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.6.3 (2026-12-31)
+
+- Fivefold, Slowlight, Frontend Skills and WorkStation have new pictures, and their descriptions follow the current versions.
+
 ## 1.6.2 (2026-12-31)
 
 - Fivefold, Slowlight, CVForge and ReelCut stand among the featured projects of the home page, the first two also at the top of the project list.

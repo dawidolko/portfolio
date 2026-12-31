@@ -37,7 +37,7 @@ const featured = [
     slug: "frontend-skills",
     imgPath: frontendskills,
     description:
-      "Free, open-source front-end skills for 17 AI coding agents. One command learns the project's stack and installs what fits; the audit checks 379 sourced rules and gives the line and the fix. Node.js, no dependencies.",
+      "Free, open-source front-end skills for 17 AI coding agents. One command learns the project's stack and installs what fits; the audit checks 395 sourced rules and gives the line and the fix. Node.js, no dependencies.",
   },
   {
     slug: "fivefold",

@@ -102,7 +102,7 @@ function Home() {
               <ProjectCard
                 slug="frontend-skills"
                 imgPath={frontendskills}
-                description="Free, open-source front-end skills for 17 AI coding agents: one command learns the project's stack, and the audit checks 379 sourced rules."
+                description="Free, open-source front-end skills for 17 AI coding agents: one command learns the project's stack, and the audit checks 395 sourced rules."
               />
             </Col>
             <Col xs={12} sm={6} xl={3} className="project-card">
